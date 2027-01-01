@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "VnExpress Quốc Tế",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://e.vnexpress.net",
+    "description": "VnExpress International qua RSS chính thức",
+    "locale": "en",
+    "type": "news",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "article": "article.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://e.vnexpress.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

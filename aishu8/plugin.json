@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Ái Thư Bá Tiểu Thuyết",
+    "author": "Nahona",
+    "version": 5,
+    "source": "http://www.aishu8.com",
+    "description": "Read novels on 爱书吧小说网",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?aishu8\\.com/\\d+/\\d+/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "http://www.aishu8.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

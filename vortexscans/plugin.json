@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Vortex Scans Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://vortexscans.org",
+    "description": "Đọc truyện tranh trên Vortex Scans",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?vortexscans\\.org/series/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://vortexscans.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

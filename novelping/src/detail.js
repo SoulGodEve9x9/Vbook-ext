@@ -1,0 +1,19 @@
+load('config.js');
+function execute(url) {
+    url = normalizeUrl(url);
+    let response = fetch(url);
+    if (!response.ok) return Response.error("HTTP " + response.status);
+    let doc = response.html();
+    let cover = doc.select("meta[property='og:image']").attr("content") || doc.select(".book img").attr("src") || doc.select(".book img").attr("data-src");
+    let genres = [];
+    doc.select("a").forEach(function (el) { let href = el.attr("href"); if (href && new RegExp("/novelping-genres/").test(href)) genres.push({ title: cleanText(el.text()), input: absUrl(href), script: "search.js" }); });
+    return Response.success({
+        name: cleanText(doc.select("h1").text()) || cleanText(doc.select("title").text()),
+        author: cleanText(doc.select("").text()),
+        cover: absUrl(cover),
+        description: doc.select(".novel-description-block").html() || doc.select("meta[name='description']").attr("content") || doc.select("meta[property='og:description']").attr("content"),
+        detail: "",
+        url: url, type: "novel", format: "novel", ongoing: true,
+        genres: genres
+    });
+}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Đọc Ngôn Tình",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://docngontinh.com",
+    "description": "Đọc truyện chữ trên Đọc Ngôn Tình (docngontinh.com)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?docngontinh\\.com/truyen/[^/?#]+/?(\\?[^#]*)?(#.*)?$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://docngontinh.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "StardustTV Phim Ngắn",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://www.stardusttv.net",
+    "description": "StardustTV - free video",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?stardusttv\\.net(/episodes/01-[^/?]+)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.stardusttv.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

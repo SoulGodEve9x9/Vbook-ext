@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "GANMA Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://ganma.jp",
+    "description": "Đọc truyện tranh trên GANMA!",
+    "locale": "ja",
+    "regexp": "(https?://)?(www\\.)?ganma\\.jp/web/magazine/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://ganma.jp",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

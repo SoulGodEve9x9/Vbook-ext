@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Mê Truyện Hot",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://metruyenhot.com",
+    "description": "Đọc truyện chữ trên Mê Truyện Hot (metruyenhot.com)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?metruyenhot\\.com/[^/?#]+/?(\\?[^#]*)?(#.*)?$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "page": "page.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://metruyenhot.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

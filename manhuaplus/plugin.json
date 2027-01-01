@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "ManhuaPlus Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://manhuaplus.com",
+    "description": "Đọc truyện tranh trên ManhuaPlus",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?manhuaplus\\.com/manga/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://manhuaplus.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

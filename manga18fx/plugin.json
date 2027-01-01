@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Manga18fx Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://manga18fx.com",
+    "description": "Đọc truyện tranh trên Manga18fx",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?manga18fx\\.com/manga/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://manga18fx.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

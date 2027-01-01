@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "VnExpress Tin Tức",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://vnexpress.net",
+    "description": "Đọc tin tức VnExpress qua RSS chính thức",
+    "locale": "vi",
+    "type": "news",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "article": "article.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://vnexpress.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

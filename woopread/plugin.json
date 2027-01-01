@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "WoopRead Truyện",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://woopread.com",
+    "description": "Read novels on WoopRead",
+    "locale": "en",
+    "regexp": "(https?://)?woopread\\.com/series/[^/]+/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://woopread.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

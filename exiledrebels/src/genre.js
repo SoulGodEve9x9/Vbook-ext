@@ -1,0 +1,1 @@
+function execute() { return Response.success([{"title": "Cultivation", "input": "/cultivation/", "script": "search.js"}, {"title": "Comedy", "input": "/comedy/", "script": "search.js"}, {"title": "Fantasy", "input": "/fantasy/", "script": "search.js"}]); }

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Zet Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.zettruyen6.com",
+    "description": "Đọc truyện tranh trên ZetTruyen",
+    "locale": "vi",
+    "regexp": "(https?://)?(www\\.)?zettruyen6\\.com/truyen-tranh/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.zettruyen6.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

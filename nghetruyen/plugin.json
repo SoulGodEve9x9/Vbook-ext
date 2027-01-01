@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Nghe Truyện VN",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://nghetruyen.vn",
+    "description": "Nghe truyện cổ tích, truyện thiếu nhi miễn phí",
+    "locale": "vi",
+    "type": "audio",
+    "nsfw": false,
+    "encrypt": true,
+    "regexp": "(https?://)?(www\\.)?nghetruyen\\.vn/doc-truyen/[^/]+/?"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://nghetruyen.vn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

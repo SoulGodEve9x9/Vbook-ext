@@ -1,0 +1,1 @@
+function execute() { return Response.success([{"title": "Completed", "input": "/completed/", "script": "search.js"}, {"title": "Translating", "input": "/currently-translating/", "script": "search.js"}]); }

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "TED Bài Nói",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://www.ted.com",
+    "description": "TED Talks - free video",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?ted\\.com(/talks/[^/?]+)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.ted.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

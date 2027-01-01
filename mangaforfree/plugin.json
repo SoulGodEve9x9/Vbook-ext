@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "MangaForFree Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://mangaforfree.com",
+    "description": "Đọc truyện tranh trên MangaForFree",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?mangaforfree\\.com/manga/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://mangaforfree.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

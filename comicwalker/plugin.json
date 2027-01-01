@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "KadoKomi Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://comic-walker.com",
+    "description": "Đọc truyện tranh trên カドコミ (コミックウォーカー)",
+    "locale": "ja",
+    "regexp": "(https?://)?(www\\.)?comic-walker\\.com/detail/KC_\\d+_S(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://comic-walker.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

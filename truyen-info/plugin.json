@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Truyện.info",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://truyen.info",
+    "description": "Đọc truyện chữ trên Truyen.info (truyen.info)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?truyen\\.info/[^/?#]+/?(\\?[^#]*)?(#.*)?$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://truyen.info",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

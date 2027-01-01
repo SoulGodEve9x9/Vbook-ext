@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Gogoanime Top",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://gogoanime.top",
+    "description": "Watch anime online free English sub and dub on Gogoanime.top",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?gogoanime\\.top/anime/[^/]+/?/?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://gogoanime.top",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

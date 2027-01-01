@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "24H Tin Tức",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://www.24h.com.vn",
+    "description": "Báo 24H qua RSS chính thức",
+    "locale": "vi",
+    "type": "news",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "article": "article.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.24h.com.vn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

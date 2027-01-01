@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "KK Phim",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://kkphim.com",
+    "description": "Xem phim Vietsub, thuyết minh, lồng tiếng trên KKPhim (phimapi)",
+    "locale": "vi",
+    "regexp": "(https?://)?(www\\.)?kkphim\\.com/phim/[^/]+/?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://kkphim.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

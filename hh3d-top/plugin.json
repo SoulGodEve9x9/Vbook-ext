@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "HH3D Top Hoạt Hình",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://hh3d.top",
+    "description": "Hoạt hình Trung Quốc, hoạt hình 3D thuyết minh trên HH3D.top",
+    "locale": "vi",
+    "regexp": "(https?://)?(www\\.)?hh3d\\.top/[a-z0-9\\-]+/?/?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://hh3d.top",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Hồng Quả Phim Ngắn",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://hongguoduanju.com",
+    "description": "红果短剧 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?hongguoduanju\\.com(/detail\\?series_id=\\d+)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://hongguoduanju.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

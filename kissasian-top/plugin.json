@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "KissAsian Top",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://kissasian.top",
+    "description": "Watch Asian drama online free on KissAsian.top",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?kissasian\\.top/[a-z0-9\\-]+-\\d{4}/?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://kissasian.top",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

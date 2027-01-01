@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Apple Podcast",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://podcasts.apple.com",
+    "description": "Podcast qua iTunes Search API + RSS feed của show",
+    "locale": "en",
+    "type": "audio",
+    "nsfw": false,
+    "encrypt": true,
+    "regexp": "(https?://)?podcasts\\.apple\\.com/[^/]+/podcast/([^/]+/)?id\\d+.*"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://podcasts.apple.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

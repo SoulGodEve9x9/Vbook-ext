@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "Diễn Đàn Unity",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://discussions.unity.com",
+    "description": "Unity Discussions (Discourse)",
+    "locale": "en",
+    "type": "forum",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "posts": "posts.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://discussions.unity.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

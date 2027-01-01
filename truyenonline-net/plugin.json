@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Truyện Online (Mưa Nhỏ)",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://truyenonline.net",
+    "description": "Đọc truyện chữ trên Truyện Online (Mưa Nhỏ) (truyenonline.net)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?truyenonline\\.net/index\\.php\\?page=view-story&id=[^&#]+$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://truyenonline.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

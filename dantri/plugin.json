@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "Dân Trí",
+    "author": "Nahona",
+    "version": 3,
+    "source": "https://dantri.com.vn",
+    "description": "Đọc tin tức Dân Trí qua RSS chính thức",
+    "locale": "vi",
+    "type": "news",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "article": "article.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://dantri.com.vn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

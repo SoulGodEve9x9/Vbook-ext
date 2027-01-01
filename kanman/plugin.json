@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Khán Mạn Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.kanman.com",
+    "description": "Đọc truyện tranh trên 看漫网 Kanman",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?kanman\\.com/\\d+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.kanman.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

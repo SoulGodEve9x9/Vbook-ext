@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Toàn Bản Tiểu Thuyết",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://quanben.io",
+    "description": "Đọc truyện chữ Trung Quốc trên quanben.io (quanben, utf-8)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?quanben\\.io/n/[^/]+//?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://quanben.io",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

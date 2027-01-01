@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "KissKH Phim",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://kisskh.id",
+    "description": "Watch Asian dramas and movies on KissKH",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?kisskh\\.id/Drama/[^?]+(\\?id=\\d+)?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://kisskh.id",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

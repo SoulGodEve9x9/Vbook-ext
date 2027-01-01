@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Động Mạn Ốc DM5",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.dm5.com",
+    "description": "Đọc truyện tranh trên 动漫屋 DM5",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?dm5\\.com/manhua-[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.dm5.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

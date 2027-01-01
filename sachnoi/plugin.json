@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Sách Nói Online",
+    "author": "Nahona",
+    "version": 3,
+    "source": "https://sachnoi.cc",
+    "description": "Nghe sách nói, truyện nói miễn phí trên sachnoi.cc",
+    "locale": "vi",
+    "type": "audio",
+    "nsfw": false,
+    "encrypt": true,
+    "regexp": "(https?://)?(www\\.)?sachnoi\\.cc/[^/]+/[^/]+/?"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://sachnoi.cc",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

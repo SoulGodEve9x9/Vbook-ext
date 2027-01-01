@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Bilu TV",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://bilutv.net",
+    "description": "Xem phim Vietsub, thuyết minh trên BiluTV",
+    "locale": "vi",
+    "regexp": "(https?://)?(www\\.)?bilutv\\.net/phim/[^/]+-\\d+/?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://bilutv.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Nghe Truyện Ma",
+    "author": "Nahona",
+    "version": 3,
+    "source": "https://nghetruyenma.net",
+    "description": "Nghe truyện ma audio trên nghetruyenma.net",
+    "locale": "vi",
+    "type": "audio",
+    "nsfw": false,
+    "encrypt": true,
+    "regexp": "(https?://)?(www\\.)?nghetruyenma\\.net/[^/]+\\.html"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://nghetruyenma.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

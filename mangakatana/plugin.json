@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "MangaKatana Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://mangakatana.com",
+    "description": "Đọc truyện tranh trên MangaKatana",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?mangakatana\\.com/manga/[^/]+\\.\\d+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://mangakatana.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

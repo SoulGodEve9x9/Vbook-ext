@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "Tiền Phong",
+    "author": "Nahona",
+    "version": 3,
+    "source": "https://tienphong.vn",
+    "description": "Đọc tin tức Tiền Phong qua RSS chính thức",
+    "locale": "vi",
+    "type": "news",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "article": "article.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://tienphong.vn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

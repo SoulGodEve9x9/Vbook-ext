@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Mangapill Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://mangapill.com",
+    "description": "Đọc truyện tranh trên Mangapill",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?mangapill\\.com/manga/\\d+/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://mangapill.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

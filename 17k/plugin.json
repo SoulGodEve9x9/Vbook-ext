@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "17K Tiểu Thuyết",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.17k.com",
+    "description": "Đọc truyện chữ Trung Quốc trên www.17k.com (17k, utf-8)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?www\\.17k\\.com/book/\\d+\\.html/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.17k.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

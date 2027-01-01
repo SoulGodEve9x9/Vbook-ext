@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Truyện 247",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://truyen247.net",
+    "description": "Đọc truyện chữ trên Truyen247 (truyen247.net)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?truyen247\\.net/truyen/[^/?#]+/?(\\?[^#]*)?(#.*)?$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://truyen247.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

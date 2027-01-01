@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "FlexTV Phim Ngắn",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://www.flextv.cc",
+    "description": "FlexTV - free video",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?flextv\\.cc(/episodes/episode-1-[^/?]+)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.flextv.cc",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

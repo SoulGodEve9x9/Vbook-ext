@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "Tinh Tế",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://tinhte.vn",
+    "description": "Diễn đàn Tinhte.vn",
+    "locale": "vi",
+    "type": "forum",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "posts": "posts.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://tinhte.vn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

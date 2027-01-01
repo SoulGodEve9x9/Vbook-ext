@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Truyện Ngắn",
+    "author": "Nahona",
+    "version": 3,
+    "source": "https://www.truyenngan.com.vn",
+    "description": "Đọc truyện chữ trên Truyện Ngắn (www.truyenngan.com.vn)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?truyenngan\\.com\\.vn/.+\\.html$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.truyenngan.com.vn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

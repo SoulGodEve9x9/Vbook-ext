@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Bút Thú Các byqg",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.byqg.cc",
+    "description": "Đọc truyện chữ Trung Quốc trên www.byqg.cc (byqg, utf-8)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?www\\.byqg\\.cc/book/[A-Za-z0-9]+\\.html/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.byqg.cc",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

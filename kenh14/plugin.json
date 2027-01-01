@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "Kênh 14",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://kenh14.vn",
+    "description": "Đọc tin tức Kenh14 qua RSS chính thức",
+    "locale": "vi",
+    "type": "news",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "article": "article.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://kenh14.vn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

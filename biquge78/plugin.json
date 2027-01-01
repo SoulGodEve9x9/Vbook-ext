@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Bút Thú Các 78",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.biquge78.cc",
+    "description": "Đọc truyện chữ Trung Quốc trên www.biquge78.cc (biquge-simple, utf-8)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?www\\.biquge78\\.cc/go/\\d+//?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.biquge78.cc",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Tapas Truyện Tranh",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://tapas.io",
+    "description": "Đọc truyện tranh trên Tapas",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?tapas\\.io/series/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://tapas.io",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

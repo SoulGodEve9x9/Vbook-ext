@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "ZIP0 Phim Ảnh",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://zip0.com",
+    "description": "ZIP0影视 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?zip0\\.com(/watch\\?source=[a-z0-9]+&id=\\d+(?:&episode=\\d+)?)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://zip0.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Phim Gì Online",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://phimgi.online",
+    "description": "Xem phim hay, phim mới trên PhimGi.online",
+    "locale": "vi",
+    "regexp": "(https?://)?(www\\.)?phimgi\\.online/[a-z0-9\\-]+/?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://phimgi.online",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

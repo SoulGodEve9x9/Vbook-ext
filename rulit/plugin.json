@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "RuLit Truyện",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.rulit.me",
+    "description": "Read novels on RuLit",
+    "locale": "ru",
+    "regexp": "(https?://)?(www\\.)?rulit\\.me/books/[^/]+-download-\\d+\\.html",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.rulit.me",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

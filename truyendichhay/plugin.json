@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Truyện Dịch Hay",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://truyendichhay.online",
+    "description": "Đọc truyện chữ trên Truyện Dịch Hay (truyendichhay.online)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?truyendichhay\\.online/truyen/[^/?#]+/?(\\?[^#]*)?(#.*)?$",
+    "type": "novel",
+    "nsfw": true,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://truyendichhay.online",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

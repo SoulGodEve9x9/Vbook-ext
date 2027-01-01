@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Phiêu Thiên Văn Học",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.piaotia.com",
+    "description": "Đọc truyện chữ Trung Quốc trên www.piaotia.com (jieqi, gbk)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?www\\.piaotia\\.com/bookinfo/\\d+/\\d+\\.html/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.piaotia.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "ReelShort Phim Ngắn",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://www.reelshort.com",
+    "description": "ReelShort - free video",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?reelshort\\.com(/episodes/episode-1-[^/?]+(?:\\?.*)?)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.reelshort.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

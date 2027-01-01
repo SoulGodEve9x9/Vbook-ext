@@ -1,0 +1,1 @@
+function execute() { return Response.success([{"title": "Action", "input": "/novelping-genres/action", "script": "search.js"}, {"title": "Fantasy", "input": "/novelping-genres/fantasy", "script": "search.js"}, {"title": "Romance", "input": "/novelping-genres/romance", "script": "search.js"}, {"title": "Xianxia", "input": "/novelping-genres/xianxia", "script": "search.js"}]); }

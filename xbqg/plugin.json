@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Bút Thú Các xbqg",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.xbqg.info",
+    "description": "Đọc truyện chữ Trung Quốc trên www.xbqg.info (ptcms, utf-8)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?www\\.xbqg\\.info/book/\\d+//?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.xbqg.info",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+function execute() {    return Response.success([        {title: "cập nhật", input: "/?sort=created", script: "home1.js"},        {title: "tốt nhất", input: "/?sort=likes", script: "home1.js"},        {title: "nóng nhất", input: "/?sort=hits", script: "home1.js"},        {title: "khuyến khích", input: "/?sort=score", script: "home1.js"},    ]);}

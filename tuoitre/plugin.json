@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "Tuổi Trẻ",
+    "author": "Nahona",
+    "version": 3,
+    "source": "https://tuoitre.vn",
+    "description": "Đọc tin tức Tuổi Trẻ qua RSS chính thức",
+    "locale": "vi",
+    "type": "news",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "article": "article.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://tuoitre.vn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

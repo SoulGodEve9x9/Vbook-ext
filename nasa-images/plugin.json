@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "NASA Ảnh Và Phim",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://images.nasa.gov",
+    "description": "NASA Image and Video Library - free video",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?images\\.nasa\\.gov(/details/[^/]+)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://images.nasa.gov",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

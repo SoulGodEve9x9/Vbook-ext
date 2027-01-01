@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Novelgo Truyện",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://novelgo.id",
+    "description": "Read novels on Novelgo.ID",
+    "locale": "id",
+    "regexp": "(https?://)?novelgo\\.id/novel/[^/]+/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://novelgo.id",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

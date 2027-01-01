@@ -1,0 +1,1 @@
+function execute() { return Response.success([{"title": "Fantasy", "input": "/search?q=&genre_name=fantasy", "script": "search.js"}, {"title": "Romance", "input": "/search?q=&genre_name=romance", "script": "search.js"}, {"title": "Horror", "input": "/search?q=&genre_name=horror", "script": "search.js"}]); }

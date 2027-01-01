@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "MangaSushi Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://mangasushi.org",
+    "description": "Đọc truyện tranh trên MangaSushi",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?mangasushi\\.org/manga/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://mangasushi.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

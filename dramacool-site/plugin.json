@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Dramacool",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://dramacool.site",
+    "description": "Watch Kdrama, movies and shows English sub on Dramacool.site",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?dramacool\\.site/[a-z0-9\\-]+-\\d{4}/?/?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://dramacool.site",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

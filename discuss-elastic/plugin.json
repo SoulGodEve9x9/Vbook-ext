@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "Diễn Đàn Elastic",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://discuss.elastic.co",
+    "description": "Elastic Discuss (Discourse)",
+    "locale": "en",
+    "type": "forum",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "posts": "posts.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://discuss.elastic.co",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

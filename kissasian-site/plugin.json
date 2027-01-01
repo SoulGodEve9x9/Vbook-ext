@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "KissAsian",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://kissasian.site",
+    "description": "Watch Asian drama English sub on KissAsian.site",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?kissasian\\.site/[a-z0-9\\-]+/?/?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://kissasian.site",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

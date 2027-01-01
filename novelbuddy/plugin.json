@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "NovelBuddy Truyện",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://novelbuddy.me",
+    "description": "Read novels on NovelBuddy",
+    "locale": "en",
+    "regexp": "(https?://)?novelbuddy\\.me/titles/[^/]+/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://novelbuddy.me",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "NPR Tin Tức",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://www.npr.org",
+    "description": "NPR qua RSS chính thức",
+    "locale": "en",
+    "type": "news",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "article": "article.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.npr.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

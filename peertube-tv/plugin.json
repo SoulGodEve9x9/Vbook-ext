@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "PeerTube TV",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://peertube.tv",
+    "description": "PeerTube.TV - free video",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?peertube\\.tv(/videos/watch/[0-9a-f-]{36})",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://peertube.tv",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

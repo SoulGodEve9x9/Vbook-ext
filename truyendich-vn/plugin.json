@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Truyện Dịch VN",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://truyendich.vn",
+    "description": "Đọc truyện chữ trên TruyenDich VN (truyendich.vn)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?truyendich\\.vn/[^/?#]+/?(\\?[^#]*)?(#.*)?$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "page": "page.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://truyendich.vn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

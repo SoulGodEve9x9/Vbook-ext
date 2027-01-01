@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "CNA Tin Tức",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://www.channelnewsasia.com",
+    "description": "Channel NewsAsia qua RSS chính thức",
+    "locale": "en",
+    "type": "news",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "article": "article.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.channelnewsasia.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

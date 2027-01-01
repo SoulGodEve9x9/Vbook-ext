@@ -1,0 +1,1 @@
+function execute() { return Response.success([{"title": "Romance", "input": "/stories/Romance-novels", "script": "search.js"}, {"title": "Fantasy", "input": "/stories/Fantasy-novels", "script": "search.js"}, {"title": "Werewolf", "input": "/stories/Werewolf-novels", "script": "search.js"}]); }

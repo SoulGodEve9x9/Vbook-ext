@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Kiếm Hiệp",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://kiemhiep.net",
+    "description": "Đọc truyện chữ trên Kiếm Hiệp (kiemhiep.net)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?kiemhiep\\.net/truyen/[^/?#]+/?(\\?[^#]*)?(#.*)?$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://kiemhiep.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

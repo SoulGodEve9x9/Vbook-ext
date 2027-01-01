@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Thư Viện Gutenberg",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://www.gutenberg.org",
+    "description": "Read novels on Project Gutenberg",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?gutenberg\\.org/ebooks/\\d+/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.gutenberg.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

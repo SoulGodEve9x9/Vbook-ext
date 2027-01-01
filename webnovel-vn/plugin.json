@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Webnovel Việt",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://webnovel.vn",
+    "description": "Đọc truyện chữ trên Webnovel VN (webnovel.vn)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?webnovel\\.vn/[^/?#]+/?(\\?[^#]*)?(#.*)?$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "page": "page.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://webnovel.vn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Phi Thố Phim Ảnh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://feitu.tv",
+    "description": "飞兔影视 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?feitu\\.tv(/detail/\\d+/[^/]+/?)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://feitu.tv",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Truyện Cổ Tích",
+    "author": "Nahona",
+    "version": 3,
+    "source": "https://cotich.net",
+    "description": "Đọc truyện chữ trên Truyện Cổ Tích (cotich.net)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?cotich\\.net/.+\\.html$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://cotich.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Hoàng Kim Ốc Truyện",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://tw.hjwzw.com",
+    "description": "Đọc truyện chữ Trung Quốc trên tw.hjwzw.com (hjwzw-tw, utf-8)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?tw\\.hjwzw\\.com/Book/\\d+/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://tw.hjwzw.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

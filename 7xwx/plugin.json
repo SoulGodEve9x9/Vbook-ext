@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Thất Tinh Văn Học",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.7xwx.com",
+    "description": "Đọc truyện chữ Trung Quốc trên www.7xwx.com (biquge-listmain, gbk)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?www\\.7xwx\\.com/shu/\\d+\\.html/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.7xwx.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Truyện Cổ Tích VN",
+    "author": "Nahona",
+    "version": 3,
+    "source": "https://truyencotich.vn",
+    "description": "Đọc truyện chữ trên Truyện Cổ Tích VN (truyencotich.vn)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?truyencotich\\.vn/.+\\.html$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://truyencotich.vn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Truyện Bách Hợp",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://truyenbachhop.com",
+    "description": "Đọc truyện chữ trên Truyện Bách Hợp (truyenbachhop.com)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?truyenbachhop\\.com/tap/[^/?#]+/?(\\?[^#]*)?(#.*)?$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://truyenbachhop.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

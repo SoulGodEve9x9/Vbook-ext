@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Thế Giới Mới",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://thegioimoiomninovel.id.vn",
+    "description": "Đọc truyện chữ trên Thế Giới Mới (thegioimoiomninovel.id.vn)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?thegioimoiomninovel\\.id\\.vn/story/[^/?#]+/?(\\?[^#]*)?(#.*)?$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://thegioimoiomninovel.id.vn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

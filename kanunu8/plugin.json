@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Nỗ Nỗ Thư Phường",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.kanunu8.com",
+    "description": "Đọc truyện chữ Trung Quốc trên www.kanunu8.com (kanunu, gbk)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?www\\.kanunu8\\.com/(book\\d*|101)/[^/]+/(index\\.html)?/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.kanunu8.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

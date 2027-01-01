@@ -1,0 +1,1 @@
+function execute(){return Response.success([{title:"Lịch sử",input:"history",script:"search.js"},{title:"Tin tức",input:"news",script:"search.js"},{title:"Hài",input:"comedy",script:"search.js"},{title:"Công nghệ",input:"technology",script:"search.js"},{title:"True Crime",input:"true crime",script:"search.js"}]);}

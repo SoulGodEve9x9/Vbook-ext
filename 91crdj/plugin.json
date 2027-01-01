@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "91 Phim Ngắn Người Lớn",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://91crdjai.com",
+    "description": "91成人短剧 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?91crdjai\\.com(/(duanju|manju|zhenrenju)/\\d+-[a-z0-9-]+/?)",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://91crdjai.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Cartoon18 Truyện Tranh",
+    "author": "Nahona",
+    "version": 3,
+    "source": "https://www.cartoon18.com",
+    "regexp": "(www.)?cartoon18.com/v/(.*?)",
+    "description": "cartoon18",
+    "locale": "zh_CN",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "search": "search.js",
+    "chap": "chap.js"
+  }
+}

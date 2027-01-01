@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "E Truyện",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://etruyen.online",
+    "description": "Đọc truyện chữ trên Etruyen (etruyen.online)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?etruyen\\.online/truyen/[^/?#]+/?(\\?[^#]*)?(#.*)?$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://etruyen.online",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

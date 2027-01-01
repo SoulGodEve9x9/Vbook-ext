@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "MangaPanda Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://mangapanda.onl",
+    "description": "Đọc truyện tranh trên MangaPanda",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?mangapanda\\.onl/manga/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://mangapanda.onl",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "MangaFreak Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://ww3.mangafreak.me",
+    "description": "Đọc truyện tranh trên MangaFreak",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?ww3\\.mangafreak\\.me/Manga/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://ww3.mangafreak.me",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

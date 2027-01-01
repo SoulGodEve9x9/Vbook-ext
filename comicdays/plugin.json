@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Truyện Tranh Comic DAYS",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://comic-days.com",
+    "description": "Đọc truyện tranh trên Comic DAYS",
+    "locale": "ja",
+    "regexp": "(https?://)?(www\\.)?comic\\-days\\.com/episode/\\d+(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://comic-days.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

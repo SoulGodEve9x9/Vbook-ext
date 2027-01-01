@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "GoodNovel Truyện",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.goodnovel.com",
+    "description": "Read novels on GoodNovel",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?goodnovel\\.com/book/[^/]+/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.goodnovel.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

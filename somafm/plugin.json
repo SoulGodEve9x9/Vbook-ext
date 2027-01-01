@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "SomaFM Nhạc",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://somafm.com",
+    "description": "Radio trực tuyến SomaFM qua channels.json",
+    "locale": "en",
+    "type": "audio",
+    "nsfw": false,
+    "encrypt": true,
+    "regexp": "(https?://)?(www\\.)?somafm\\.com/[a-z0-9-]+/?"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://somafm.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+function execute(){return Response.success([{title:"Trang chủ",input:"",script:"explore.js",type:"explore"},{title:"Mới nhất",input:"https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",script:"search.js"}]);}

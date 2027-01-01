@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "Mê Truyện Chữ",
+    "author": "Nahona",
+    "version": 7,
+    "source": "https://metruyenchu.com.vn/",
+    "regexp": "(www.)?metruyenchu.com.vn/[^/]+/?$",
+    "description": "Đọc truyện trên MeTruyenChu (bản viết lại plaintext, thay bản mã hoá không verify được)",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "novel"
+  },
+  "script": {
+    "home": "home.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "search": "search.js",
+    "genre": "genre.js",
+    "chap": "chap.js"
+  }
+}

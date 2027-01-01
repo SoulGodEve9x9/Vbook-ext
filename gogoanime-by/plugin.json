@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Gogoanime BY",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://gogoanime.by",
+    "description": "Gogoanime BY - free video",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?gogoanime\\.by(/category/[^/]+/)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://gogoanime.by",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

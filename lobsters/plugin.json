@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "Lobsters Diễn Đàn",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://lobste.rs",
+    "description": "Diễn đàn Lobsters qua JSON công khai",
+    "locale": "en",
+    "type": "forum",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "posts": "posts.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://lobste.rs",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

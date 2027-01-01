@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "The Conversation Tin Tức",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://theconversation.com",
+    "description": "The Conversation qua Atom feed chính thức",
+    "locale": "en",
+    "type": "news",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "article": "article.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://theconversation.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

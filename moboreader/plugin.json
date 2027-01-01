@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "MoboReader Truyện",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.moboreader.com",
+    "description": "Read novels on MoboReader",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?moboreader\\.com/bookDetail/\\d+/[^/]+/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.moboreader.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

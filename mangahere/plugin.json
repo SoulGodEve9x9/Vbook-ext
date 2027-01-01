@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "MangaHere Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "http://www.mangahere.cc",
+    "description": "Đọc truyện tranh trên MangaHere",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?mangahere\\.cc/manga/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "http://www.mangahere.cc",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

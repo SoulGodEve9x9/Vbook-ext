@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Truyện Tranh Earth Star",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://comic-earthstar.com",
+    "description": "Đọc truyện tranh trên コミック アース・スター",
+    "locale": "ja",
+    "regexp": "(https?://)?(www\\.)?comic-earthstar\\.com/episode/\\d+(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://comic-earthstar.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

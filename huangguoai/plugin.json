@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Hoàng Quả Phim Ngắn AI",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://huangguoai.com",
+    "description": "黄果短剧 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?huangguoai\\.com(/video/\\d+/?)",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://huangguoai.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

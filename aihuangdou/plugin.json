@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Hoàng Đào Phim Ngắn",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://aihuangdou.com",
+    "description": "黄桃短剧 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?aihuangdou\\.com(/drama/\\d+/?)",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://aihuangdou.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

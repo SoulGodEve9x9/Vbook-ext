@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Anitaku Anime",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://anitaku.io",
+    "description": "Watch anime online free in HD on Anitaku",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?anitaku\\.io/series/[^/]+/?/?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://anitaku.io",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

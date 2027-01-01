@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "MX Động Mạn",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.mxdm2.com",
+    "description": "MX动漫 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?mxdm2\\.com(/index\\.php/vod/detail/id/\\d+\\.html)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.mxdm2.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

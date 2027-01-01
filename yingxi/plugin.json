@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Ảnh Tịch Phim",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://yingxivod.com",
+    "description": "影夕视频 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?yingxivod\\.com(/vod/detail/id/\\d+\\.html)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://yingxivod.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

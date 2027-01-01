@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Anime TV Việt",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://animetvn.gay",
+    "description": "Xem anime Vietsub trên AnimeTVN",
+    "locale": "vi",
+    "regexp": "(https?://)?(www\\.)?animetvn\\.gay/thong-tin-phim/[^/]+\\.html/?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://animetvn.gay",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

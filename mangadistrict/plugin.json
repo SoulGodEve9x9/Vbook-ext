@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "MangaDistrict Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://mangadistrict.com",
+    "description": "Đọc truyện tranh trên MangaDistrict",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?mangadistrict\\.com/series/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://mangadistrict.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

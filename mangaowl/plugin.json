@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "MangaOwl Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://mangaowl.io",
+    "description": "Đọc truyện tranh trên MangaOwl",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?mangaowl\\.io/read-1/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://mangaowl.io",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

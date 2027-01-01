@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Rổ Phim HD",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://rophimhd.com",
+    "description": "Xem phim Vietsub trên RoPhimHD (nguồn KKPhim/phimapi)",
+    "locale": "vi",
+    "regexp": "(https?://)?(www\\.)?rophimhd\\.com/phim/[^/]+/?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://rophimhd.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

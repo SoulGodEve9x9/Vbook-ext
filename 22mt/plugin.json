@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "22MT Truyện Trung",
+    "author": "Nahona",
+    "version": 3,
+    "source": "https://www.22mt.net",
+    "regexp": "(www.)?22mt.net/[^/]+/?$",
+    "description": "墨坛文学网 (v2: sửa layout mới, toc/chap phân trang)",
+    "locale": "zh_CN",
+    "language": "javascript",
+    "type": "chinese_novel"
+  },
+  "script": {
+    "home": "home.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "chap": "chap.js",
+    "page": "page.js"
+  }
+}

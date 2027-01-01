@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "ILoveManga Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://ilovemanga.to",
+    "description": "Đọc truyện tranh trên ILoveManga",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?ilovemanga\\.to/title/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://ilovemanga.to",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

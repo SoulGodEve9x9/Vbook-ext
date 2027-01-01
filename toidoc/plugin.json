@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Tôi Đọc Truyện",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://toidoc.vn",
+    "description": "Đọc truyện chữ trên Toidoc (toidoc.vn)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?toidoc\\.vn/[^/?#]+/?(\\?[^#]*)?(#.*)?$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://toidoc.vn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

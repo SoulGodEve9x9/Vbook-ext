@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "Soha Tin Tức",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://soha.vn",
+    "description": "Đọc tin tức Soha qua RSS chính thức",
+    "locale": "vi",
+    "type": "news",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "article": "article.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://soha.vn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

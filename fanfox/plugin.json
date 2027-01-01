@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "FanFox Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://fanfox.net",
+    "description": "Đọc truyện tranh trên FanFox",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?fanfox\\.net/manga/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://fanfox.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

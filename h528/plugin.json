@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "H528 Truyện",
+    "author": "Nahona",
+    "version": 3,
+    "source": "http://www.h528.com",
+    "regexp": "(www.)?h528.com/post/\\d+.html",
+    "description": "",
+    "locale": "zh_CN",
+    "language": "javascript",
+    "type": "chinese_novel",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "chap": "chap.js"
+  }
+}

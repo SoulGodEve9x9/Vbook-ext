@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "PhimFun TV",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://phimfun.tv",
+    "description": "Xem phim Vietsub, thuyết minh trên PhimFun",
+    "locale": "vi",
+    "regexp": "(https?://)?(www\\.)?phimfun\\.tv/phim/[^/]+-\\d+/?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://phimfun.tv",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

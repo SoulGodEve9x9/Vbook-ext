@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Vân Hiên Các Tiểu Thuyết",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.yunxuange.cc",
+    "description": "Đọc truyện chữ Trung Quốc trên www.yunxuange.cc (biquge-bootstrap, utf-8)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?www\\.yunxuange\\.cc/files/article/html/\\d+/\\d+//?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.yunxuange.cc",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

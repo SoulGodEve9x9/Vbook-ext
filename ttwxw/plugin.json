@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Thiên Thiên Văn Học",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.ttwxw.com",
+    "description": "Đọc truyện chữ Trung Quốc trên www.ttwxw.com (biquge-listmain, gbk)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?www\\.ttwxw\\.com/html/\\d+//?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.ttwxw.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

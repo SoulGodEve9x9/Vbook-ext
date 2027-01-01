@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Blender Phim",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://video.blender.org",
+    "description": "Blender Video - free video",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?video\\.blender\\.org(/videos/watch/[0-9a-f-]{36})",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://video.blender.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

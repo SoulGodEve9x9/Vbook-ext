@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "MoboReels Phim Ngắn",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://www.moboreels.com",
+    "description": "MoboReels - free video",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?moboreels\\.com(/drama/[^/]+-\\d+)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.moboreels.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

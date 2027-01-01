@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Aki Anime",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.akianime.com",
+    "description": "AkiAnime - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?akianime\\.com(/bgmdetail/[A-Za-z0-9]+\\.html)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.akianime.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

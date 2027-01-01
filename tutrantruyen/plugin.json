@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Tu Trân Truyện",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://tutrantruyen.com",
+    "description": "Đọc truyện chữ trên Tu Trân Truyện (tutrantruyen.com)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?tutrantruyen\\.com/truyen/[^/?#]+/?(\\?[^#]*)?(#.*)?$",
+    "type": "novel",
+    "nsfw": false,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://tutrantruyen.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

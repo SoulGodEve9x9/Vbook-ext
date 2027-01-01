@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Mangakoma Truyện Tranh",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://mangakoma.com",
+    "description": "Đọc truyện tranh trên Mangakoma",
+    "locale": "ja",
+    "regexp": "(https?://)?(www\\.)?mangakoma\\.com/manga/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://mangakoma.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

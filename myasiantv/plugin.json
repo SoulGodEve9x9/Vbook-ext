@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "MyAsianTV Phim Châu Á",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www17.myasiantv.tv",
+    "description": "Watch Asian drama, movies and shows in HD on MyAsianTV",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?www17\\.myasiantv\\.tv/(show|kshow|movies|tv-series)/[^/]+/?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www17.myasiantv.tv",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "This American Life Podcast",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://www.thisamericanlife.org",
+    "description": "This American Life qua podcast RSS chính thức",
+    "locale": "en",
+    "type": "audio",
+    "nsfw": false,
+    "encrypt": true,
+    "regexp": "(https?://)?(www\\.)?thisamericanlife\\.org/podcast-episode\\?.*"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.thisamericanlife.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

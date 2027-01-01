@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "Diễn Đàn Python",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://discuss.python.org",
+    "description": "Diễn đàn Python.org (Discourse)",
+    "locale": "en",
+    "type": "forum",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "posts": "posts.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://discuss.python.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

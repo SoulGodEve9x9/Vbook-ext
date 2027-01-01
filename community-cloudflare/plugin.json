@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "Diễn Đàn Cloudflare",
+    "author": "Nahona",
+    "version": 4,
+    "source": "https://community.cloudflare.com",
+    "description": "Cloudflare Community (Discourse)",
+    "locale": "en",
+    "type": "forum",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "posts": "posts.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://community.cloudflare.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

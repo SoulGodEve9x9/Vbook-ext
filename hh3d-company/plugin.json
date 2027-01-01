@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "HH3D Company Hoạt Hình",
+    "author": "Nahona",
+    "version": 5,
+    "source": "https://www.hh3d.company",
+    "description": "Hoạt hình 3D Trung Quốc Vietsub, thuyết minh trên HH3D",
+    "locale": "vi",
+    "regexp": "(https?://)?(www\\.)?(www\\.)?hh3d\\.company/[a-z0-9\\-]+/?",
+    "type": "video",
+    "format": "series",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.hh3d.company",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}
