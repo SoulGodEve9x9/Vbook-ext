@@ -6,6 +6,7 @@ load("llm.js");
 function execute() {
     var choice = llmChoice();
     Log.log("Model config: " + choice.label);
+    Log.log("Mức suy nghĩ: " + choice.level);
     Log.log("Slug sẽ gửi: " + choice.slug);
     Log.log("thinking_effort: " + (choice.effort || "(không gửi — Tức Thì)"));
     var browser = Engine.newBrowser();

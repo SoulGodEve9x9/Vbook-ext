@@ -13,28 +13,36 @@ var LLM_BUSY_WAIT = 20 * 60000;
 var museTick = null;
 
 function llmAddProviderConfig(config) {
-    var labels = [];
+    var labels = [], levels = [];
     for (var i = 0; i < GPT_MODELS.length; i++) labels.push(GPT_MODELS[i].label);
+    for (var j = 0; j < GPT_LEVELS.length; j++) levels.push(GPT_LEVELS[j].label);
     config[translationConfigKey("gpt_model")] = {
         title: "Model ChatGPT",
-        subtitle: "Mặc định GPT 6.2 Tức Thì. Trung Bình/Cao tốn hạn mức suy nghĩ của Plus; Tức Thì không tính vào hạn mức đó.",
+        subtitle: "Model là hệ thống trả lời; mức suy nghĩ chọn riêng ở dưới. Mặc định GPT-6.2 (Chat). Danh sách đủ model Plus còn trong picker (kể cả Work/Older); GPT-6 Pro cần gói Pro.",
         default: GPT_DEFAULT_LABEL,
         mode: "select",
         values: labels
     };
+    config[translationConfigKey("gpt_level")] = {
+        title: "Mức suy nghĩ (thinking level)",
+        subtitle: "Tức Thì nhanh và không tính hạn mức suy nghĩ. Plus ở Chat có Tức Thì/Trung Bình/Cao; Astra có Nhẹ/Trung Bình. Rất Cao/Tối Đa thường cần gói cao hơn hoặc chọn model theo tên ở Work.",
+        default: GPT_DEFAULT_LEVEL,
+        mode: "select",
+        values: levels
+    };
     config[translationConfigKey("gpt_custom_slug")] = {
         title: "Slug model tuỳ chỉnh (để trống = theo model trên)",
-        subtitle: "Điền khi OpenAI đổi slug, ví dụ gpt-6-2. Slug này ghi đè lựa chọn model.",
+        subtitle: "Điền khi OpenAI đổi slug web, ví dụ gpt-6-2. Slug này ghi đè lựa chọn model.",
         default: "",
         mode: "input",
         format: "text"
     };
     config[translationConfigKey("gpt_effort")] = {
-        title: "Mức suy nghĩ (thinking_effort)",
-        subtitle: "Mặc định theo model. min/standard/extended/max là thang của ChatGPT web.",
-        default: "Mặc định theo model",
+        title: "thinking_effort tuỳ chỉnh",
+        subtitle: "Mặc định theo mức suy nghĩ. Thang web: min/standard/extended/max.",
+        default: "Mặc định theo mức",
         mode: "select",
-        values: ["Mặc định theo model", "Không gửi", "min", "standard", "extended", "max"]
+        values: ["Mặc định theo mức", "Không gửi", "min", "standard", "extended", "max"]
     };
     config[translationConfigKey("keep_side_chat")] = {
         title: "Giữ cuộc trò chuyện theo truyện",
@@ -45,11 +53,12 @@ function llmAddProviderConfig(config) {
 }
 
 function llmChoice() {
-    var label = "", slug = "", effort = "";
+    var label = "", level = "", slug = "", effort = "";
     try { label = localConfig.getItem(translationConfigKey("gpt_model")) || ""; } catch (e) {}
+    try { level = localConfig.getItem(translationConfigKey("gpt_level")) || ""; } catch (e0) {}
     try { slug = localConfig.getItem(translationConfigKey("gpt_custom_slug")) || ""; } catch (e2) {}
     try { effort = localConfig.getItem(translationConfigKey("gpt_effort")) || ""; } catch (e3) {}
-    return gptModelChoice(label || GPT_DEFAULT_LABEL, slug, effort);
+    return gptModelChoice(label || GPT_DEFAULT_LABEL, level, slug, effort);
 }
 
 function llmNormalizeModel(model) {

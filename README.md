@@ -267,7 +267,7 @@ ChatGPT Translate [Fast] có thể dùng Baidu làm phương án dự phòng khi
 
 | Extension | Hướng dịch | Phiên bản | Tải |
 |---|---|---:|---|
-| [ChatGPT Translate [Fast]](chatgpt-translate-fast/) | Trung → Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chatgpt-translate-fast/plugin.zip) |
+| [ChatGPT Translate [Fast]](chatgpt-translate-fast/) | Trung → Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chatgpt-translate-fast/plugin.zip) |
 
 </details>
 

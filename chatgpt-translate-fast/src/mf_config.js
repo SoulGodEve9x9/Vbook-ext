@@ -85,8 +85,11 @@ function mfShortLabel(key,field){
     case "gpt_custom_slug":
         field.title="Slug model tuỳ chỉnh";
         break;
-    case "gpt_effort":
+    case "gpt_level":
         field.title="Mức suy nghĩ";
+        break;
+    case "gpt_effort":
+        field.title="thinking_effort tuỳ chỉnh";
         break;
     case "keep_side_chat":
         field.subtitle="Mỗi truyện dùng lại một cuộc trò chuyện ChatGPT.";

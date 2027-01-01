@@ -485,9 +485,9 @@
     {
       "name": "ChatGPT Translate [Fast]",
       "author": "Nahona",
-      "version": 1,
+      "version": 2,
       "source": "https://chatgpt.com",
-      "description": "Dịch Trung–Việt bằng tài khoản ChatGPT Plus, model chọn ở config, mặc định GPT 6.2 Tức Thì.",
+      "description": "Dịch Trung–Việt bằng tài khoản ChatGPT Plus. Model và mức suy nghĩ chọn riêng ở config, mặc định GPT-6.2 + Tức Thì.",
       "type": "translate",
       "locale": "global",
       "nsfw": false,

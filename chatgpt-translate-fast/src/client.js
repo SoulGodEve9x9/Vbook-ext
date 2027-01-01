@@ -7,34 +7,78 @@
 
 var GPT_HOME = "https://chatgpt.com/";
 
-// Model choices shown in config. slug = ChatGPT web model slug sent in the
-// conversation body; effort = root thinking_effort value ("" = omit, the
-// Instant lane). Web slugs observed Dec 2026: Instant gpt-6-2, thinking
-// gpt-6-2-thinking-wm; effort ladder min < standard < extended < max.
+// Model and thinking level are two separate axes in the ChatGPT picker.
+// Model = which system answers; level (Instant/Light/Medium/High/...) = how
+// long it thinks. Plus lineup checked 2027-01-01 against OpenAI Help Center
+// "Choosing a model in ChatGPT" + model release notes (combined Chat+Work
+// picker, Dec 2026). Retired and therefore NOT listed: GPT-5.6 Sol/Terra
+// (23 Dec 2026), GPT-5.5/Pro (14 Oct 2026), GPT-5.4/mini, GPT-5.3, GPT-5.2,
+// GPT-4.5, o3, GPT-5.1, GPT-5, GPT-4o/4.1, o4-mini.
+// Web slugs: chat lanes use dashes (gpt-6-2 instant, gpt-6-2-thinking-wm
+// thinking — seen in Plus conversation export Dec 2026; gpt-6-thinking,
+// gpt-6-pro, gpt-5-6 seen in captures); Work lanes use -wm suffix
+// (gpt-6-astra-wm, gpt-6-luna-wm, gpt-6.1-sol-wm seen in captures; the rest
+// follow the same pattern, unverified live — custom slug overrides).
+// thinking_effort ladder (web): min < standard < extended < max.
 var GPT_MODELS = [
-    { label: "GPT 6.2 Tức Thì", slug: "gpt-6-2", effort: "" },
-    { label: "GPT 6.2 Trung Bình", slug: "gpt-6-2-thinking-wm", effort: "standard" },
-    { label: "GPT 6.2 Cao", slug: "gpt-6-2-thinking-wm", effort: "extended" },
-    { label: "GPT 6 Tức Thì", slug: "gpt-6", effort: "" },
-    { label: "GPT 5.6 Sol Tức Thì", slug: "gpt-5-6", effort: "" },
-    { label: "Tuỳ chỉnh (slug bên dưới)", slug: "", effort: "" }
+    { label: "GPT-6.2 (Chat)", instantSlug: "gpt-6-2", thinkingSlug: "gpt-6-2-thinking-wm", note: "Plus, mặc định" },
+    { label: "GPT-6.3 Astra", instantSlug: "gpt-6.3-astra-wm", thinkingSlug: "gpt-6.3-astra-wm", note: "Plus: Nhẹ/Trung Bình" },
+    { label: "GPT-6.2 Astra", instantSlug: "gpt-6.2-astra-wm", thinkingSlug: "gpt-6.2-astra-wm", note: "Plus (Work)" },
+    { label: "GPT-6.2 Sol (Work)", instantSlug: "gpt-6.2-sol-wm", thinkingSlug: "gpt-6.2-sol-wm", note: "Plus (Work)" },
+    { label: "GPT-6.1 Sol", instantSlug: "gpt-6.1-sol-wm", thinkingSlug: "gpt-6.1-sol-wm", note: "Plus (Work)" },
+    { label: "GPT-6.1 Terra", instantSlug: "gpt-6.1-terra-wm", thinkingSlug: "gpt-6.1-terra-wm", note: "Plus (Work)" },
+    { label: "GPT-6 (Chat, GPT-6 Sol)", instantSlug: "gpt-6", thinkingSlug: "gpt-6-thinking", note: "Plus" },
+    { label: "GPT-6 Astra", instantSlug: "gpt-6-astra-wm", thinkingSlug: "gpt-6-astra-wm", note: "Plus hạn mức giới hạn (Work)" },
+    { label: "GPT-6 Sol (Work)", instantSlug: "gpt-6-sol-wm", thinkingSlug: "gpt-6-sol-wm", note: "Plus (Work)" },
+    { label: "GPT-6 Luna", instantSlug: "gpt-6-luna-wm", thinkingSlug: "gpt-6-luna-wm", note: "Plus, nhanh" },
+    { label: "GPT-5.6 Luna", instantSlug: "gpt-5-6", thinkingSlug: "gpt-5-6-t-mini", note: "Plus (Work/Codex), model cũ còn lại" },
+    { label: "GPT-6 Pro (cần gói Pro)", instantSlug: "gpt-6-pro", thinkingSlug: "gpt-6-pro", note: "Chỉ Pro/Business/Enterprise" },
+    { label: "Tuỳ chỉnh (slug bên dưới)", instantSlug: "", thinkingSlug: "", note: "" }
 ];
-var GPT_DEFAULT_LABEL = "GPT 6.2 Tức Thì";
+var GPT_DEFAULT_LABEL = "GPT-6.2 (Chat)";
+// Thinking levels. effort "" = omit thinking_effort (Instant lane).
+// Plus in Chat: Instant/Medium/High; Extra High and Pro level are not on
+// Plus. Astra on Plus: Light/Medium on the default slider.
+var GPT_LEVELS = [
+    { label: "Tức Thì (Instant)", effort: "", thinking: false },
+    { label: "Nhẹ (Light/Low)", effort: "min", thinking: true },
+    { label: "Trung Bình (Medium)", effort: "standard", thinking: true },
+    { label: "Cao (High)", effort: "extended", thinking: true },
+    { label: "Rất Cao (Extra High, Plus thường không có)", effort: "max", thinking: true },
+    { label: "Tối Đa (Max, Work/Codex)", effort: "max", thinking: true }
+];
+var GPT_DEFAULT_LEVEL = "Tức Thì (Instant)";
+// v1 stored combined labels; map them onto the two axes.
+var GPT_LEGACY_LABELS = {
+    "GPT 6.2 Tức Thì": ["GPT-6.2 (Chat)", "Tức Thì (Instant)"],
+    "GPT 6.2 Trung Bình": ["GPT-6.2 (Chat)", "Trung Bình (Medium)"],
+    "GPT 6.2 Cao": ["GPT-6.2 (Chat)", "Cao (High)"],
+    "GPT 6 Tức Thì": ["GPT-6 (Chat, GPT-6 Sol)", "Tức Thì (Instant)"],
+    "GPT 5.6 Sol Tức Thì": ["GPT-6.2 (Chat)", "Tức Thì (Instant)"]
+};
 
-function gptModelChoice(label, customSlug, customEffort) {
+function gptModelChoice(label, levelLabel, customSlug, customEffort) {
+    if (GPT_LEGACY_LABELS[label]) {
+        if (!levelLabel) levelLabel = GPT_LEGACY_LABELS[label][1];
+        label = GPT_LEGACY_LABELS[label][0];
+    }
     var chosen = GPT_MODELS[0];
     for (var i = 0; i < GPT_MODELS.length; i++) {
         if (GPT_MODELS[i].label === label) { chosen = GPT_MODELS[i]; break; }
     }
-    var slug = chosen.slug;
-    var effort = chosen.effort;
+    var level = GPT_LEVELS[0];
+    for (var j = 0; j < GPT_LEVELS.length; j++) {
+        if (GPT_LEVELS[j].label === levelLabel) { level = GPT_LEVELS[j]; break; }
+    }
+    var slug = level.thinking ? chosen.thinkingSlug : chosen.instantSlug;
+    var effort = level.effort;
     if (customSlug && String(customSlug).trim()) slug = String(customSlug).trim();
-    if (customEffort && String(customEffort).trim() && String(customEffort).trim() !== "Mặc định theo model") {
+    if (customEffort && String(customEffort).trim() && String(customEffort).trim() !== "Mặc định theo mức") {
         effort = String(customEffort).trim();
         if (effort === "Không gửi") effort = "";
     }
     if (!slug) slug = "gpt-6-2";
-    return { label: chosen.label, slug: slug, effort: effort };
+    return { label: chosen.label, level: level.label, slug: slug, effort: effort };
 }
 
 // Parse SSE payloads of /backend-api/f/conversation (v1 delta encoding and
@@ -89,7 +133,7 @@ function gptErrorMessage(status, bodyText) {
         return "ChatGPT: đã chạm giới hạn Plus cho model/mức suy nghĩ này. Chờ ít phút hoặc chuyển về GPT 6.2 Tức Thì.";
     }
     if (status === 403 && /model|entitlement|not available|subscription/i.test(body)) {
-        return "ChatGPT: tài khoản không có quyền dùng model đã chọn. Kiểm tra gói Plus hoặc đổi model/slug trong config.";
+        return "ChatGPT: tài khoản không có quyền dùng model/mức suy nghĩ đã chọn (ví dụ GPT-6 Pro hoặc Rất Cao cần gói Pro). Đổi model/mức trong config.";
     }
     if (status === 403) {
         return "ChatGPT: bị chặn kiểm tra chống bot (403). Mở chatgpt.com trong trình duyệt vBook, gửi thử một tin nhắn rồi dịch lại.";
@@ -122,7 +166,7 @@ function gptPageProgram(slug, effort) {
         + "  }).catch(function(e){S.error=String(e);S.done=true;});}"
         + "  return p;"
         + "};"
-        + "fetch('/api/auth/session',{credentials:'include'}).then(function(r){return r.json();})"
+        + "if(EFFORT){try{fetch('/backend-api/settings/user_last_used_model_config?model_slug='+encodeURIComponent(SLUG)+'&thinking_effort='+encodeURIComponent(EFFORT),{method:'PATCH',credentials:'include'}).catch(function(){});}catch(e){}}"+"fetch('/api/auth/session',{credentials:'include'}).then(function(r){return r.json();})"
         + "  .then(function(j){S.session=j&&j.accessToken?'signed-in':'signed-out';"
         + "    S.plan=(j&&j.account&&(j.account.planType||j.account.plan_type))||'';})"
         + "  .catch(function(){S.session='unknown';});"
@@ -259,6 +303,7 @@ function gptProbe(browser, choice) {
         session: snap.session || "unknown",
         plan: snap.plan || "",
         slug: choice.slug,
+        level: choice.level || "",
         effort: choice.effort || "(không gửi — Tức Thì)",
         url: snap.url || GPT_HOME
     };
