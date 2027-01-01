@@ -1,4 +1,4 @@
-let SITE = {"base": "https://7mmtv.sx", "mode": "7mm", "format": "stream", "detailRe": "^/zh/[a-z_]+_content/\\d+/[^/]+\\.html$", "epRe": "", "tocMode": "single", "listPath": "/zh/chinese_list/all/1.html", "searchPath": "/zh/searchform_search/all/index.html?search_keyword={q}", "tabs": [["中文字幕", "/zh/chinese_list/all/1.html"], ["有码", "/zh/censored_list/all/1.html"], ["无码", "/zh/uncensored_list/all/1.html"]], "pageSuffix": "", "name": "7mmtv"};
+let SITE = {"base": "https://7mmtv.sx", "mode": "7mm", "format": "stream", "detailRe": "^/zh/[a-z_]+_content/\\d+/[^/]+\\.html$", "epRe": "", "tocMode": "single", "listPath": "/zh/chinese_list/all/1.html", "searchPath": "/zh/searchform_search/all/index.html", "searchPost": "search_type=searchall&search_keyword", "tabs": [["中文字幕", "/zh/chinese_list/all/1.html"], ["有码", "/zh/censored_list/all/1.html"], ["无码", "/zh/uncensored_list/all/1.html"]], "pageSuffix": "", "name": "7mmtv"};
 let BASE_URL = SITE.base;
 try { if (DOMAIN) BASE_URL = DOMAIN.replace(/\/+$/, ""); } catch (error) {}
 function normalizeUrl(url) {

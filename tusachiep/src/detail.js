@@ -8,7 +8,7 @@ function execute(url) {
     if (!name) name = doc.select("meta[property=og:title]").attr("content");
     let cover = doc.select("meta[property=og:image]").attr("content");
     if (!cover) {
-        let img = doc.select("img[itemprop=image], .cover img, .book-cover img, .story-cover img").first();
+        let img = doc.select("img[itemprop=image], .cover img, .book-cover img, .story-cover img, img[src*=cover]").first();
         if (img.size() > 0) cover = imgSrc(img);
     }
     if (!cover) {

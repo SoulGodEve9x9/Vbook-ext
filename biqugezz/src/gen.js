@@ -12,26 +12,17 @@ function execute(url,page) {
 
         let novels = doc.select("#fengtui .bookbox");
 
-        novels.forEach(e => {
+        novels.forEach(function (e) {
 
             let novelUrl = e.select("h4 a").first().attr("href");
 
-            let novelResponse = fetch(novelUrl);
-            if (novelResponse.ok) {
-                let novelDoc = novelResponse.html();
-
-
-                let coverUrl = novelDoc.select(".bookcover img").first().attr("src");
-
-
-                data.push({
+            data.push({
                     name: e.select("h4 a").first().text(),
                     link: novelUrl,
                     description: e.select(".author").first().text(),
-                    cover: coverUrl,
+                    cover: (function(u){let m=String(u).match(/\/(\d+)\/?$/); if(!m) return ""; let id=m[1]; return BASE_URL + "/files/article/image/" + Math.floor(parseInt(id)/1000) + "/" + id + "/" + id + "s.jpg";})(novelUrl),
                     host: BASE_URL
                 });
-            }
         });
         let next = (parseInt(page) + 1).toString();
         return Response.success(data, next);

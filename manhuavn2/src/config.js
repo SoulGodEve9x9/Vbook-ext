@@ -59,7 +59,7 @@ function parseListing(doc, pageUrl) {
         if (!DETAIL_RE.test(path)) return;
         if (EXCLUDE_RE && EXCLUDE_RE.test(path)) return;
         let img = a.select("img").first();
-        let cover = imgSrcOf(img);
+        let cover = imgSrcOf(img); if (!cover) { let st = a.attr("style") || ""; let bm = st.match(/background-image:\s*url\(["']?([^"')]+)["']?\)/i); if (bm) cover = bm[1]; }
         let title = cleanText(a.attr("title") || img.attr("alt") || a.text());
         if (!cover || badTitle(title)) {
             try {
@@ -123,7 +123,11 @@ function tocKeyMatch(path, key) {
     return false;
 }
 function chapNum(name, url) {
-    let m = (name + " " + url).match(/(?:chapter|chuong|episode|ep\.?|ch\.?|c)[-_ ]?(\d+(?:\.\d+)?)/i);
+    let m = url.match(/-chapter-(\d+)(?:-|\.html)/i);
+    if (m) return parseFloat(m[1]);
+    m = url.match(/-chapter-chapter---(\d+)-[\s\S]*?---(\d)(\d+)\.html/i);
+    if (m) return parseFloat(m[1]) + parseInt(m[2]) / parseInt(m[3]);
+    m = (name + " " + url).match(/(?:chapter|chuong|episode|ep\.?|ch\.?|c)[-_ ]?(\d+(?:\.\d+)?)/i);
     if (m) return parseFloat(m[1]);
     m = name.match(/(\d+(?:\.\d+)?)\s*$/);
     return m ? parseFloat(m[1]) : -1;
@@ -240,6 +244,7 @@ function dm5Images(html, pageUrl) {
     return out2;
 }
 function parseChapImages(doc, pageUrl) {
+    let pageImgs=[];let seenP={};doc.select("img").forEach(function(img){let s=imgSrcOf(img);if(!s)return;let u=absUrl(s,pageUrl);if(/g5img/i.test(u)&&!seenP[u]){seenP[u]=true;pageImgs.push(u);}});if(pageImgs.length>=3)return pageImgs;
     let out = [];
     let seen = {};
     function push(u) { if (u && !seen[u]) { seen[u] = true; out.push(u); } }

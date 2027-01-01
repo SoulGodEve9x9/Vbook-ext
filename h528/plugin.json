@@ -2,7 +2,7 @@
   "metadata": {
     "name": "H528 Truyện",
     "author": "Nahona",
-    "version": 3,
+    "version": 4,
     "source": "http://www.h528.com",
     "regexp": "(www.)?h528.com/post/\\d+.html",
     "description": "",

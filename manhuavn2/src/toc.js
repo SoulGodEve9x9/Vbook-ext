@@ -94,5 +94,19 @@ function execute(url) {
     }
     let response = fetch(url);
     if (!response.ok) return Response.error("HTTP " + response.status);
+    let html = response.text();
+    let sidM = html.match(/loadfullchuong\(\$\(this\),'([A-Za-z0-9]+)'\)/);
+    if (sidM) {
+        let r = fetch(BASE_URL + "/Service.asmx/getListChapterOfStory", { method: "POST", headers: { "Content-Type": "application/json; charset=utf-8", "Referer": url }, body: "{ ssid: '" + sidM[1] + "' }" });
+        if (r.ok) {
+            let data = null;
+            try { data = r.json(); } catch (e) {}
+            if (data && data.d) {
+                let doc2 = Html.parse(data.d);
+                let items = parseToc(doc2, url);
+                if (items.length > 0) return Response.success(items);
+            }
+        }
+    }
     return Response.success(parseToc(response.html(), url));
 }

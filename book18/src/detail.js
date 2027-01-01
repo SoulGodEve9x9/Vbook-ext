@@ -12,7 +12,7 @@ function execute(url) {
         var desc = doc.select("meta[name=description]").attr("content");
         return Response.success({
             name: name,
-            cover: "",
+            cover: "https://www.book18.org/logo.png",
             author: author,
             detail: author ? ("\u4f5c\u8005: " + author) : "",
             description: desc || "",

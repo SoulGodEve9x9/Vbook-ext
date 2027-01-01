@@ -5,7 +5,7 @@ function execute(key, page) {
     if (response.ok) {
         let doc = response.html();
         let books = [];
-        doc.select("#videos > div > div").forEach(e => {
+        doc.select("#videos > div > div").forEach(function (e) {
             let img = e.select("img").first().attr("data-src") || e.select("img").first().attr("src");
             books.push({
               name: e.select(".card-body .lines-2 a").first().text(),

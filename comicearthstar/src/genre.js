@@ -8,7 +8,7 @@ function execute() {
     doc.select("a[href]").forEach(function (a) {
         let href = a.attr("href");
         let title = cleanText(a.text());
-        if (!title || title.length > 60) return;
+        if (!title || title.length > 60) return; /* genre junk filter */ if (/^(login|register|sign in|sign up|tags?|series|missing manga|genres?|adult|harem|mature|đề cử|tất cả|all|home|trang chủ)$/i.test(title)) return; if (/(login|register|signup|signin|missing)/i.test(href)) return;
         if (!/(genre|category|the-loai|tag|genres|classify|webtoon-genre|manga-genre|publication-genre)/i.test(href)) return;
         let input = pathOf(absUrl(href, BASE_URL));
         if (seen[input]) return;

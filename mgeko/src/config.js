@@ -42,7 +42,7 @@ function imgSrcOf(img) {
         let v = img.attr(attrs[i]);
         if (v) {
             v = v.split(",")[0].split(" ")[0].trim();
-            if (v && v !== "#" && v.indexOf("data:image") !== 0 && !/pixel|logo|icon|avatar|loading|blank|bg_transparency|defaultuser/i.test(v)) return v;
+            if (v && v !== "#" && v.indexOf("data:image") !== 0 && (!/pixel|logo|icon|avatar|loading|blank|bg_transparency|defaultuser/i.test(v) || v.indexOf("manga_covers") !== -1)) return v;
         }
     }
     return "";

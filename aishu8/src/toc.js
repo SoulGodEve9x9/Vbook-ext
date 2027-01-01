@@ -2,7 +2,7 @@ load('config.js');
 function execute(url) {
     url = normalizeUrl(url);
     let bm = url.match(/\/(\d+)\/(\d+)\/?$/); let needle = bm ? "/" + bm[1] + "/" + bm[2] + "/" : "";
-    let tocUrl = url.replace(/\/+$/, "") + ""; let response = fetch(tocUrl); if (!response.ok) return Response.error("HTTP " + response.status); let doc = response.html();
+    let tocUrl = url.replace(/\/+$/, "") + "/"; let response = fetch(tocUrl); if (!response.ok) return Response.error("HTTP " + response.status); let doc = response.html();
     let scope = doc;
     
     let chapters = []; let seen = {};
@@ -17,6 +17,12 @@ function execute(url) {
         if (low === "start reading" || low === "read now" || low === "continue reading") name = "Chapter 1";
         chapters.push({ name: name || href, url: href, description: "", lock: false, pay: false });
     });
-    chapters.reverse();
+    // Detail page lists chapters ascending (plus a latest-chapter link first,
+    // deduped); sort by chapter id so TOC starts at chapter 1.
+    chapters.sort(function (a, b) {
+        let na = parseInt((a.url.match(/(\d+)\.html$/) || [0, 0])[1]) || 0;
+        let nb = parseInt((b.url.match(/(\d+)\.html$/) || [0, 0])[1]) || 0;
+        return na - nb;
+    });
     return Response.success(chapters);
 }

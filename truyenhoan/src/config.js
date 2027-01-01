@@ -7,7 +7,7 @@ let DETAIL_RE = "^/[^/]+\\.\\d+/$";
 let TOC_MODE = "page_trang";
 let LIST_CHAP_TO_DETAIL = false;
 let REQUIRE_COVER = false;
-let HOME_TABS = [{"title": "Truyện Hot", "input": "/truyen-hot/"}, {"title": "Truyện Full", "input": "/truyen-full/"}, {"title": "Mới Cập Nhật", "input": "/truyen-moi-cap-nhat/"}];
+let HOME_TABS = [{"title": "Trang Chủ", "input": "/"}, {"title": "Truyện Hot", "input": "/truyen-hot/"}, {"title": "Truyện Full", "input": "/truyen-full/"}, {"title": "Mới Cập Nhật", "input": "/truyen-moi-cap-nhat/"}];
 let GENRE_TABS = [{"title": "Tiên Hiệp", "input": "/truyen-tien-hiep/hoan/"}, {"title": "Kiếm Hiệp", "input": "/truyen-kiem-hiep/hoan/"}, {"title": "Ngôn Tình", "input": "/truyen-ngon-tinh/hoan/"}, {"title": "Xuyên Không", "input": "/truyen-xuyen-khong/hoan/"}, {"title": "Đam Mỹ", "input": "/truyen-dam-my/hoan/"}];
 let EXCLUDE_SEGS = [];
 function normalizeUrl(url) {
@@ -29,7 +29,7 @@ function cleanName(t) {
     return t;
 }
 function imgSrc(el) {
-    let attrs = ["data-src", "data-lazy-src", "data-original", "data-cfsrc", "src"];
+    let attrs = ["lazysrc", "data-src", "data-lazy-src", "data-original", "data-cfsrc", "src"];
     for (let i = 0; i < attrs.length; i++) {
         let v = el.attr(attrs[i]);
         if (v && v.indexOf("data:") !== 0 && v.indexOf("pixel") === -1 && v.indexOf("favicon") === -1

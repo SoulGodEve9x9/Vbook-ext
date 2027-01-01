@@ -1,10 +1,10 @@
 let BASE_URL = "https://www.dm5.com";
 try { if (DOMAIN) BASE_URL = DOMAIN.replace(/\/+$/, ""); } catch (error) {}
-let DETAIL_RE = new RegExp("^/manhua-(?!new/|rank/|list/|jp/|kr/|cn/|rexue/|qihuan/|maoxian/)[^/]+/?$");
+let DETAIL_RE = new RegExp("^/manhua-(?!new/|rank/|list|original/|jp/|kr/|cn/|rexue/|aiqing/|xiaoyuan/|maoxian/|hougong/|kehuan/|zhanzheng/|xuanyi/|zhentan/|gaoxiao/|qihuan/|mofa/|dongfangshengui/|lishi/|tongren/|jingji/|jiecao/|jizhan/|rexue-p\\d+/|aiqing-p\\d+/)[^/]+/?$");
 let CHAP_RE = new RegExp("^/m\\d+/?$");
 let EXCLUDE_RE = null;
 let SEARCH_TPL = "/search?title={q}";
-let LIST_PATH = "/manhua-list/";
+let LIST_PATH = "/";
 let GENRE_PATH = "/manhua-rexue/";
 let TOC_MODE = "html";
 let TOC_CONTAINER = ".detail-list-select";
@@ -86,9 +86,11 @@ function parseListing(doc, pageUrl) {
         if (title.length > cur.name.length) cur.name = title.substring(0, 140);
         if (cover && !cur.cover) cur.cover = absUrl(cover, pageUrl);
     });
+    let withCover = 0;
+    for (let i = 0; i < items.length; i++) if (items[i].cover) withCover++;
     let out = [];
     for (let i = 0; i < items.length; i++) {
-        if (items[i].name) {
+        if (items[i].name && (withCover < 5 || items[i].cover)) {
             let item = { name: items[i].name, cover: items[i].cover, link: items[i].link };
             if (IMAGE_REFERRER === "origin") item.referrerpolicy = "origin";
             if (IMAGE_REFERRER === "none") item.referrerpolicy = "no-referrer";
@@ -182,7 +184,7 @@ function parseToc(doc, detailUrl) {
     return sortToc(items);
 }
 function unpackPacked(html) {
-    let m = html.match(/eval\(function \(?p, ?a, ?c, ?k, ?e, ?[dr]\) ?\{[\s\S]*?\}\('([\s\S]*?)', ?(\d+), ?(\d+), ?'([\s\S]*?)'\.split\('\|'\)/);
+    let m = html.match(/eval\(function\s*\(?p,\s*a,\s*c,\s*k,\s*e,\s*[dr]\)\s*\{[\s\S]*?\}\('([\s\S]*?)',\s*(\d+),\s*(\d+),\s*'([\s\S]*?)'\.split\('\|'\)/);
     if (!m) return "";
     let p = m[1];
     let a = parseInt(m[2]);
@@ -206,7 +208,7 @@ function dm5Images(html, pageUrl) {
     let up = unpackPacked(html);
     let gm = up.match(/guidkey=([^;]+);/);
     if (!cid || !gm) return [];
-    let parts = gm[1].match(/'([^']*)'/g) || [];
+    let parts = gm[1].replace(/\\/g, "").match(/'([^']*)'/g) || [];
     let key = "";
     for (let i = 0; i < parts.length; i++) key += parts[i].replace(/'/g, "");
     let origin = BASE_URL;
@@ -268,7 +270,7 @@ function parseChapImages(doc, pageUrl) {
         let src = imgSrcOf(img);
         if (!src) return;
         let u = absUrl(src, pageUrl);
-        if (/logo|icon|avatar|banner|\/ads|pixel|loading|detail-btn|emotion|win-cross|reader-win|last-btn|user-\d|noimage|facebook|yandex|close\.png|fav\.png|\/static\/|static\.|thumb_\d|cover\.jpg|ocover|fbshare|info-loader|400x400|login_dialog|images\/user|apple-touch|close-button|series-thumbnail|episode-thumbnail|mrtx|qrcode|\/dm5\/images\/|thumbnail|cover-image|\/cover\/|pub\/site\/|images_rectangle|featured/i.test(u)) return;
+        if (/logo|icon|avatar|banner|\/ads|pixel|loading|detail-btn|emotion|win-cross|reader-win|last-btn|user-\d|noimage|facebook|yandex|close\.png|fav\.png|\/static\/|static\.|thumb_\d|130x174|180x240|cover\.jpg|ocover|fbshare|info-loader|400x400|login_dialog|images\/user|apple-touch|close-button|series-thumbnail|episode-thumbnail|mrtx|qrcode|\/dm5\/images\/|thumbnail|cover-image|\/cover\/|pub\/site\/|images_rectangle|featured/i.test(u)) return;
         push(u);
     });
     if (out.length === 1) {

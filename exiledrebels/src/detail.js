@@ -9,7 +9,7 @@ function execute(url) {
     
     let fanqieMeta = fanqieDetailMeta(doc);
     return Response.success({
-        name: cleanText(doc.select("h1").text()) || cleanText(doc.select("title").text()),
+        name: cleanText(doc.select("h1").first().text()) || cleanText(doc.select("title").text()),
         author: cleanText(doc.select("").text()),
         cover: absUrl(cover),
         description: doc.select(".entry-content").html() || doc.select("meta[name='description']").attr("content") || doc.select("meta[property='og:description']").attr("content"),

@@ -1,4 +1,4 @@
-let BASE_URL = "http://www.mangahere.cc";
+let BASE_URL = "https://www.mangahere.cc";
 try { if (DOMAIN) BASE_URL = DOMAIN.replace(/\/+$/, ""); } catch (error) {}
 let DETAIL_RE = new RegExp("^/manga/[^/]+/?$");
 let CHAP_RE = new RegExp("^/manga/[^/]+/(v[^/]+/)?c\\d[^/]*/");
@@ -229,7 +229,7 @@ function parseToc(doc, detailUrl) {
     return sortToc(items);
 }
 function unpackPacked(html) {
-    let m = html.match(/eval\(function \(?p, ?a, ?c, ?k, ?e, ?[dr]\) ?\{[\s\S]*?\}\('([\s\S]*?)', ?(\d+), ?(\d+), ?'([\s\S]*?)'\.split\('\|'\)/);
+    let m = html.match(/eval\(function\s*\(?p,\s*a,\s*c,\s*k,\s*e,\s*[dr]\)\s*\{[\s\S]*?\}\('([\s\S]*?)',\s*(\d+),\s*(\d+),\s*'([\s\S]*?)'\.split\('\|'\)/);
     if (!m) return "";
     let p = m[1];
     let a = parseInt(m[2]);
@@ -253,7 +253,7 @@ function dm5Images(html, pageUrl) {
     let up = unpackPacked(html);
     let gm = up.match(/guidkey=([^;]+);/);
     if (!cid || !gm) return [];
-    let parts = gm[1].match(/'([^']*)'/g) || [];
+    let parts = gm[1].replace(/\\/g, "").match(/'([^']*)'/g) || [];
     let key = "";
     for (let i = 0; i < parts.length; i++) key += parts[i].replace(/'/g, "");
     let origin = BASE_URL;

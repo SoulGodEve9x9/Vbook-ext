@@ -17,6 +17,15 @@ function execute(url) {
             if (cards[i].link === url && cards[i].cover) { cover = cards[i].cover.replace(/#script=cover\.js$/, ""); break; }
         }
     }
+    if (!cover) {
+        // Detail poster often sits in an <img alt="<title>"> with no og:image.
+        doc.select("img").forEach(function (img) {
+            if (cover) return;
+            let alt = (img.attr("alt") || "").trim();
+            let src = img.attr("data-original") || img.attr("data-src") || img.attr("src") || "";
+            if (name && alt === name && src && !/logo|\.gif($|\?)/i.test(src)) cover = absUrl(src);
+        });
+    }
     let description = "";
     let ogDesc = doc.select("meta[property=og:description]").first();
     if (ogDesc) description = (ogDesc.attr("content") || "").trim();

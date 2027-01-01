@@ -9,7 +9,7 @@ function parseList(doc) {
         let name = cleanText(a.attr("title") || a.text());
         if (!name || name.length > 100) return;
         seen[link] = 1;
-        items.push({ name: name, link: link, host: BASE_URL });
+        items.push({ name: name, link: link, cover: BASE_URL + "/assets/logo.png", host: BASE_URL });
     });
     return items;
 }

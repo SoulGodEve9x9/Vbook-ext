@@ -2,7 +2,7 @@
   "metadata": {
     "name": "RouRouWu Truyện Trung",
     "author": "Nahona",
-    "version": 4,
+    "version": 6,
     "source": "https://mm.rourouwu.co",
     "regexp": "(mm\\.|wap\\.|www\\.)?rourouwu\\.(co|com)/(novel/\\d+\\.html|read/\\d+/)",
     "description": "có gì qua website nó search truyện hoặc kiếm truyện rồi get về nhé, chứ phần search không làm được, phần thể loại để rảnh update V2: Fix Chap ngược",
@@ -14,6 +14,7 @@
     "home": "home.js",
     "detail": "detail.js",
     "toc": "toc.js",
-    "chap": "chap.js"
+    "chap": "chap.js",
+    "genre": "genre.js"
   }
 }

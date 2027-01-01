@@ -1,4 +1,4 @@
-let SITE = {"base": "https://x6av.com", "mode": "x6", "format": "stream", "detailRe": "^/movies/[a-z]+/\\d+\\.html$", "epRe": "", "tocMode": "x6", "listPath": "/latest/", "searchPath": "/e/search/index.php", "tabs": [["Mới nhất", "/latest/"], ["热门", "/popular/"], ["Trang chủ", "/"]], "pageSuffix": "", "name": "X6AV", "searchPost": "keyboard", "searchPostExtra": "&show=title&tempid=1&tbname=movie&mid=1&dopost=search"};
+let SITE = {"base": "https://x6av.com", "mode": "x6", "format": "stream", "detailRe": "^/movies/[a-z]+/\\d+\\.html$", "epRe": "", "tocMode": "x6", "listPath": "/latest/", "searchPath": "/e/search/index.php", "tabs": [["热门", "/popular/"], ["Trang chủ", "/"], ["Mới nhất", "/latest/"]], "pageSuffix": "", "name": "X6AV", "searchPost": "keyboard", "searchPostExtra": "&show=title&tempid=1&tbname=movie&mid=1&dopost=search"};
 let BASE_URL = SITE.base;
 try { if (DOMAIN) BASE_URL = DOMAIN.replace(/\/+$/, ""); } catch (error) {}
 function normalizeUrl(url) {

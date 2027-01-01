@@ -8,7 +8,7 @@ let TOC_MODE = "auto";
 let LIST_CHAP_TO_DETAIL = false;
 let REQUIRE_COVER = false;
 let HOME_TABS = [{"title": "Mục Lục", "input": "/muc-luc/"}];
-let GENRE_TABS = [{"title": "Mục Lục", "input": "/muc-luc/"}, {"title": "Tác Giả Kiếm Hiệp", "input": "/kiem-hiep/"}];
+let GENRE_TABS = [{"title": "Mục Lục", "input": "/muc-luc/"}, {"title": "Kim Dung", "input": "/kiem-hiep/kim-dung/"}, {"title": "Cổ Long", "input": "/kiem-hiep/co-long/"}];
 let EXCLUDE_SEGS = [];
 function normalizeUrl(url) {
     if (!url) return BASE_URL;

@@ -16,11 +16,15 @@ function normalizeUrl(url) {
     if (url.charAt(0) === "/") return BASE_URL + url;
     return url.replace(/^https?:\/\/(?:www\.)?[^/?#]+/i, BASE_URL);
 }
-function absUrl(href) {
+function absUrl(href, pageUrl) {
     if (!href) return "";
     if (href.indexOf("//") === 0) return "https:" + href;
     if (href.indexOf("http") === 0) return href;
     if (href.charAt(0) === "/") return BASE_URL + href;
+    if (pageUrl) {
+        let base = pageUrl.split("#")[0].split("?")[0];
+        return base.substring(0, base.lastIndexOf("/") + 1) + href;
+    }
     return BASE_URL + "/" + href;
 }
 function cleanName(t) {
@@ -110,7 +114,7 @@ function parseToc(doc, detailUrl) {
     }
     let all = []; let seen = {};
     root.select("a[href]").forEach(function (a) {
-        let href = absUrl(a.attr("href")).split("#")[0];
+        let href = absUrl(a.attr("href"), detailUrl).split("#")[0];
         if (href.indexOf("autoplay_tts") !== -1) return;
         let path = pathOf(href);
         let txt = a.text().replace(/\s+/g, " ").replace(/^\s+|\s+$/g, "");

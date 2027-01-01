@@ -9,12 +9,12 @@ function execute(url, page) {
         const data = [];
         
         // Process items from #main .hot_sale
-        doc.select("#main .hot_sale").forEach(e => {
+        doc.select("#main .hot_sale").forEach(function (e) {
             data.push({
                 name: e.select(".title").text(),
                 link: BASE_URL + e.select("a").attr("href"),
                 author: e.select(".author").text().replace('作者：', ''),
-                description: e.select(".review").text(),
+                description: e.select(".review").text(), cover: e.select("a img").attr("src") || (BASE_URL + "/nocover.jpg"),
                 host: BASE_URL
             });
         });

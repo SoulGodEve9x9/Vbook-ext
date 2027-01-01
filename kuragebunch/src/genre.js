@@ -9,6 +9,7 @@ function execute() {
         let href = a.attr("href");
         let title = cleanText(a.text());
         if (!title || title.length > 60) return;
+        if (/^https?:\/\//i.test(href) && href.indexOf(BASE_URL) !== 0) return;
         if (!/(genre|category|the-loai|tag|genres|classify|webtoon-genre|manga-genre|publication-genre)/i.test(href)) return;
         let input = pathOf(absUrl(href, BASE_URL));
         if (seen[input]) return;

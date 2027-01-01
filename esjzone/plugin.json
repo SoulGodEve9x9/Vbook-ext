@@ -2,7 +2,7 @@
   "metadata": {
     "name": "ESJ Zone Tiểu Thuyết Trung",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://www.esjzone.cc",
     "regexp": "esjzone\\.cc/detail/\\d+\\.html",
     "description": "ESJ Zone - truyện Trung 18+",

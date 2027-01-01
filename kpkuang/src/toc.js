@@ -71,7 +71,33 @@ function execute(url) {
         });
         list = deduped;
     }
+    // "Play now"/"next episode" buttons link to a real episode (often the
+    // latest, listed first): label them by the episode number in the URL,
+    // drop duplicates of the same episode, and order by episode number.
+    function epNumOf(item) {
+        let m = item.url.match(/\/ep(\d+)\.html/) || item.url.match(/\/nid\/(\d+)\.html/) ||
+            item.url.match(/-(\d+)\.html(?:\?.*)?$/) || item.url.match(/\/ep-(\d+)(?:\/|$)/);
+        return m ? parseInt(m[1], 10) : 0;
+    }
+    let seenNum = {};
+    let cleaned = [];
+    list.forEach(function (item) {
+        let n = epNumOf(item);
+        item._n = n;
+        if (/^(▶\s*)?(立即播放|播放正片|下一集|上一集|Xem ngay|Play now)/i.test(item.name || "")) {
+            item.name = n > 0 ? ("Tập " + n) : "Xem phim";
+        }
+        if (n > 0 && seenNum[n]) return;
+        if (n > 0) seenNum[n] = true;
+        cleaned.push(item);
+    });
+    list = cleaned;
+    let numbered = list.filter(function (item) { return item._n > 0; });
+    if (numbered.length === list.length && list.length > 1) {
+        list.sort(function (a, b) { return a._n - b._n; });
+    }
     list.forEach(function (item, i) {
+        delete item._n;
         if (!item.name || item.name.length > 30) item.name = "Tập " + (i + 1);
     });
     if (list.length === 0) list.push({ name: "Tập 1", url: url });

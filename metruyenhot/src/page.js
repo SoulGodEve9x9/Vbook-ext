@@ -20,6 +20,5 @@ function execute(url) {
         else if (TOC_MODE === "page_query") pages.push(base + (base.indexOf("?") === -1 ? "?" : "&") + "page=" + i);
         else if (TOC_MODE === "page_num") pages.push(base.replace(/\/+$/, "") + "/" + i + "/");
     }
-    if (TOC_MODE === "page_trang") pages.reverse();
     return Response.success(pages.length > 0 ? pages : [url]);
 }

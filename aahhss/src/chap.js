@@ -3,7 +3,7 @@ function execute(url) {
     if (response.ok) {
         var html = response.text();
         var parts = [];
-        var re = /cepy\.ctgznwso\('([^']+)'\)/g;
+        var re = /[A-Za-z_$][\w$]*\.[A-Za-z_$][\w$]*\('([A-Za-z0-9+/=]{20,})'\)/g;
         var m;
         while ((m = re.exec(html)) !== null) parts.push(b64decodeUtf8(m[1]));
         if (parts.length > 0) return Response.success(parts.join(""));

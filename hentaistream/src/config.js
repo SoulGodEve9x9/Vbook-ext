@@ -64,6 +64,10 @@ function parseListing(doc, pageUrl) {
     doc.select("a[href]").forEach(function (a) {
         let href = absUrl(a.attr("href"), pageUrl).split("#")[0];
         let path = pathOf(href);
+        // Search/genre pages list episode (/watch/<slug>-episode-N/) cards;
+        // map them back to the series detail page.
+        let wm = path.match(/^\/watch\/(.+?)(?:-episode-\d+|-episodio-\d+)\/?$/);
+        if (wm) { path = "/series/" + wm[1] + "/"; href = BASE_URL + path; }
         let testStr = DETAIL_RE.source.indexOf("\\\\?") !== -1 || DETAIL_RE.source.indexOf("\\?") !== -1 ? href : path;
         if (!DETAIL_RE.test(testStr) && !DETAIL_RE.test(path) && !DETAIL_RE.test(href)) return;
         if (EXCLUDE_RE && (EXCLUDE_RE.test(path) || EXCLUDE_RE.test(href))) return;
@@ -76,7 +80,7 @@ function parseListing(doc, pageUrl) {
         }
         let img = a.select("img").first();
         let cover = imgSrcOf(img);
-        let title = cleanText(a.attr("title") || img.attr("alt") || a.text());
+        let title = cleanText(a.attr("title") || img.attr("alt") || a.text()).replace(/\s+Episode\s+\d+$/i, "");
         if (!cover || badTitle(title)) {
             try {
                 let node = a;

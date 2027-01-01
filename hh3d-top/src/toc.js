@@ -34,10 +34,11 @@ function collectEpisodes(doc, fullSeg, slugSeg, seen, forceEpName) {
         if (!href) return;
         let link = absUrl(href);
         let path = pathOf(link);
-        if (!EP_RE.test(path) || seen[link]) return;
+        let seenKey = link.replace(/\/+$/, "");
+        if (!EP_RE.test(path) || seen[seenKey]) return;
         let key = seriesKey(path);
         if (key !== fullSeg && key !== slugSeg) return;
-        seen[link] = true;
+        seen[seenKey] = true;
         if (!groups[key]) groups[key] = [];
         let name = forceEpName ? "" : (cleanText(el.text()) || cleanText(el.attr("title")) || cleanText(el.attr("aria-label")));
         let n = epNumber(path);

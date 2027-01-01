@@ -12,6 +12,7 @@ function execute(query, page) {
     let pageNum = parseInt(page) || 1;
     let url;
     if (query.indexOf("/") === 0 || query.indexOf("http") === 0) url = normalizeUrl(query);
+    else if (/^[\w.-]+\.(php|html?)(\?|$)/.test(query)) url = BASE_URL + "/" + query;
     else if (query === "") url = BASE_URL + LIST_PATH;
     else url = BASE_URL + SEARCH_TPL.replace("{q}", encodeURIComponent(query)).replace("{qslug}", encodeURIComponent(query.toLowerCase().replace(/\s+/g, "-")));
     if (SEARCH_TPL === "__home_filter__" && query && query.indexOf("/") !== 0 && query.indexOf("http") !== 0) {
@@ -20,7 +21,7 @@ function execute(query, page) {
         let all = parseListing(hr.html(), BASE_URL + LIST_PATH);
         let q = query.toLowerCase(); let out = [];
         for (let i = 0; i < all.length; i++) if (all[i].name.toLowerCase().indexOf(q) !== -1) out.push(all[i]);
-        return Response.success(out.length ? out : all.slice(0, 20), "");
+        return Response.success(out, "");
     }
     url = pageUrl(url, pageNum);
     let response = fetch(url);

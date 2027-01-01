@@ -6,12 +6,12 @@ function execute(url,page) {
     if (response.ok) {
         let doc = response.html();
         const data = [];
-		doc.select(".list-group .list-group-item").forEach(e => {
+		doc.select(".list-group .list-group-item").forEach(function (e) {
             data.push({
                 name: e.select("a").first().text(),
                 link: BASE_URL + e.select("a").first().attr("href"),
                 description: e.select("a").first().text(),
-                host: BASE_URL
+                cover: BASE_URL + "/logo.png", host: BASE_URL
             })
         });
         let next = (parseInt(page) + 1).toString();

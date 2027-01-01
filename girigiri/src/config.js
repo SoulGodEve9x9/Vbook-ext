@@ -1,4 +1,4 @@
-let SITE = {"name": "girigiri愛動漫", "base": "https://bg.girigirilove.com", "mode": "aaaa", "format": "series", "detailRe": "^/GV\\d+/?$", "epRe": "^/playGV\\d+-\\d+-\\d+/?$", "listPath": "/", "searchPath": "/search/-------------/", "tabs": [["首页", "/"], ["分类", "/show/2-----------/"]], "coverAes": false, "tocFromVideo": false, "dedupeEp": true, "pageSuffix": "", "searchPost": "wd"};
+let SITE = {"name": "girigiri愛動漫", "base": "https://bg.girigirilove.com", "mode": "aaaa", "format": "series", "detailRe": "^/GV\\d+/?$", "epRe": "^/playGV\\d+-\\d+-\\d+/?$", "listPath": "/", "searchPath": "/search/-------------/?wd={q}", "tabs": [["首页", "/"], ["分类", "/show/2-----------/"]], "coverAes": false, "tocFromVideo": false, "dedupeEp": true, "pageSuffix": "", "searchPost": "wd"};
 let BASE_URL = SITE.base;
 try { if (DOMAIN) BASE_URL = DOMAIN.replace(/\/+$/, ""); } catch (error) {}
 function normalizeUrl(url) {

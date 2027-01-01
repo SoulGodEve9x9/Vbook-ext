@@ -7,7 +7,7 @@ let DETAIL_RE = "^/[^/]+/$";
 let TOC_MODE = "page_trang";
 let LIST_CHAP_TO_DETAIL = false;
 let REQUIRE_COVER = false;
-let HOME_TABS = [{"title": "Truyện Hot", "input": "/danh-sach/truyen-hot/"}, {"title": "Truyện Mới", "input": "/danh-sach/truyen-moi/"}, {"title": "Truyện Full", "input": "/danh-sach/truyen-full/"}];
+let HOME_TABS = [{"title": "Trang Chủ", "input": "/"}, {"title": "Truyện Hot", "input": "/danh-sach/truyen-hot/"}, {"title": "Truyện Mới", "input": "/danh-sach/truyen-moi/"}, {"title": "Truyện Full", "input": "/danh-sach/truyen-full/"}];
 let GENRE_TABS = [{"title": "Tiên Hiệp", "input": "/the-loai/tien-hiep/"}, {"title": "Kiếm Hiệp", "input": "/the-loai/kiem-hiep/"}, {"title": "Ngôn Tình", "input": "/the-loai/ngon-tinh/"}, {"title": "Đam Mỹ", "input": "/the-loai/dam-my/"}, {"title": "Huyền Huyễn", "input": "/the-loai/huyen-huyen/"}];
 let EXCLUDE_SEGS = ["danh-sach", "the-loai", "tim-kiem", "tac-gia"];
 function normalizeUrl(url) {
@@ -29,7 +29,7 @@ function cleanName(t) {
     return t;
 }
 function imgSrc(el) {
-    let attrs = ["data-src", "data-lazy-src", "data-original", "data-cfsrc", "src"];
+    let attrs = ["lazysrc", "data-src", "data-lazy-src", "data-original", "data-cfsrc", "src"];
     for (let i = 0; i < attrs.length; i++) {
         let v = el.attr(attrs[i]);
         if (v && v.indexOf("data:") !== 0 && v.indexOf("pixel") === -1 && v.indexOf("favicon") === -1

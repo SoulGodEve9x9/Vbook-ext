@@ -50,7 +50,7 @@ function parseList(doc) {
         let link = absUrl(href);
         let path = pathOf(link);
         if (!DETAIL_RE.test(path)) return;
-        if (/\/(lich-chieu[a-z\-]*|bang-xep-hang|tim-kiem|dang-nhap|dang-ky|gioi-thieu|lien-he|chinh-sach|dieu-khoan|hien-dai|hanh-dong|co-trang|huyen-huyen|kiem-hiep|tien-hiep|the-loai|quoc-gia|danh-sach|phim-bo|phim-le|phim-chieu-rap|category|genre|genres|country|drama-list|movie-list|most-popular|search|login|register)(\/|$)/.test(path)) return;
+        if (/\/(lich-chieu[a-z\-]*|bang-xep-hang|tim-kiem|dang-nhap|dang-ky|gioi-thieu|lien-he|chinh-sach|dieu-khoan|hien-dai|hanh-dong|chinh-kich|tam-ly|hai-huoc|tinh-cam|phieu-luu|vien-tuong|hinh-su|bi-an|khoa-hoc|kinh-di|gia-dinh|tai-lieu|co-trang|chien-tranh|am-nhac|lich-su|gia-tuong|tre-em|vo-thuat|mien-tay|hoc-duong|the-thao|than-thoai|kinh-dien|phim-ngan|phim-18|hoat-hinh|blogs|yeu-thich|xem-tiep|huyen-huyen|kiem-hiep|tien-hiep|the-loai|quoc-gia|danh-sach|phim-bo|phim-le|phim-chieu-rap|category|genre|genres|country|drama-list|movie-list|most-popular|search|login|register)(\/|$)/.test(path)) return;
         if (seen[link]) {
             // enrich cover/name if first occurrence lacked them
             for (let i = 0; i < items.length; i++) {

@@ -6,7 +6,7 @@ function parseList(doc) {
     doc.select("a").forEach(function (a) {
         let href = a.attr("href"); if (!href) return;
         let img = a.select("img");
-        if (img.size() > 0) { let c = img.attr("data-src") || img.attr("src"); if (c && c.indexOf(".bnc") === -1 && c.indexOf("nocover") === -1 && c.indexOf("nophoto") === -1) covers[normalizeUrl(href)] = absUrl(c); }
+        if (img.size() > 0) { let c = img.attr("data-src") || img.attr("src"); if (c && c.indexOf("nocover") === -1 && c.indexOf("nophoto") === -1 && c.indexOf("loading.") === -1) covers[normalizeUrl(href)] = absUrl(c.replace(/\.bnc($|\?)/, ".jpg$1")); }
     });
     doc.select("a").forEach(function (a) {
         let href = a.attr("href"); if (!href || !DETAIL_RE.test(href)) return;

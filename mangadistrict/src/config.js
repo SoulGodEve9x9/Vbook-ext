@@ -57,7 +57,7 @@ function imgSrcOf(img) {
     for (let i = 0; i < attrs.length; i++) {
         let v = img.attr(attrs[i]);
         if (v) {
-            v = v.split(",")[0].split(" ")[0].trim();
+            v = v.trim().split(",")[0].trim().split(" ")[0].trim();
             if (v && v !== "#" && v.indexOf("data:image") !== 0 && !/pixel|logo|icon|avatar|loading|blank|bg_transparency|defaultuser/i.test(v)) return v;
         }
     }
@@ -111,7 +111,7 @@ function parseListing(doc, pageUrl) {
                 for (let i = 0; i < 3; i++) {
                     node = node.parent();
                     if (!node) break;
-                    if (!cover) node.select("img").forEach(function (im) { if (!cover) cover = imgSrcOf(im); });
+                    /* cover only from own anchor */
                     if (badTitle(title)) {
                         let t = cleanText(node.text());
                         if (t && t.length < 140 && !badTitle(t)) title = t;
@@ -287,6 +287,7 @@ function dm5Images(html, pageUrl) {
     return out2;
 }
 function parseChapImages(doc, pageUrl) {
+    let pageImgs=[];let seenP={};doc.select("img").forEach(function(img){let s=imgSrcOf(img);if(!s)return;let u=absUrl(s,pageUrl);if(/(?:WP-manga\/data\/|publication\/manga_)/i.test(u)&&!seenP[u]){seenP[u]=true;pageImgs.push(u);}});if(pageImgs.length>=3)return pageImgs;
     let out = [];
     let seen = {};
     function push(u) { if (u && !seen[u]) { seen[u] = true; out.push(u); } }

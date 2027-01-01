@@ -15,7 +15,8 @@ function parseList(doc) {
         seen[link] = 1;
         items.push({ name: name, link: link, cover: covers[link] || "", host: BASE_URL });
     });
-    return items;
+    let covered = items.filter(function (it) { return it.cover; });
+    return covered.length >= 5 ? covered : items;
 }
 function execute(input, page) {
     let url = input ? normalizeUrl(input) : BASE_URL + "/";

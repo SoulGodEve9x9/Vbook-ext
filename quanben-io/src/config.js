@@ -53,9 +53,24 @@ function parseItems(doc, pageUrl) {
         if (!DETAIL_RE.test(pathOf(href))) return;
         let name = el.text().replace(/\s+/g, " ").trim();
         let img = el.select("img").first();
-        let cover = img ? absUrl(img.attr("src") || img.attr("data-src"), pageUrl) : "";
+        let cover = img ? absUrl(img.attr("lazysrc") || img.attr("src") || img.attr("data-src"), pageUrl) : "";
+        if (!cover) {
+            let node = el.parent();
+            for (let depth = 0; depth < 4 && node && node.size() > 0 && !cover; depth++) {
+                let imgs = node.select("img");
+                if (imgs.size() > 0) {
+                    let im = imgs.first();
+                    let v = im.attr("lazysrc") || im.attr("data-src") || im.attr("src") || "";
+                    if (v && v.indexOf("pixel") === -1 && v.toLowerCase().indexOf("logo") === -1) cover = absUrl(v, pageUrl);
+                }
+                node = node.parent();
+            }
+        }
         if (!name && img) name = (img.attr("alt") || "").trim();
-        if (name.length < 2) return;
+        if (name.length < 2) {
+            if (cover && map[href] && !map[href].cover) map[href].cover = cover;
+            return;
+        }
         if (/^\u7b2c.{0,15}[\u7ae0\u8282\u56de]/.test(name)) return;
         if (!map[href]) { map[href] = { name: name, link: href, cover: cover, description: fanqieRowDesc(el, name) }; order.push(href); }
         else {

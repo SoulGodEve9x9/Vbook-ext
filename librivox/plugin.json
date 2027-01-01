@@ -2,7 +2,7 @@
   "metadata": {
     "name": "LibriVox Sách Nói",
     "author": "Nahona",
-    "version": 5,
+    "version": 7,
     "source": "https://librivox.org",
     "description": "Free public domain audiobooks from LibriVox",
     "locale": "en",

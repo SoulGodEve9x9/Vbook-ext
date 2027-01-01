@@ -2,7 +2,7 @@
   "metadata": {
     "name": "AAHHSS Truyện Trung",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://www.aahhss.net/",
     "regexp": "https://(www.)?aahhss.(net|cc)/book/\\d+/?$",
     "description": "",

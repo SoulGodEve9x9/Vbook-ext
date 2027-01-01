@@ -9,7 +9,7 @@ function execute() {
         let href = a.attr("href");
         let title = cleanText(a.text());
         if (!title || title.length > 60) return;
-        if (!isGenreHref(href)) return;
+        if (!/\/search\/(genre|tag)\/[0-9a-f-]{20,}/i.test(href)) return;
         let input = pathOf(absUrl(href, BASE_URL));
         if (seen[input]) return;
         seen[input] = true;

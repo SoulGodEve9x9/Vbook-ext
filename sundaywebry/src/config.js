@@ -41,7 +41,7 @@ function imgSrcOf(img) {
         let v = img.attr(attrs[i]);
         if (v) {
             v = v.split(" ")[0].trim();
-            if (v && v !== "#" && v.indexOf("data:image") !== 0 && !/pixel|logo|icon|avatar|loading|blank|bg_transparency|defaultuser|cover-image|\/cover\/|pub\/site\/|images_rectangle|\/flags\//i.test(v)) return v;
+            if (v && v !== "#" && v.indexOf("data:image") !== 0 && !/pixel|logo\.|spacer|icon|avatar|loading|blank|bg_transparency|defaultuser|cover-image|\/cover\/|pub\/site\/|images_rectangle|\/flags\//i.test(v)) return v;
         }
     }
     return "";

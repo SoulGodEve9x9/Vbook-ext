@@ -3,8 +3,9 @@ function execute(url) {
     url = normalizeUrl(url);
     let doc = fetchDoc(url);
     if (!doc) return Response.error("Cannot load detail");
-    let name = cleanText(doc.select("h1").first().text());
+    let name = cleanText(doc.select("h1.entry-title").first().text());
     if (!name) name = cleanText(doc.select("meta[property=og:title]").attr("content"));
+    if (!name) name = cleanText(doc.select("h1").first().text());
     name = name.replace(/^(Xem phim|Watch)\s+/i, "").replace(/\s*[-|]\s*(Vietsub|Thuyết minh|Full HD|HD).*$/i, "");
     let cover = absUrl(doc.select("meta[property=og:image]").attr("content"));
     if (!cover) cover = coverOf(doc.select("body").first());

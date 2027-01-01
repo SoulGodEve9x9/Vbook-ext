@@ -12,6 +12,8 @@ function execute() {
         if (FILTER_UNDERAGE && /underage/i.test(title + href)) return;
         let input = absUrl(href, BASE_URL);
         input = input.replace(BASE_URL, "");
+        let mm = input.match(/^\/(genres|themes)\/(\d+)\//);
+        if (mm) input = "/" + mm[1] + "/" + mm[2] + "/";
         if (seen[input]) return;
         seen[input] = true;
         genres.push({ title: title, input: input, script: "search.js" });

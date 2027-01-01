@@ -59,7 +59,14 @@ function parseListing(doc, pageUrl) {
         if (EXCLUDE_RE && EXCLUDE_RE.test(path)) return;
         let img = a.select("img").first();
         let cover = imgSrcOf(img);
-        let title = cleanText(a.attr("title") || img.attr("alt") || a.text());
+        let title = cleanText(a.attr("title") || img.attr("alt") || a.text()).replace(/#_h_i_g_h_L_i_g_h_t_#/g, "").replace(/#\/_h_i_g_h_L_i_g_h_t_#/g, "");
+        let coverForName = cover || "";
+        a.select("source, img").forEach(function (im) { if (!coverForName) coverForName = im.attr("srcset") || im.attr("srcSet") || imgSrcOf(im); });
+        let fnM = String(coverForName).match(/\/(?:t1_|bg_|thumb_|cover_)?([A-Za-z0-9][A-Za-z0-9_\-]{3,}?)(?:_s\d+|_\d+x\d+)?\.(?:webp|png|jpg|jpeg)/);
+        if (fnM && fnM[1].indexOf("_") !== -1 && !/^[0-9a-f-]{20,}$/i.test(fnM[1])) {
+            let derived = fnM[1].replace(/_+/g, " ").replace(/\s+s$/i, "'s").trim();
+            if (derived.length >= 3) title = derived;
+        }
         if (!cover || badTitle(title)) {
             try {
                 let node = a;

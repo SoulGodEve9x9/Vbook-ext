@@ -3,9 +3,9 @@ try { if (DOMAIN) BASE_URL = DOMAIN.replace(/\/+$/, ""); } catch (error) {}
 let DETAIL_RE = new RegExp("^/detail/KC_\\d+_S$");
 let CHAP_RE = new RegExp("^/detail/KC_\\d+_S$");
 let EXCLUDE_RE = null;
-let SEARCH_TPL = "/search?q={q}";
+let SEARCH_TPL = "/search?keyword={q}";
 let LIST_PATH = "/";
-let GENRE_PATH = "/?rankingGenre=all";
+let GENRE_PATH = "/search";
 let TOC_MODE = "self";
 let PAGE_MODE = "none";
 let IMAGE_REFERRER = "chapter";
@@ -98,6 +98,8 @@ function parseListing(doc, pageUrl) {
     doc.select("a[href]").forEach(function (a) {
         let rawHref = a.attr("href"); if (!rawHref || /^(javascript:|mailto:|#)/i.test(rawHref)) return; let href = absUrl(rawHref, pageUrl);
         let path = pathOf(href);
+        let ep = path.match(/^(\/detail\/KC_\d+_S)\/episodes\//);
+        if (ep) { path = ep[1]; href = BASE_URL + path; }
         if (!DETAIL_RE.test(path)) return;
         if (EXCLUDE_RE && EXCLUDE_RE.test(path)) return;
         let img = a.select("img").first();

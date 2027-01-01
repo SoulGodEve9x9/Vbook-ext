@@ -9,7 +9,12 @@ function execute(url) {
                 let re = /"chapter_id":\d+,"video_id":\d+,"title":"([^"]+)"/g;
                 let text = r0.text();
                 let m;
-                while ((m = re.exec(text))) eps.push({ name: "Tập " + m[1], url: url + "#ep=" + m[1] });
+                while ((m = re.exec(text))) {
+                    let title = m[1].replace(/\\u([0-9a-fA-F]{4})/g, function (s, h) {
+                        return String.fromCharCode(parseInt(h, 16));
+                    });
+                    eps.push({ name: "Tập " + title, url: url + "#ep=" + encodeURIComponent(title) });
+                }
                 if (eps.length > 0) return Response.success(eps);
             }
         }

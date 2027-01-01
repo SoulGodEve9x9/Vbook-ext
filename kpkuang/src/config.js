@@ -25,6 +25,9 @@ function fetchPage(url, ref) {
     }});
 }
 function coverOf(el) {
+    // Card cover may live on the anchor itself (data-original), no <img>.
+    let selfCover = absUrl(el.attr("data-original") || el.attr("data-src") || "");
+    if (selfCover && !/logo|placeholder/i.test(selfCover)) return selfCover;
     let attrs = ["data-src", "data-original", "data-lazy-src", "data-echo", "data-thumb", "src"];
     let found = "";
     el.select("img").forEach(function (img) {

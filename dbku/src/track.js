@@ -141,7 +141,7 @@ function execute(data) {
             let page = fetchPage(data);
             if (page.ok) {
                 let text = page.text();
-                let encm = text.match(/player_aaaa=\{"flag":"play","encrypt":(\d+)/);
+                let encm = text.match(/player_(?:aaaa|data)\s*=\s*\{"flag":"play","encrypt":(\d+)/);
                 let enc = encm ? parseInt(encm[1], 10) : 0;
                 let urls = [];
                 let re = /"url":"([^"]*)"/g;

@@ -56,16 +56,19 @@ function parseCards(doc) {
         let path = link.replace(/^https?:\/\/[^\/]+/i, "");
         if (!detailRe.test(path)) return;
         let name = (el.attr("title") || "").trim();
+        if (/^(影片详情|立即播放|播放|▶\s*立即播放|详情)$/.test(name)) name = "";
         if (!name) name = el.select("h1,h2,h3,h4").text().trim();
+        if (/^(影片详情|立即播放|播放|▶\s*立即播放|详情)$/.test(name)) name = "";
         if (!name) {
             let img = el.select("img").first();
             if (img) name = (img.attr("alt") || "").trim();
         }
         if (!name) name = (el.text() || "").replace(/\s+/g, " ").trim();
+        if (/^(影片详情|立即播放|播放|▶\s*立即播放|详情)$/.test(name)) name = "";
         if (name.length > 80) name = name.substring(0, 80);
         if (!byLink[link]) { byLink[link] = { name: "", cover: "", link: link, meta: "", tag: "" }; order.push(link); }
         let item = byLink[link];
-        if (name && (!item.name || item.name.length > 40) && !/^(播放|立即|第?\d+集|HD|更新)/.test(name)) item.name = name;
+        if (name && (!item.name || item.name.length > 40 || /^(影片详情|立即播放|播放|▶\s*立即播放|详情)$/.test(item.name)) && !/^(播放|立即|第?\d+集|HD|更新)/.test(name)) item.name = name;
         let cover = coverOf(el);
         if (cover && !item.cover) item.cover = cover;
         let cm = cardMeta(el, name, function (p) { return detailRe.test(p); });

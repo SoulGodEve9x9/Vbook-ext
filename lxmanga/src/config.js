@@ -1,12 +1,12 @@
 let BASE_URL = "https://lxmanga.org";
 try { if (DOMAIN) BASE_URL = DOMAIN.replace(/\/+$/, ""); } catch (error) {}
 let DETAIL_RE = new RegExp("^/[^/]+\\.html$");
-let CHAP_RE = new RegExp("^/[^/]+\\.html$");
+let CHAP_RE = new RegExp("^/[^/]+/chap-[^/]+\\.html$");
 let EXCLUDE_RE = null;
 let SEARCH_TPL = "/?s={q}";
 let LIST_PATH = "/moi-cap-nhat";
 let GENRE_PATH = "/genre/16";
-let TOC_MODE = "self";
+let TOC_MODE = "html";
 let PAGE_MODE = "slash_page";
 let IMAGE_REFERRER = "chapter";
 function normalizeUrl(url) {
@@ -175,6 +175,7 @@ function parseToc(doc, detailUrl) {
     });
     for (let i = 0; i < items.length; i++) {
         if (!items[i].name) items[i].name = pathOf(items[i].url).replace(/\/+$/, "").split("/").pop();
+        if (/^(đọc ngay|doc ngay|read now)$/i.test(items[i].name)) { let cm = pathOf(items[i].url).match(/chap-([0-9]+(?:[.-][0-9]+)?)/i); if (cm) items[i].name = "Chương " + cm[1].replace("-", "."); }
         items[i].name = items[i].name.substring(0, 110);
     }
     let key = seriesKey(detailUrl);
@@ -246,6 +247,9 @@ function dm5Images(html, pageUrl) {
     return out2;
 }
 function parseChapImages(doc, pageUrl) {
+    let pageImgs = []; let seenP = {};
+    doc.select("img").forEach(function (img) { let s = imgSrcOf(img); if (!s) return; let u = absUrl(s, pageUrl); if (/tymanga\.com\/[^?#]+\/chapter-[^?#]+\.(?:jpg|jpeg|png|webp)/i.test(u) && !seenP[u]) { seenP[u] = true; pageImgs.push(u); } });
+    if (pageImgs.length >= 3) return pageImgs;
     let out = [];
     let seen = {};
     function push(u) { if (u && !seen[u]) { seen[u] = true; out.push(u); } }

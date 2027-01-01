@@ -7,7 +7,7 @@ let DETAIL_RE = "";
 let TOC_MODE = "construct";
 let LIST_CHAP_TO_DETAIL = false;
 let REQUIRE_COVER = false;
-let HOME_TABS = [{"title": "Trang Chủ", "input": "/"}, {"title": "Chương Mới", "input": "/chuong-moi/"}, {"title": "Hoàn Thành", "input": "/truyen-hoan-thanh/"}, {"title": "Xếp Hạng", "input": "/xep-hang/"}];
+let HOME_TABS = [{"title": "Trang Chủ", "input": "/"}, {"title": "Chương Mới", "input": "/chuong-moi/"}, {"title": "Hoàn Thành", "input": "/truyen-hoan-thanh/"}];
 let GENRE_TABS = [{"title": "Hiện Đại", "input": "/the-loai/hien-dai/"}, {"title": "Ngôn Tình", "input": "/the-loai/ngon-tinh/"}, {"title": "Sủng", "input": "/the-loai/sung/"}, {"title": "Ngược", "input": "/the-loai/nguoc/"}, {"title": "Sắc", "input": "/the-loai/sac/"}];
 let EXCLUDE_SEGS = [];
 function normalizeUrl(url) {

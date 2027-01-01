@@ -149,6 +149,16 @@ function execute(data) {
                 stream = findStream(text);
                 if (stream) return nativeResult(stream, data, null);
             }
+        } else if (mode === "html" && /\/player\/\d+\/v1_[A-Za-z0-9_-]+/.test(data)) {
+            // Hongguo episode token is the stream id itself:
+            // /player/<series>/<v1_token> -> /video/public/<v1_token>/360p.mp4
+            let tm = data.match(/\/(v1_[A-Za-z0-9_-]+)(?:[?#]|$)/);
+            if (tm) return nativeResult(BASE_URL + "/video/public/" + tm[1] + "/360p.mp4", data, null);
+            let page = fetchPage(data);
+            if (page.ok) {
+                let stream = findStream(page.text());
+                if (stream) return nativeResult(stream, data, null);
+            }
         } else if (mode === "feitu" || mode === "rysp" || mode === "html") {
             let page = fetchPage(data);
             if (page.ok) {

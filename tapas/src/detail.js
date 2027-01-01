@@ -11,7 +11,7 @@ function execute(url) {
         let t = cleanText(doc.title());
         if (t) name = t.split("|")[0].trim();
     }
-    name = name.replace(/^(Read|18\+)\s+/i, "");
+    name = name.replace(/^(Read|18\+)\s+/i, "").replace(/\s*\|\s*Tapas.*$/i, "");
     let cover = doc.select("meta[property=og:image]").attr("content");
     if (cover && /logo|icon/i.test(cover)) cover = "";
     if (!cover) {

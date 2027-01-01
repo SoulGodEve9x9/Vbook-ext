@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Tịch Mịch Thư Ốc Truyện Chữ",
     "author": "Nahona",
-    "version": 3,
+    "version": 4,
     "source": "https://www.php-help.net",
     "regexp": "(www\\.)?php-help\\.net/\\d+/[a-z]+/",
     "description": "寂寞书屋 - truyện Trung 18+",

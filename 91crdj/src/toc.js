@@ -71,8 +71,16 @@ function execute(url) {
         });
         list = deduped;
     }
+    // Sort by episode number: base URL = ep 1, /<n>/ or /ep-<n>/ = ep n.
+    function epNumOf(item) {
+        let m = item.url.match(/\/ep-(\d+)\/?$/) || item.url.match(/\/(\d+)\/?$/);
+        if (!m) return 1;
+        let n = parseInt(m[1], 10);
+        return n > 1000 ? 1 : n;
+    }
+    list.sort(function (a, b) { return epNumOf(a) - epNumOf(b); });
     list.forEach(function (item, i) {
-        if (!item.name || item.name.length > 30) item.name = "Tập " + (i + 1);
+        if (!item.name || item.name.length > 30 || /^\d+$/.test(item.name)) item.name = "Tập " + epNumOf(item);
     });
     if (list.length === 0) list.push({ name: "Tập 1", url: url });
     return Response.success(list);

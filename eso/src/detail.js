@@ -25,7 +25,7 @@ function execute(url) {
         let response = fetchPage(url);
         if (!response.ok) return Response.error("HTTP " + response.status);
         let doc = response.html();
-        name = doc.select("h1").text().trim();
+        name = doc.select("h1").first().text().trim();
         if (!name) name = og(doc, "title").split(/[-_|]/)[0].trim();
         if (!name) name = doc.select("title").text().split(/[-_|]/)[0].trim();
         cover = absUrl(og(doc, "image"));

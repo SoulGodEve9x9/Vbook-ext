@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Cấm Mạn Thiên Đường Truyện Chữ",
     "author": "Nahona",
-    "version": 3,
+    "version": 4,
     "source": "https://18mh.net",
     "regexp": "18mh\\.net/novel/detail/\\d+",
     "description": "禁漫天堂小说 - truyện Trung 18+",

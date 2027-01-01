@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Book18 Truyện Trung",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://www.book18.org",
     "regexp": "(www.)?book18.org/(chapters|book|article)/.+",
     "description": "V3: Fix lỗi load chapter mục thể loại",

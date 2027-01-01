@@ -9,7 +9,7 @@ function execute(url) {
     doc.select("a").forEach(function (el) { let href = el.attr("href"); if (href && new RegExp("/genre/").test(href)) genres.push({ title: cleanText(el.text()), input: absUrl(href), script: "search.js" }); });
     let fanqieMeta = fanqieDetailMeta(doc);
     return Response.success({
-        name: cleanText(doc.select("h1").text()) || cleanText(doc.select("title").text()),
+        name: cleanText(doc.select("h1").first().text()) || cleanText(doc.select("meta[property='og:title']").attr("content")) || cleanText(doc.select("title").text()).replace(/免费在线阅读.*$/, "").replace(/[_\-|].*$/, ""),
         author: cleanText(doc.select("").text()),
         cover: absUrl(cover),
         description: doc.select(".entry-content").html() || doc.select("meta[name='description']").attr("content") || doc.select("meta[property='og:description']").attr("content"),

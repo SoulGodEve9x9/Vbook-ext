@@ -1,4 +1,4 @@
-let SITE = {"name": "PPnix", "base": "https://www.ppnix.com", "mode": "ppnix", "format": "series", "detailRe": "^/cn/(movie|tv)/\d+\.html$", "epRe": "$^", "listPath": "/cn/movie/---{page}-.html", "searchPath": "/cn/search/{q}--.html", "tabs": [["电影", "/cn/movie/---{page}-.html"], ["电视剧", "/cn/tv/---{page}-.html"]], "coverAes": false, "tocFromVideo": false, "dedupeEp": true, "pageSuffix": "", "searchPost": "", "baseQuery": "", "pageOffset": -1, "listApi": "", "searchToken": false, "movieSingle": false, "titleFromTag": true, "coverHost": ""};
+let SITE = {"name": "PPnix", "base": "https://www.ppnix.com", "mode": "ppnix", "format": "series", "detailRe": "^/cn/(movie|tv)/\\d+\\.html$", "epRe": "$^", "listPath": "/cn/movie/---{page}-.html", "searchPath": "/cn/search/{q}--.html", "tabs": [["电影", "/cn/movie/---{page}-.html"], ["电视剧", "/cn/tv/---{page}-.html"]], "coverAes": false, "tocFromVideo": false, "dedupeEp": true, "pageSuffix": "", "searchPost": "", "baseQuery": "", "pageOffset": -1, "listApi": "", "searchToken": false, "movieSingle": false, "titleFromTag": true, "coverHost": ""};
 let BASE_URL = SITE.base;
 try { if (DOMAIN) BASE_URL = DOMAIN.replace(/\/+$/, ""); } catch (error) {}
 function normalizeUrl(url) {
@@ -35,7 +35,7 @@ function coverOf(el) {
         if (found) return;
         for (let i = 0; i < attrs.length && !found; i++) {
             let v = absUrl(img.attr(attrs[i]));
-            if (v && !/logo|placeholder|default[-_]?(cover|poster|img)/i.test(v)) found = v;
+            if (v && !/logo|placeholder|default[-_]?(cover|poster|img)|-icon-\d+\./i.test(v)) found = v;
         }
     });
     if (!found) {
@@ -63,12 +63,23 @@ function parseCards(doc) {
         let path = link.replace(/^https?:\/\/[^\/]+/i, "");
         if (!detailRe.test(path)) return;
         let name = (el.attr("title") || "").trim();
+        if (!name) {
+            // Card title element (keke/ncat v-item): skip hidden watermark copies.
+            el.select(".v-item-title").forEach(function (t) {
+                if (name) return;
+                let txt = (t.text() || "").replace(/\s+/g, " ").trim();
+                let style = t.attr("style") || "";
+                if (txt && style.indexOf("display: none") < 0 && style.indexOf("display:none") < 0 && !/kekys\.com/.test(txt)) name = txt;
+            });
+        }
         if (!name) name = el.select("h1,h2,h3,h4").text().trim();
         if (!name) {
             let img = el.select("img").first();
             if (img) name = (img.attr("alt") || "").trim();
         }
         if (!name) name = (el.text() || "").replace(/\s+/g, " ").trim();
+        name = name.replace(/^(更新至第?\d+[集期]|更新第?\d+[集期]|全\d+[集期]|完结|高清)\s*/, "")
+                   .replace(/可可影视[- ]?kekys\.com/g, "").replace(/\s+/g, " ").trim();
         if (name.length > 80) name = name.substring(0, 80);
         if (!byLink[link]) { byLink[link] = { name: "", cover: "", link: link }; order.push(link); }
         let item = byLink[link];

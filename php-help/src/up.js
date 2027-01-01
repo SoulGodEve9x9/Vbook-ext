@@ -21,7 +21,7 @@ function execute(input, page) {
     let url = input ? normalizeUrl(input) : BASE_URL + "/";
     let response = fetchDoc(url);
     if (!response) return Response.error("HTTP error");
-    let items = parseList(response.html());
+    let items = enrichCovers(parseList(response.html()));
     if (!items.length) return Response.error("No items");
     return Response.success(items, "");
 }

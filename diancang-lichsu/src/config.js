@@ -285,7 +285,7 @@ function parseList(doc, pageUrl) {
     }
     for (let i = 0; i < items.length; i++) {
         if (items[i].description && descCount[items[i].description] >= 3) items[i].description = "";
-        if (items[i].cover && coverCount[items[i].cover] >= 4) items[i].cover = "";
+        if (items[i].cover && coverCount[items[i].cover] >= 4) items[i].cover = ""; if (!items[i].cover) items[i].cover = FALLBACK_COVER;
     }
     return items;
 }

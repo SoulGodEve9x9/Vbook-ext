@@ -92,6 +92,7 @@ function parseListing(doc, pageUrl) {
             } catch (e) {}
         }
         if (badTitle(title)) title = "";
+        title = title.replace(/^Permalink to\s+/i, "");
         let cur = byLink[href];
         if (!cur) { cur = { name: "", cover: "", link: href, meta: "", tag: "" }; byLink[href] = cur; items.push(cur); }
         if (title.length > cur.name.length && title.length < 220) cur.name = title;
@@ -128,7 +129,7 @@ function parseTocLinks(doc, detailUrl) {
         if (!CHAP_RE.test(path) && !CHAP_RE.test(href)) return;
         if (TOC_MODE === "episode_links" && key && path.indexOf(key) === -1) return;
         if (TOC_MODE === "chapter_links" && key && href.indexOf(key) === -1 && path.indexOf(key) === -1) return;
-        let name = cleanText(a.attr("title") || a.text());
+        let name = cleanText(a.attr("title") || a.text()).replace(/^Permalink to\s+/i, "");
         if (!seen[href]) { seen[href] = { name: name, url: href, description: "", lock: false, pay: false }; items.push(seen[href]); }
         else if (name.length > seen[href].name.length && name.length < 160) seen[href].name = name;
     });

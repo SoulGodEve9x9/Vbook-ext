@@ -1,7 +1,7 @@
 let BASE_URL="https://www.thisamericanlife.org";
 try{if(DOMAIN)BASE_URL=DOMAIN.replace(/\/+$/,"");}catch(error){}
 let FEED="https://www.thisamericanlife.org/podcast/rss.xml";
-let GENRES=[{"title": "Mới nhất", "input": "/all"}, {"title": "Home", "input": "home"}, {"title": "Love", "input": "love"}];
+let GENRES=[{"title": "Mới nhất", "input": "/all"}]; // feed only carries latest episodes; keyword genre tabs returned 0-3 items
 function episodes(){let t=fetchText(FEED);if(!t)return[];let all=parseFeed(t,200);let out=[];
  for(let i=0;i<all.length;i++)if(all[i].audio)out.push(all[i]);return out;}
 function episodeItems(list){let items=[];

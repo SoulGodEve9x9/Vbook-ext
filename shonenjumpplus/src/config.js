@@ -246,6 +246,9 @@ function dm5Images(html, pageUrl) {
     return out2;
 }
 function parseChapImages(doc, pageUrl) {
+    let gigaHtml = doc.html().replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+    let giga = gigaHtml.match(/https?:\/\/[^"'\\ <>]+\/public\/page\/[^"'\\ <>]+/g) || [];
+    if (giga.length >= 3) { let seenG = {}; let outG = []; for (let i = 0; i < giga.length; i++) { if (!seenG[giga[i]]) { seenG[giga[i]] = true; outG.push(giga[i]); } } return outG; }
     let out = [];
     let seen = {};
     function push(u) { if (u && !seen[u]) { seen[u] = true; out.push(u); } }

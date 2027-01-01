@@ -1,4 +1,4 @@
-let SITE = {"name": "独播库", "base": "https://www.dbku.tv", "mode": "aaaa", "format": "series", "detailRe": "^/voddetail/\\d+\\.html$", "epRe": "^/vodplay/\\d+-\\d+-\\d+\\.html$", "listPath": "/", "searchPath": "/vodsearch/{q}-------------.html", "tabs": [["首页", "/"], ["电视剧", "/vodtype/2.html"], ["电影", "/vodtype/1.html"]], "coverAes": false, "tocFromVideo": false, "dedupeEp": true, "pageSuffix": "", "searchPost": ""};
+let SITE = {"name": "独播库", "base": "https://www.dbku.tv", "mode": "aaaa", "format": "series", "detailRe": "^/voddetail/\\d+\\.html$", "epRe": "^/vodplay/\\d+-\\d+-\\d+\\.html$", "listPath": "/", "searchPath": "/vodsearch/-------------.html?wd={q}", "tabs": [["首页", "/"], ["电视剧", "/vodtype/2.html"], ["电影", "/vodtype/1.html"]], "coverAes": false, "tocFromVideo": false, "dedupeEp": true, "pageSuffix": "", "searchPost": ""};
 let BASE_URL = SITE.base;
 try { if (DOMAIN) BASE_URL = DOMAIN.replace(/\/+$/, ""); } catch (error) {}
 function normalizeUrl(url) {

@@ -7,10 +7,10 @@ function execute(query, page) {
         doc = fetchDoc(url);
     } else if (SEARCH && SEARCH.method === "POST") {
         url = BASE_URL + SEARCH.url;
-        let body = {};
-        if (SEARCH.extra) { for (let k in SEARCH.extra) body[k] = SEARCH.extra[k]; }
-        body[SEARCH.field] = query;
-        let response = fetch(url, { method: "POST", body: body });
+        let bodyParts = [];
+        if (SEARCH.extra) { for (let k in SEARCH.extra) bodyParts.push(encodeURIComponent(k) + "=" + encodeURIComponent(SEARCH.extra[k])); }
+        bodyParts.push(encodeURIComponent(SEARCH.field) + "=" + encodeURIComponent(query));
+        let response = fetch(url, { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded", "Referer": BASE_URL + "/" }, body: bodyParts.join("&") });
         if (!response.ok) return Response.error("HTTP " + response.status);
         doc = response.html(CHARSET);
     } else if (SEARCH) {

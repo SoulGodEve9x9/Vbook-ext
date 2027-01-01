@@ -57,7 +57,7 @@ function imgSrcOf(img) {
     for (let i = 0; i < attrs.length; i++) {
         let v = img.attr(attrs[i]);
         if (v) {
-            v = v.split(" ")[0].trim();
+            v = v.trim().split(" ")[0].trim();
             if (v && v !== "#" && v.indexOf("data:image") !== 0 && !/pixel|logo|icon|avatar|loading|blank|bg_transparency|defaultuser|cover-image|\/cover\/|pub\/site\/|images_rectangle|\/flags\//i.test(v)) return v;
         }
     }
@@ -287,6 +287,7 @@ function dm5Images(html, pageUrl) {
     return out2;
 }
 function parseChapImages(doc, pageUrl) {
+    let pageImgs=[];let seenP={};doc.select("img").forEach(function(img){let s=imgSrcOf(img);if(!s)return;let u=absUrl(s,pageUrl);if(/WP-manga\/data\//i.test(u)&&!/tall-/i.test(u)&&!seenP[u]){seenP[u]=true;pageImgs.push(u);}});if(pageImgs.length>=3)return pageImgs;
     let out = [];
     if (/ganma|kanman|drakecomic/.test(BASE_URL)) {
         let t0 = doc.html().replace(/&amp;/g, "&").replace(/\\\//g, "/");

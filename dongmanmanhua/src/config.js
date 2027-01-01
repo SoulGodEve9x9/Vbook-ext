@@ -74,6 +74,7 @@ function cardMetaOf(a) {
     try {
         let node = a;
         for (let i = 0; i < 4 && node; i++) {
+            if (i > 0 && node.select("a[href]").length > 6) break;
             let t = cleanText(node.text());
             if (t && t.length <= 260) {
                 if (!meta.description) {
@@ -111,6 +112,7 @@ function parseListing(doc, pageUrl) {
                 for (let i = 0; i < 3; i++) {
                     node = node.parent();
                     if (!node) break;
+                    if (node.select("a[href]").length > 12) break;
                     if (!cover) node.select("img").forEach(function (im) { if (!cover) cover = imgSrcOf(im); });
                     if (badTitle(title)) {
                         let t = cleanText(node.text());

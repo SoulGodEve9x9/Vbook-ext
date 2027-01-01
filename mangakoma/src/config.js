@@ -205,6 +205,7 @@ function parseToc(doc, detailUrl) {
     });
     for (let i = 0; i < items.length; i++) {
         if (!items[i].name) items[i].name = pathOf(items[i].url).replace(/\/+$/, "").split("/").pop();
+        if (/^(作品を読む|read now)$/i.test(items[i].name)) { let cm = pathOf(items[i].url).match(/di(\d+(?:\.\d+)?)hua/i); if (cm) items[i].name = "第" + cm[1] + "話"; }
         items[i].name = items[i].name.substring(0, 110);
     }
     if (!inContainer) {

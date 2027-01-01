@@ -3,7 +3,7 @@ try { if (DOMAIN) BASE_URL = DOMAIN.replace(/\/+$/, ""); } catch (error) {}
 let DETAIL_RE = new RegExp("^/web/topic/\\d+/?$");
 let CHAP_RE = new RegExp("^/web/comic/\\d+/?$");
 let EXCLUDE_RE = null;
-let SEARCH_TPL = "/web/search/{q}";
+let SEARCH_TPL = "/sou/{q}";
 let LIST_PATH = "/";
 let GENRE_PATH = "/tag/0";
 let TOC_MODE = "html";
@@ -287,6 +287,9 @@ function dm5Images(html, pageUrl) {
     return out2;
 }
 function parseChapImages(doc, pageUrl) {
+    let kkHtml = doc.html().replace(/&amp;/g, "&");
+    let kk = kkHtml.match(/https?:\/\/p\d+\.kkmh\.com\/image\/c\d+\/[^"'\\ <>]+/g) || [];
+    if (kk.length >= 1) { let seenK = {}; let outK = []; for (let i = 0; i < kk.length; i++) { let u = kk[i]; if (u.indexOf("w1280") === -1 && kk.length > 2) continue; if (!seenK[u]) { seenK[u] = true; outK.push(u); } } if (outK.length >= 1) return outK; }
     let out = [];
     let seen = {};
     function push(u) { if (u && !seen[u]) { seen[u] = true; out.push(u); } }
@@ -303,7 +306,7 @@ function parseChapImages(doc, pageUrl) {
         let src = imgSrcOf(img);
         if (!src) return;
         let u = absUrl(src, pageUrl);
-        if (/logo|icon|avatar|banner|\/ads|pixel|loading|detail-btn|emotion|win-cross|reader-win|last-btn|user-\d|noimage|facebook|yandex|close\.png|fav\.png|\/static\/|static\.|thumb_\d|cover\.jpg|ocover|fbshare|info-loader|400x400|login_dialog|images\/user|apple-touch|close-button|series-thumbnail|episode-thumbnail/i.test(u)) return;
+        if (/logo|icon|avatar|banner|\/ads|pixel|loading|detail-btn|emotion|win-cross|reader-win|last-btn|user-\d|noimage|facebook|yandex|close\.png|fav\.png|\/static\/|static\.|thumb_\d|static3w|sy_wechat|cover\.jpg|ocover|fbshare|info-loader|400x400|login_dialog|images\/user|apple-touch|close-button|series-thumbnail|episode-thumbnail/i.test(u)) return;
         push(u);
     });
     if (out.length === 1) {

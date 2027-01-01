@@ -9,12 +9,18 @@ function execute(query, page) {
         url = BASE_URL + SEARCH_TEMPLATE.replace("{q}", encodeURIComponent(query)).replace("{page}", page);
         if (SEARCH_TEMPLATE.indexOf("{page}") === -1 && parseInt(page) > 1) url = buildPageUrl(url, page);
     } else {
-        url = buildPageUrl(BASE_URL + (GENRE_TABS.length ? GENRE_TABS[0].input : "/"), page);
+        url = buildPageUrl(BASE_URL + "/", page);
     }
     let response = fetch(url);
+    if (!response.ok && query.indexOf("/") !== 0 && query.indexOf("http") !== 0) {
+        // Real search endpoint blocked/down: fall back to filtering home listing.
+        let hr = fetch(BASE_URL + "/");
+        if (hr.ok) return Response.success(auditFilterSearch(parseList(hr.html()), query, true), "");
+    }
     if (!response.ok) return Response.error("HTTP " + response.status);
     let doc = response.html();
     let items = parseList(doc);
+    if (query.indexOf("/") !== 0 && query.indexOf("http") !== 0) items = auditFilterSearch(items, query, !SEARCH_TEMPLATE);
     let next = items.length >= 3 && hasNextPage(doc, page) ? String(parseInt(page) + 1) : "";
-    return Response.success(items, next);
+    return Response.success(auditEnrichDetailCovers(items), next);
 }

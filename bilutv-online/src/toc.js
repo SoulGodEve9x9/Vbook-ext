@@ -78,6 +78,24 @@ function execute(url) {
         }
     }
     if (items.length === 0) items.push({ name: "Full", url: url, _n: 0 });
+    // Two source lines repeat the same episode (tap-tap-01 vs tap-1, plus a
+    // "Tập mới" button): keep one entry per episode number, preferring the
+    // plain tap-<n> URL over tap-tap-<n>.
+    let byNum = {};
+    let deduped = [];
+    items.forEach(function (item) {
+        if (!item._n) { deduped.push(item); return; }
+        let prev = byNum[item._n];
+        if (!prev) { byNum[item._n] = item; deduped.push(item); return; }
+        if (/tap-tap-/.test(prev.url) && !/tap-tap-/.test(item.url)) {
+            deduped[deduped.indexOf(prev)] = item;
+            byNum[item._n] = item;
+        }
+    });
+    items = deduped;
+    items.forEach(function (item) {
+        if (item._n) item.name = "Tập " + item._n;
+    });
     let allNum = true;
     for (let i = 0; i < items.length; i++) if (!items[i]._n) allNum = false;
     if (allNum && items.length > 1) items.sort(function (a, b) { return a._n - b._n; });

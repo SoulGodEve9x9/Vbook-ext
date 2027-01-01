@@ -11,8 +11,8 @@ function execute(url) {
         });
         return Response.success({
             name: doc.select('.h_nav_items').select('li').last().text(),
-            cover: doc.select('img').attr('src'),
-            author: doc.select('div').get(0).text().replace('作者：', ''),
+            cover: '', // site detail page only carries the site logo, no book cover
+            author: doc.select('.article_info_td div').first().select('h2').text().trim(),
             description: doc.select('#novelMain').select('div').get(2).select('div').html(),
             detail: detail,
             host: BASE_URL

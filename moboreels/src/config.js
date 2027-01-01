@@ -49,11 +49,22 @@ function parseCards(doc) {
         if (!name) name = el.select("h1,h2,h3,h4").text().trim();
         if (!name) { let img = el.select("img").first(); if (img) name = (img.attr("alt") || "").trim(); }
         if (!name) name = (el.text() || "").replace(/\s+/g, " ").trim();
+        if (!name) {
+            // Search cards: empty overlay link, title/cover in parent container.
+            try {
+                let parent = el.parent();
+                if (parent) {
+                    name = parent.select("h1,h2,h3,h4").text().trim();
+                    if (!name) { let pimg = parent.select("img").first(); if (pimg) name = (pimg.attr("alt") || "").trim(); }
+                }
+            } catch (error) {}
+        }
         if (name.length > 80) name = name.substring(0, 80);
         if (!byLink[link]) { byLink[link] = { name: "", cover: "", link: link, meta: "", tag: "" }; order.push(link); }
         let item = byLink[link];
         if (name && (!item.name || item.name.length > 60)) item.name = name;
         let cover = coverOf(el);
+        if (!cover) { try { let parent = el.parent(); if (parent) cover = coverOf(parent); } catch (error) {} }
         if (cover && !item.cover) item.cover = cover;
         let cm = cardMeta(el, name, function (p) { return detailRe.test(p); });
         if (cm.description && cm.description.length > item.meta.length) item.meta = cm.description;

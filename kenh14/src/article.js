@@ -22,7 +22,7 @@ function execute(url) {
     }
     if (stripTags(content).length < 200) return Response.error("Không lấy được nội dung bài viết");
     return Response.success({
-        name: title, cover: absUrl(cover), source_name: "''' + name + '''",
+        name: title, cover: absUrl(cover), source_name: "Kenh14",
         time: doc.select("meta[property='article:published_time']").attr("content"),
         tags: doc.select("a[href*='/tag/'], a[href*='tu-khoa']").map(function (a) { return a.text(); }),
         content: cleanHtml(content), content_format: "html"

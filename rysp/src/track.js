@@ -157,7 +157,34 @@ function execute(data) {
                 stream = findStream(text);
                 if (stream) return nativeResult(stream, data, null);
             }
-        } else if (mode === "feitu" || mode === "rysp" || mode === "html") {
+        } else if (mode === "rysp") {
+            // Detail payload lists every chapter with 3 CDN mirrors in
+            // resource_url; the first mirror (b-cdn) is unconfigured (403),
+            // the yfvodcdn/orangecloud mirrors serve the playlist. Pick the
+            // chapter named by #ep=<title>, not the first stream on the page.
+            let epTitle = "";
+            let epm = data.match(/#ep=([^#]+)$/);
+            if (epm) { try { epTitle = decodeURIComponent(epm[1]); } catch (error) { epTitle = epm[1]; } }
+            let page = fetchPage(data.replace(/#ep=[^#]*$/, ""));
+            if (page.ok) {
+                let text = page.text();
+                let re = /"chapter_id":\d+,"video_id":\d+,"title":"([^"]+)"[^}]*?"resource_url":\{([^}]*)\}/g;
+                let m; let chosen = "";
+                while ((m = re.exec(text))) {
+                    let title = m[1].replace(/\\u([0-9a-fA-F]{4})/g, function (s, h) {
+                        return String.fromCharCode(parseInt(h, 16));
+                    });
+                    if (epTitle && title !== epTitle) continue;
+                    let mirrors = {};
+                    let mre = /"(\d+)":"([^"]+)"/g; let mm;
+                    while ((mm = mre.exec(m[2]))) mirrors[mm[1]] = mm[2];
+                    chosen = mirrors["1"] || mirrors["21"] || mirrors["16"] || "";
+                    if (chosen) break;
+                }
+                let stream = cleanStream(chosen);
+                if (stream) return nativeResult(stream, data, null);
+            }
+        } else if (mode === "feitu" || mode === "html") {
             let page = fetchPage(data);
             if (page.ok) {
                 let stream = findStream(page.text());

@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Douyin Tiểu Thuyết",
     "author": "Nahona",
-    "version": 2,
+    "version": 3,
     "source": "https://m.douyinxs.com",
     "regexp": "(www.|m.)?douyinxs.com/bqg/\\d+/?$",
     "description": "",
@@ -16,6 +16,7 @@
     "toc": "toc.js",
     "page": "page.js",
     "genre": "genre.js",
-    "chap": "chap.js"
+    "chap": "chap.js",
+    "search": "search.js"
   }
 }

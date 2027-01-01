@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Cấm Kỵ Thư Ốc Truyện Chữ",
     "author": "Nahona",
-    "version": 3,
+    "version": 4,
     "source": "https://www.cool18.com",
     "regexp": "cool18\\.com/bbs4/index\\.php\\?app=forum&act=threadview&tid=\\d+",
     "description": "禁忌书屋 - truyện Trung 18+",

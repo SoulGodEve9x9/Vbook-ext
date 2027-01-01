@@ -1,4 +1,4 @@
-let SITE = {"base": "https://www.papalah.com", "mode": "html", "format": "stream", "detailRe": "^/v/\\d+/[^/]+$", "epRe": "", "tocMode": "single", "listPath": "/", "searchPath": "/?s={q}", "tabs": [["Trang chủ", "/"]], "pageSuffix": "", "name": "啪啪啦"};
+let SITE = {"base": "https://www.papalah.com", "mode": "html", "format": "stream", "detailRe": "^/v/\\d+/[^/]+$", "epRe": "", "tocMode": "single", "listPath": "/", "searchPath": "/?q={q}", "tabs": [["Trang chủ", "/"]], "pageSuffix": "", "name": "啪啪啦"};
 let BASE_URL = SITE.base;
 try { if (DOMAIN) BASE_URL = DOMAIN.replace(/\/+$/, ""); } catch (error) {}
 function normalizeUrl(url) {

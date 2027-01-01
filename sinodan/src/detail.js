@@ -8,11 +8,11 @@ function execute(url) {
 
         // Extract cover image
         let cover = doc.select(".bd.column-2 .left img").attr("src");
-        cover = cover ? BASE_URL + cover : null;
+        cover = (cover && cover.indexOf("jipin-default") === -1) ? BASE_URL + cover : "";
 
         // Extract other details
         let title = doc.select(".bd.column-2 .right h1").text();
-        let author = doc.select(".bd.column-2 .right .info").text().match(/作者：([^<]+)/)[1].trim();
+        let author = doc.select(".bd.column-2 .right .info").text().match(/作者：([^\s<]+)/)[1].trim();
         let category = doc.select(".bd.column-2 .right .info").text().match(/类型：([^<]+)/)[1].trim();
         let wordCount = doc.select(".bd.column-2 .right .info").text().match(/字数：([^<]+)/)[1].trim();
         let popularity = doc.select(".bd.column-2 .right .info").text().match(/人气：([^<]+)/)[1].trim();

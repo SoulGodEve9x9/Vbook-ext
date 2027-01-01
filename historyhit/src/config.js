@@ -1,7 +1,7 @@
 // History article/book extension template (Nahona) - Rhino-safe
 let BASE_URL = "https://www.historyhit.com";
 try { if (DOMAIN) BASE_URL = DOMAIN.replace(/\/+$/, ""); } catch (error) {}
-let SEARCH_TEMPLATE = "";
+let SEARCH_TEMPLATE = "/?s={q}";
 let PAGE_STYLE = "none";
 let DETAIL_RE = "^/[^/]+/$";
 let EXCLUDE_RE = "";
@@ -33,6 +33,7 @@ function normalizeUrl(url) {
     return url;
 }
 function absUrl(href, pageUrl) {
+    if (href) { href = String(href).replace(/^(\.\.\/)+/, "/").replace(/^\.\//, "/"); }
     if (!href) return "";
     href = href.replace(/^\s+|\s+$/g, "");
     if (!href || href.indexOf("data:") === 0 || href.indexOf("javascript:") === 0) return "";
@@ -244,6 +245,7 @@ function parseList(doc, pageUrl) {
             items.push({ name: title, link: href, cover: cover, description: desc, tag: tag });
         }
     });
+    auditCoverEnrich(doc, items);
     for (let i = 0; i < items.length; i++) {
         if (!items[i].cover && COVER_TEMPLATE) {
             items[i].cover = COVER_TEMPLATE.replace("{title}", encodeURIComponent(items[i].name));
@@ -337,4 +339,81 @@ function hasNextPage(doc, page) {
         if (txt === String(page + 1)) found = true;
     });
     return found;
+}
+
+// AUDIT384: cover enrichment (cover img often sits outside the title anchor),
+// honest keyword filtering for fallback search, lazy/nocover handling.
+function auditClean(s) { return String(s || "").replace(/\s+/g, " ").trim(); }
+function auditImgUrl(img) {
+    if (!img || !img.size || img.size() === 0) return "";
+    var attrs = ["data-original", "data-src", "data-lazy-src", "data-cfsrc", "data-url", "src"];
+    var fallback = "";
+    for (var i = 0; i < attrs.length; i++) {
+        var v = img.attr(attrs[i]) || "";
+        if (!v || v.indexOf("data:") === 0) continue;
+        if (/logo|favicon|pixel|blank|loading|avatar|sprite|icon/i.test(v)) continue;
+        if (/nocover|no-cover|default[-_]?cover|nothumb/i.test(v)) { if (!fallback) fallback = v; continue; }
+        return absUrl(v);
+    }
+    var ss = img.attr("srcset") || "";
+    if (ss) return absUrl(ss.split(",")[0].replace(/^\s+/, "").split(" ")[0]);
+    return fallback ? absUrl(fallback) : "";
+}
+function auditCoverEnrich(doc, items) {
+    try {
+        var need = {}, byName = {}, any = false;
+        for (var i = 0; i < items.length; i++) {
+            if (!items[i].cover || /nocover|no-cover/i.test(items[i].cover)) { need[items[i].link] = items[i]; any = true; }
+            if (items[i].name) byName[auditClean(items[i].name).toLowerCase()] = items[i];
+        }
+        if (!any) return items;
+        var scanned = 0, assigned = 0;
+        doc.select("img").forEach(function (img) {
+            if (scanned++ > 250 || assigned > 80) return;
+            var url = auditImgUrl(img);
+            if (!url || /nocover|no-cover/i.test(url)) return;
+            var alt = auditClean(img.attr("alt")).replace(/^(Hình ảnh truyện|Bìa truyện|Truyện)\s+/, "");
+            var hit = alt ? byName[alt.toLowerCase()] : null;
+            if (hit && (!hit.cover || /nocover|no-cover/i.test(hit.cover))) { hit.cover = url; assigned++; }
+            var node = img;
+            for (var d = 0; d < 5; d++) {
+                node = node.parent();
+                if (!node || !node.select) break;
+                var tag = "";
+                try { tag = String(node.tagName() || "").toLowerCase(); } catch (e) {}
+                if (tag === "body" || tag === "html" || tag === "ul" || tag === "ol") break;
+                var found = {}, foundCount = 0;
+                node.select("a[href]").forEach(function (a) {
+                    var href = absUrl(a.attr("href")).split("#")[0];
+                    if (need[href] && !found[href]) { found[href] = true; foundCount++; }
+                });
+                if (foundCount === 1) {
+                    for (var fh in found) if (!need[fh].cover || /nocover|no-cover/i.test(need[fh].cover)) { need[fh].cover = url; assigned++; }
+                }
+            }
+        });
+    } catch (e) {}
+    return items;
+}
+function auditFilterSearch(items, query, fallback) {
+    var q = auditClean(query).toLowerCase();
+    if (!q) return items;
+    var tokens = q.split(/[^a-z0-9\u00c0-\u024f\u1e00-\u1ef9\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]+/);
+    var toks = [];
+    for (var i = 0; i < tokens.length; i++) if (tokens[i]) toks.push(tokens[i]);
+    if (!toks.length) toks = [q];
+    var needHits = Math.ceil(toks.length / 2);
+    var out = [];
+    for (var j = 0; j < items.length; j++) {
+        var hay = auditClean((items[j].name || "") + " " + (items[j].description || "")).toLowerCase();
+        if (hay.indexOf(q) !== -1) { out.push(items[j]); continue; }
+        var hits = 0;
+        for (var k = 0; k < toks.length; k++) if (hay.indexOf(toks[k]) !== -1) hits++;
+        if (hits >= needHits) out.push(items[j]);
+    }
+    if (out.length) return out;
+    return fallback ? [] : items;
+}
+function auditBadName(name) {
+    return / \/ (连载|完结|完本|連載|完結)$/.test(name || "") || /^(首页|上一页|下一页|上一章|下一章)$/.test(name || "");
 }

@@ -37,8 +37,7 @@ function parseItems(doc) {
 let GENRES = [
     { title: "排行", input: "/rank", script: "search.js" },
     { title: "首页推荐", input: "/", script: "search.js" },
-    { title: "免费", input: "/free/", script: "search.js" },
-    { title: "分类", input: "/category", script: "search.js" }
+    { title: "免费", input: "/free/", script: "search.js" }
 ];
 
 // ---- Đăng nhập chính chủ (tuỳ chọn) ----

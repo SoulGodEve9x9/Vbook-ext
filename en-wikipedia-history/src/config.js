@@ -5,7 +5,7 @@ let API_URL = BASE_URL + "/w/api.php";
 let FALLBACK_COVER = "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/400px-Wikipedia-logo-v2.svg.png";
 let TOC_NAME = "Full article";
 let HOME_TABS = [{"title": "Ancient history", "input": "ancient history empire civilization"}, {"title": "Dynasties & empires", "input": "dynasty empire emperor history"}, {"title": "Wars & battles", "input": "war battle history"}, {"title": "Chinese history", "input": "history of China dynasty emperor"}];
-let GENRE_TABS = [{"title": "Ancient History", "input": "ancient history"}, {"title": "Empires", "input": "empire history"}, {"title": "Wars", "input": "war history"}];
+let GENRE_TABS = [{"title": "Ancient History", "input": "ancient history"}, {"title": "Empires", "input": "empire history"}, {"title": "Wars", "input": "war battle history"}];
 function api(params) {
     let qs = [];
     for (let k in params) qs.push(encodeURIComponent(k) + "=" + encodeURIComponent(params[k]));

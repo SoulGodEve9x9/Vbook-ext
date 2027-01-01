@@ -287,6 +287,7 @@ function dm5Images(html, pageUrl) {
     return out2;
 }
 function parseChapImages(doc, pageUrl) {
+    let pageImgs=[]; let seenP={}; doc.select("img").forEach(function(img){let s=imgSrcOf(img); if(!s) return; let u=absUrl(s,pageUrl); if(/cdn\.kiryuu\.io\//i.test(u) && /\.(?:jpg|jpeg|png|webp)(?:\?|$)/i.test(u) && !seenP[u]){seenP[u]=true;pageImgs.push(u);}}); if(pageImgs.length>=3) return pageImgs;
     let out = [];
     if (/ganma|kanman|drakecomic/.test(BASE_URL)) {
         let t0 = doc.html().replace(/&amp;/g, "&").replace(/\u0026/g, "&").replace(/\\\//g, "/");

@@ -77,7 +77,7 @@ function hasNext(doc, page) {
     return found;
 }
 
-let GENRES = [{"title": "玄幻", "input": "/xuanhuan/", "script": "search.js"}, {"title": "分类", "input": "/fenlei/", "script": "search.js"}, {"title": "排行", "input": "/paihang/", "script": "search.js"}, {"title": "完结", "input": "/wanjie/", "script": "search.js"}];
+let GENRES = [{"title": "玄幻", "input": "/xuanhuan/", "script": "search.js"}, {"title": "都市", "input": "/dushi/", "script": "search.js"}, {"title": "言情", "input": "/yanqing/", "script": "search.js"}, {"title": "仙侠", "input": "/xianxia/", "script": "search.js"}, {"title": "排行", "input": "/paihang/", "script": "search.js"}, {"title": "完结", "input": "/wanjie/", "script": "search.js"}];
 
 let FANQIE_HOME_INPUT = "/";
 let FANQIE_TABS = GENRES;

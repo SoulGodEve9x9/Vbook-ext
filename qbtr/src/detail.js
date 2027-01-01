@@ -12,6 +12,7 @@ function execute(url) {
     }
     if (!cover) { let mm = url.match(/\/bookinfo\/(\d+)\/(\d+)\.html/); if (mm) cover = BASE_URL + "/files/article/image/" + mm[1] + "/" + mm[2] + "/" + mm[2] + "s.jpg"; }
     if (!cover) { let mm2 = url.match(/\/Book\/(\d+)/); if (mm2) cover = BASE_URL + "/images/id/" + mm2[1] + ".jpg"; }
+    if (!cover || /nocover/i.test(cover)) cover = absUrl(doc.select("meta[property='og:image']").attr("content") || "", url) || cover;
     let desc = "";
     let dsels = [".book_info", ".infos", "#intro", ".intro", "#bookintro", ".bookintro", "#bookIntro", ".desc", ".description", ".jianjie"];
     for (let i = 0; i < dsels.length && !desc; i++) {

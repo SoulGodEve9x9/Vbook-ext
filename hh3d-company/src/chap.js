@@ -4,6 +4,7 @@ function addServer(servers, seen, title, data) {
     data = absUrl(String(data).replace(/&amp;/g, "&"));
     if (!data || seen[data]) return;
     if (/youtube\.com|youtu\.be|facebook\.com|google\.com|doubleclick|ads\./i.test(data)) return;
+    if (data.indexOf("${") >= 0 || data.indexOf("{link}") >= 0) return; // unrendered JS template in page
     seen[data] = true;
     title = cleanText(title) || ("Server " + (servers.length + 1));
     servers.push({ title: title, data: data });

@@ -11,10 +11,10 @@ function parseItems(doc) {
     let map = {}; let order = [];
     doc.select("a[href]").forEach(function (el) {
         let href = el.attr("href") || "";
-        let m = href.match(/\/comic\/index\/id\/(\d+)/);
+        let m = href.match(/\/(?:comic\/index|Comic\/comicInfo)\/id\/(\d+)/);
         if (!m) return;
         let img = el.select("img").first();
-        let cover = img ? (img.attr("src") || img.attr("data-src") || "") : "";
+        let cover = img ? (img.attr("data-original") || img.attr("data-src") || img.attr("src") || "") : ""; if (/blank\.gif/i.test(cover)) cover = "";
         if (cover.indexOf("//") === 0) cover = "https:" + cover;
         let name = cleanText(el.attr("title") || (img ? img.attr("alt") : "") || el.text());
         if (!map[m[1]]) { map[m[1]] = { name: name, link: BASE_URL + "/comic/index/id/" + m[1], cover: cover, description: "" }; order.push(m[1]); }
@@ -29,7 +29,7 @@ function parseItems(doc) {
 }
 let GENRES = [
     { title: "首页推荐", input: "/", script: "search.js" },
-    { title: "漫画大全", input: "/category/index", script: "search.js" }
+    { title: "漫画大全", input: "https://ac.qq.com/Comic/all", script: "search.js" }
 ];
 
 // ---- Đăng nhập chính chủ (tuỳ chọn) ----

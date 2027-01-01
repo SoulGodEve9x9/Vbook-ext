@@ -5,7 +5,7 @@ let DETAIL_RE = new RegExp("^\/book\/\\d+\.html$");
 let CHAP_RE = new RegExp("^\/\\d+\/\\d+\/\\d+(_\\d+)?\.html$");
 let CHAP_SEL = "#chaptercontent";
 let PAGE_MODE = "lastseg";
-let SEARCH = null;
+let SEARCH = {"method": "GET", "url": "/search/?searchkey={q}"};
 let TOC_MODE = "same";
 let COVER_TPL = "";
 let DETAIL_FULL = false;
@@ -50,6 +50,7 @@ function pageUrl(url, page) {
     return url;
 }
 function coverFromTpl(href) {
+    let bm = href.match(/\/book\/(\d+)\.html/); if (bm) { let bid = bm[1]; return BASE_URL + "/bookcover/" + Math.floor(parseInt(bid) / 1000) + "/" + bid + "/" + bid + "s.jpg"; }
     if (!COVER_TPL) return "";
     let m = href.match(/novelid=(\d+)/) || href.match(/\/(\d+)(?:\.html|\/|$)/);
     if (!m) return "";
@@ -95,7 +96,7 @@ function parseItems(doc, pageUrl) {
         if (name.length > 80) name = name.substring(0, 80);
         if (!cover && linkCover[href]) cover = linkCover[href];
         if (!cover && titleCover[name]) cover = titleCover[name];
-        if (!cover) cover = coverFromTpl(href);
+        let derivedCover = coverFromTpl(href); if (derivedCover && (!cover || /bookcover\//.test(cover))) cover = derivedCover;
         if (!map[href]) { map[href] = { name: name, link: href, cover: cover, description: fanqieRowDesc(el, name) }; order.push(href); }
         else {
             if (cover && !map[href].cover) map[href].cover = cover;

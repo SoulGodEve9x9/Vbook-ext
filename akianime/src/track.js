@@ -70,6 +70,24 @@ function execute(data) {
                     try { u = CryptoJS.enc.Base64.parse(u).toString(CryptoJS.enc.Utf8); u = decodeURIComponent(u); } catch (error) {}
                 }
                 if (/^https?:\/\//i.test(u) && /\.(m3u8|mp4)/i.test(u)) return nativeResult(u, data);
+                // Tokenised sources (e.g. "Doki-<hex>", from=YDY) play through
+                // the parse player declared in /static/js/playerconfig.js.
+                let fromM = text.match(/"from":"([^"]+)"/);
+                if (u && fromM) {
+                    let pc = fetchPage(BASE_URL + "/static/js/playerconfig.js");
+                    if (pc.ok) {
+                        let pm = pc.text().match(new RegExp('"' + fromM[1] + '":\\{[^}]*"parse":"([^"]+)"'));
+                        if (pm) {
+                            let embed = pm[1].replace(/\\\//g, "/") + encodeURIComponent(u);
+                            return Response.success({
+                                type: "webview",
+                                data: JSON.stringify({ data: embed, embed: embed }),
+                                host: BASE_URL,
+                                headers: { "User-Agent": UserAgent.chrome(), "Referer": data }
+                            });
+                        }
+                    }
+                }
                 let ss = findStreams(text);
                 if (ss.length) return nativeResult(ss[0], data);
             }

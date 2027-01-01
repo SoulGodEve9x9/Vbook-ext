@@ -2,7 +2,7 @@
   "metadata": {
     "name": "LWXS Truyện Trung",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://www.ilwxs.com/",
     "regexp": "(www.|m.)?(lwxs|ilwxs).com/(info-\\d+|shu/\\d+)(.html|/)",
     "description": "lwxs",

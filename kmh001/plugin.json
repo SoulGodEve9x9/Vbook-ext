@@ -2,7 +2,7 @@
   "metadata": {
     "name": "K Mạn Họa Truyện Tranh",
     "author": "Nahona",
-    "version": 3,
+    "version": 4,
     "source": "https://www.kmh001.com",
     "regexp": "kmh001\\.com/comic/[0-9a-f]{24}",
     "description": "K漫画 - truyện tranh Trung 18+",

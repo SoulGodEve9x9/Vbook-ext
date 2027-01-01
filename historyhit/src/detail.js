@@ -4,8 +4,8 @@ function execute(url) {
     let response = fetch(url);
     if (!response.ok) return Response.error("HTTP " + response.status);
     let doc = response.html();
-    let name = cleanName(doc.select(".entry-title, article h1, main h1, h1.title, .article-title, .post-title").first().text());
-    if (!name) name = cleanName(doc.select("meta[property=og:title]").attr("content"));
+    let name = cleanName(doc.select("meta[property=og:title]").attr("content"));
+    if (!name) name = cleanName(doc.select(".entry-title, article h1, main h1, h1.title, .article-title, .post-title").first().text());
     if (!name) name = cleanName(doc.select("h1").first().text());
     if (!name) name = cleanName(doc.title());
     name = name.replace(/\s*[|\-_]\s*[^|\-_]{2,40}$/, function (m) { return name.length - m.length > 10 ? "" : m; });

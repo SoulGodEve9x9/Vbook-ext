@@ -2,8 +2,8 @@
   "metadata": {
     "name": "MangaTown Truyện Tranh",
     "author": "Nahona",
-    "version": 5,
-    "source": "http://www.mangatown.com",
+    "version": 6,
+    "source": "https://www.mangatown.com",
     "description": "Đọc truyện tranh trên MangaTown",
     "locale": "en",
     "regexp": "(https?://)?(www\\.)?mangatown\\.com/manga/[^/]+/?(\\?.*)?",
@@ -22,7 +22,7 @@
   "config": {
     "DOMAIN": {
       "title": "Domain",
-      "default": "http://www.mangatown.com",
+      "default": "https://www.mangatown.com",
       "mode": "input",
       "format": "text"
     }

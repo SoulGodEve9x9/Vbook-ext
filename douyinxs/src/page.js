@@ -5,9 +5,7 @@ function execute(url) {
     if (response.ok) {
         let doc = response.html();
         let pages = [];
-        doc.select("#indexselect option").forEach(e => {
-            console.log(e)
-            pages.push(BASE_URL + e.attr("value"));
+        doc.select("#indexselect option").forEach(function (e) {
         });
         if (pages.length === 0) {
             pages.push(url);

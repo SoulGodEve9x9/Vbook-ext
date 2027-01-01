@@ -77,7 +77,7 @@ function hasNext(doc, page) {
     return found;
 }
 
-let GENRES = [{"title": "玄幻", "input": "/xuanhuanxiaoshuo/1_1.html", "script": "search.js"}, {"title": "修真", "input": "/xiuzhenxiaoshuo/2_1.html", "script": "search.js"}, {"title": "都市", "input": "/dushixiaoshuo/3_1.html", "script": "search.js"}, {"title": "穿越", "input": "/chuanyuexiaoshuo/4_1.html", "script": "search.js"}, {"title": "网游", "input": "/wangyouxiaoshuo/5_1.html", "script": "search.js"}, {"title": "科幻", "input": "/kehuanxiaoshuo/6_1.html", "script": "search.js"}, {"title": "言情", "input": "/yanqingxiaoshuo/7_1.html", "script": "search.js"}];
+let GENRES = [{"title": "玄幻", "input": "/xuanhuanxiaoshuo/1_1.html", "script": "search.js"}, {"title": "修真", "input": "/xiuzhenxiaoshuo/2_1.html", "script": "search.js"}, {"title": "都市", "input": "/dushixiaoshuo/3_1.html", "script": "search.js"}, {"title": "穿越", "input": "/chuanyuexiaoshuo/4_1.html", "script": "search.js"}, {"title": "网游", "input": "/wangyouxiaoshuo/5_1.html", "script": "search.js"}, {"title": "科幻", "input": "/kehuanxiaoshuo/6_1.html", "script": "search.js"}];
 
 let FANQIE_HOME_INPUT = "/";
 let FANQIE_TABS = GENRES;

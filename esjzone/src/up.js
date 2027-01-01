@@ -14,7 +14,7 @@ function parseList(doc) {
         let name = cleanText(a.attr("title") || a.text());
         if (!name || name.length > 100) return;
         seen[link] = 1;
-        items.push({ name: name, link: link, cover: covers[link] || "", host: BASE_URL });
+        items.push({ name: name, link: link, cover: covers[link] || (BASE_URL + "/assets/img/nophoto.png"), host: BASE_URL });
     });
     return items;
 }

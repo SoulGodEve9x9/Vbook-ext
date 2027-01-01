@@ -4,12 +4,12 @@ function execute(url) {
     let response = fetch(url);
     if (!response.ok) return Response.error("HTTP " + response.status);
     let doc = response.html();
-    let cover = doc.select("meta[property='og:image']").attr("content") || doc.select("").attr("src") || doc.select("").attr("data-src");
+    let cover = doc.select("meta[property='og:image']").attr("content") || auditImgUrl(doc.select(".cover img, .book-cover img, .thumb img, .book img, img[itemprop=image]").first());
     let genres = [];
     
     let fanqieMeta = fanqieDetailMeta(doc);
     return Response.success({
-        name: cleanText(doc.select("h1").text()) || cleanText(doc.select("title").text()),
+        name: cleanText(doc.select("h1").first().text()) || cleanText(doc.select("meta[property='og:title']").attr("content")) || cleanText(doc.select("title").text()).replace(/免费在线阅读.*$/, "").replace(/[_\-|].*$/, ""),
         author: cleanText(doc.select(".p-novel__author a").text()),
         cover: absUrl(cover),
         description: doc.select(".p-novel__summary").html() || doc.select("meta[name='description']").attr("content") || doc.select("meta[property='og:description']").attr("content"),

@@ -64,7 +64,7 @@ function imgSrcOf(img) {
     return "";
 }
 function badTitle(t) {
-    return !t || /^(read now|read first|read last|chapter|chuong|episode|cover|\[cover\]|home|next|prev|blank|history|search|login)/i.test(t);
+    return !t || /^a brief description/i.test(t) || /^(read now|read first|read last|chapter|chuong|episode|cover|\[cover\]|home|next|prev|blank|history|search|login)/i.test(t);
 }
 function cardMetaOf(a) {
     // Latest chapter / status / relative time from the real card text around
@@ -104,7 +104,7 @@ function parseListing(doc, pageUrl) {
         let img = a.select("img").first();
         let cover = "";
         a.select("img").forEach(function (im) { if (!cover) cover = imgSrcOf(im); });
-        let title = cleanText(a.attr("title") || img.attr("alt") || a.text());
+        let title = cleanText(a.attr("title") || img.attr("alt") || a.text()); title = title.replace(/\s+\d+\s+chapters\s*•.*$/i, "");
         if (!cover || badTitle(title)) {
             try {
                 let node = a;
@@ -120,7 +120,7 @@ function parseListing(doc, pageUrl) {
                 }
             } catch (e) {}
         }
-        if (badTitle(title)) title = "";
+        if (badTitle(title) || title.length > 90) title = "";
         if (title.length > 20) {
             let half = Math.floor(title.length / 2);
             if (title.substring(0, half).trim() === title.substring(half).trim()) title = title.substring(0, half).trim();
@@ -287,6 +287,7 @@ function dm5Images(html, pageUrl) {
     return out2;
 }
 function parseChapImages(doc, pageUrl) {
+    let pageImgs=[];let seenP={};doc.select("img").forEach(function(img){let s=imgSrcOf(img);if(!s)return;let u=absUrl(s,pageUrl);if(/(?:\/uploads\/(?:pages|chapters?)\/|WP-manga\/data\/)/i.test(u)&&!/\/uploads\/covers\//i.test(u)&&!seenP[u]){seenP[u]=true;pageImgs.push(u);}});if(pageImgs.length>=3)return pageImgs;
     let out = [];
     let seen = {};
     function push(u) { if (u && !seen[u]) { seen[u] = true; out.push(u); } }

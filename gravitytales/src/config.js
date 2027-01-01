@@ -46,6 +46,18 @@ function parseItems(doc) {
         let cover = img.attr("src") || img.attr("data-src") || img.attr("data-lazy-src") || "";
         if (!name) name = cleanText(img.attr("alt"));
         if (!cover) { let m = (a.attr("style") || "").match(/url\(['"]?([^'")]+)/); if (m) cover = m[1]; }
+        if (!cover) {
+            let node = a.parent();
+            for (let depth = 0; depth < 4 && node && node.size() > 0 && !cover; depth++) {
+                let imgs = node.select("img");
+                if (imgs.size() > 0) {
+                    let im = imgs.first();
+                    let v = im.attr("lazysrc") || im.attr("data-src") || im.attr("data-lazy-src") || im.attr("src") || "";
+                    if (v && v.indexOf("pixel") === -1 && v.toLowerCase().indexOf("logo") === -1) cover = v;
+                }
+                node = node.parent();
+            }
+        }
         if (!cover) cover = containerCover;
         cover = absUrl(cover);
         

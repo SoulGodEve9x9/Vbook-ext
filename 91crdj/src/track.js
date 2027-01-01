@@ -16,6 +16,7 @@ function api91(data) {
     let ep = 1;
     let epMatch = path.match(/(?:ep-|\/)(\d+)\/?$/);
     if (epMatch && path.replace(/\/$/, "") !== path.replace(/\/(?:ep-)?\d+\/?$/, "")) ep = parseInt(epMatch[1], 10);
+    if (!ep || ep > 1000 || ep === parseInt(idMatch[1], 10)) ep = 1; // base /video/<id>/ URL is episode 1
     let r = fetch(BASE_URL + "/api/videos/" + idMatch[1] + "/episodes/" + ep + "/playback", {
         method: "POST",
         headers: { "User-Agent": UserAgent.chrome(), "Content-Type": "application/json", "Referer": data },

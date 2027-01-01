@@ -10,6 +10,7 @@ function execute(url) {
         let img = doc.select(sels[i]).first();
         if (img && img.attr("src") && img.attr("src").indexOf("logo") === -1) cover = absUrl(img.attr("src"), url);
     }
+    if (!cover || /nocover/i.test(cover)) cover = absUrl(doc.select("meta[property='og:image']").attr("content") || "", url) || cover;
     let desc = "";
     let dsels = ["#intro", ".intro", "#bookintro", ".bookintro", "#bookIntro", ".desc", ".description", ".jianjie"];
     for (let i = 0; i < dsels.length && !desc; i++) {

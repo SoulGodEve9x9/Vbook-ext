@@ -77,6 +77,18 @@ function execute(url) {
             if (wdoc) items = collectEpisodes(wdoc, fullSeg, slugSeg, seen, true);
         }
     }
+    // Site links the same episode as tap-1 / tap-01 / tap-001: keep one per
+    // (server segment, episode number).
+    if (items.length > 1) {
+        let seenEp = {}; let deduped = [];
+        items.forEach(function (item) {
+            let server = /thuyet-minh/.test(item.url) ? "tm" : (/vietsub/.test(item.url) ? "vs" : "");
+            let key = server + ":" + item._n;
+            if (item._n && seenEp[key]) return;
+            seenEp[key] = true; deduped.push(item);
+        });
+        items = deduped;
+    }
     if (items.length === 0) items.push({ name: "Full", url: url, _n: 0 });
     let allNum = true;
     for (let i = 0; i < items.length; i++) if (!items[i]._n) allNum = false;

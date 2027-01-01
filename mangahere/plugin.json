@@ -2,8 +2,8 @@
   "metadata": {
     "name": "MangaHere Truyện Tranh",
     "author": "Nahona",
-    "version": 6,
-    "source": "http://www.mangahere.cc",
+    "version": 7,
+    "source": "https://www.mangahere.cc",
     "description": "Đọc truyện tranh trên MangaHere",
     "locale": "en",
     "regexp": "(https?://)?(www\\.)?mangahere\\.cc/manga/[^/]+/?(\\?.*)?",
@@ -23,7 +23,7 @@
   "config": {
     "DOMAIN": {
       "title": "Domain",
-      "default": "http://www.mangahere.cc",
+      "default": "https://www.mangahere.cc",
       "mode": "input",
       "format": "text"
     }

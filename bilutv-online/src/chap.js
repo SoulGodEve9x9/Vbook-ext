@@ -1,6 +1,6 @@
 load('config.js');
 function addServer(servers, seen, title, data) {
-    if (!data) return;
+    if (!data || String(data).indexOf("${") >= 0) return;
     data = absUrl(String(data).replace(/&amp;/g, "&"));
     if (!data || seen[data]) return;
     if (/youtube\.com|youtu\.be|facebook\.com|google\.com|doubleclick|ads\./i.test(data)) return;

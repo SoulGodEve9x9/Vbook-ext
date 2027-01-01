@@ -33,6 +33,8 @@ function pageUrl(base, page) {
 }
 function parseItems(doc) {
     let scope = doc;
+    let ec = doc.select(".entry-content");
+    if (ec.size() > 0 && ec.first().select("a[href]").size() > 0) scope = ec.first();
     
     let items = []; let seen = {};
     let anchors = [];

@@ -21,6 +21,22 @@ function fetchDoc(url) {
     if (!response.ok) return null;
     return response;
 }
+// Listing pages are text-only; detail pages carry a real og:image cover.
+// Enrich only until 5 covers are present (max 8 detail fetches).
+function enrichCovers(items) {
+    let have = 0;
+    for (let i = 0; i < items.length; i++) if (items[i].cover) have++;
+    let fetched = 0;
+    for (let i = 0; i < items.length && have < 5 && fetched < 8; i++) {
+        if (items[i].cover) continue;
+        fetched++;
+        let r = fetchDoc(items[i].link);
+        if (!r) continue;
+        let c = r.html().select("meta[property='og:image']").attr("content") || "";
+        if (c && c.indexOf("nocover") === -1) { items[i].cover = absUrl(c); have++; }
+    }
+    return items;
+}
 // --- base64 -> bytes -> utf8 (Rhino-safe) ---
 function b64Bytes(s) {
     let chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";

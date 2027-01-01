@@ -242,7 +242,7 @@ function dm5Images(html, pageUrl) {
 function parseChapImages(doc, pageUrl) {
     let out = [];
     if (/ganma|kanman|drakecomic/.test(BASE_URL)) {
-        let t0 = doc.html().replace(/&amp;/g, "&").replace(/\u0026/g, "&").replace(/\\\//g, "/");
+        let t0 = doc.html().replace(/&amp;/g, "&").replace(/\\u0026/g, "&").replace(/\\\//g, "/");
         let u0 = t0.match(/https?:\/\/[^"'\\ <>]+\.(?:jpg|jpeg|png|webp)(?:\?[^"'\\ <>]*)?/gi) || [];
         let r0 = t0.match(/\/(?:uploads|wp-content)\/[^"'\\ <>]+\.(?:jpg|jpeg|png|webp)(?:\?[^"'\\ <>]*)?/gi) || [];
         for (let i = 0; i < r0.length; i++) u0.push(BASE_URL + r0[i]);

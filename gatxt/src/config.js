@@ -7,7 +7,7 @@ let CHAP_SEL = ".word_read";
 let PAGE_MODE = "underscore_slash";
 let SEARCH = {"method": "POST", "url": "/search.html", "field": "s"};
 let TOC_MODE = "same";
-let COVER_TPL = "";
+let COVER_TPL = "https://www.gatxt.com/img/{id}.jpg";
 let DETAIL_FULL = false;
 let ENRICH_COVER = false;
 let HOME_INPUT = "/";
@@ -51,7 +51,7 @@ function pageUrl(url, page) {
 }
 function coverFromTpl(href) {
     if (!COVER_TPL) return "";
-    let m = href.match(/novelid=(\d+)/) || href.match(/\/(\d+)(?:\.html|\/|$)/);
+    let m = href.match(/\/\d+\/(\d+)\//) || href.match(/novelid=(\d+)/) || href.match(/\/(\d+)(?:\.html|\/|$)/);
     if (!m) return "";
     return COVER_TPL.replace("{id}", m[1]);
 }

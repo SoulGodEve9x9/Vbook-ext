@@ -7,7 +7,7 @@ function normalizeUrl(url) {
     return url.replace(/^https?:\/\/(?:www\.)?[^\/?#]+/i, BASE_URL);
 }
 let HOME_FEED = "/rss/home.rss";
-let GENRES = [{"title": "Thế giới", "input": "/rss/the-gioi.rss"}, {"title": "Kinh doanh", "input": "/rss/kinh-doanh.rss"}, {"title": "Thể thao", "input": "/rss/the-thao.rss"}, {"title": "Xã hội", "input": "/rss/xa-hoi.rss"}];
+let GENRES = [{"title": "Thế giới", "input": "/rss/the-gioi.rss"}, {"title": "Kinh doanh", "input": "/rss/kinh-doanh.rss"}, {"title": "Thể thao", "input": "/rss/the-thao.rss"}, {"title": "Đời sống", "input": "/rss/doi-song.rss"}];
 
 function tagVal(xml, name) {
     let m = xml.match(new RegExp("<" + name + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + name + ">", "i"));

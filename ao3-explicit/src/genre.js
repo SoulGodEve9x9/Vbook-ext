@@ -8,9 +8,9 @@ function execute() {
         let href = a.attr("href");
         let title = cleanText(a.text());
         if (!title || title.length > 50) return;
-        if (!/(genre|category|tag|tags|themes|genres|cat=|categorylist)/i.test(href)) return;
+        if (!/(genre|category|tag|tags|themes|genres|cat=|categorylist)/i.test(href) && !/^[a-z]{2}\.html$/i.test(href)) return;
         if (FILTER_UNDERAGE && /underage/i.test(title + href)) return;
-        let input = absUrl(href, BASE_URL);
+        let input = absUrl(href, BASE_URL + GENRE_PATH);
         input = input.replace(BASE_URL, "");
         if (seen[input]) return;
         seen[input] = true;

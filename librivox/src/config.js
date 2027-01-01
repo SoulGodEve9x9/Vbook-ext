@@ -15,8 +15,10 @@ function bookItems(books) {
         let authors = [];
         let aa = b.authors || [];
         for (let j = 0; j < aa.length; j++) authors.push(((aa[j].first_name || "") + " " + (aa[j].last_name || "")).trim());
+        let ia = String(b.url_iarchive || "").match(/details\/([^\/?#]+)/) || String(b.url_zip_file || "").match(/compress\/([^\/?#]+)/);
         items.push({
             name: b.title, link: BASE_URL + "/audiobook/" + b.id,
+            cover: ia ? "https://archive.org/services/img/" + ia[1] : "",
             author: authors.join(", "),
             description: stripTags(b.description || "").substring(0, 300),
             tag: b.totaltime || ""

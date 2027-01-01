@@ -40,8 +40,8 @@ function imgSrcOf(img) {
     for (let i = 0; i < attrs.length; i++) {
         let v = img.attr(attrs[i]);
         if (v) {
-            v = v.split(",")[0].split(" ")[0].trim();
-            if (v && v !== "#" && v.indexOf("data:image") !== 0 && !/pixel|logo|icon|avatar|loading|blank|bg_transparency|defaultuser/i.test(v)) return v;
+            v = v.split(" ")[0].trim().replace("{height}", "528").replace("{width}", "528");
+            if (v && v !== "#" && v.indexOf("data:image") !== 0 && !/pixel|logo\.|spacer|icon|avatar|loading|blank|bg_transparency|defaultuser/i.test(v)) return v;
         }
     }
     return "";

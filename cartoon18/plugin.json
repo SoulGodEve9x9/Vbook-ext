@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Cartoon18 Truyện Tranh",
     "author": "Nahona",
-    "version": 3,
+    "version": 4,
     "source": "https://www.cartoon18.com",
     "regexp": "(www.)?cartoon18.com/v/(.*?)",
     "description": "cartoon18",
