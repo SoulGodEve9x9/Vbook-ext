@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "name": "UAA Video",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://uaa.com",
+    "description": "UAA - video Trung Quốc miễn phí qua API app, cần đăng nhập tài khoản UAA trong cấu hình",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?uaa\\.com/video/\\d+.*",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "EMAIL": { "title": "Email UAA", "subtitle": "Tài khoản UAA của bạn (API bắt đăng nhập)", "default": "", "mode": "input", "format": "text" },
+    "PASSWORD": { "title": "Mật khẩu UAA", "default": "", "mode": "input", "format": "text" },
+    "API_HOST": { "title": "API host", "default": "https://api.t26sep1601.com", "mode": "input", "format": "text" }
+  }
+}

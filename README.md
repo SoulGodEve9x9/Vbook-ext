@@ -1,6 +1,6 @@
 # Vbook-ext
 
-Kho **234 extension cho vBook** do **Nahona** quản lý. [Xem danh mục JSON](plugin.json) · [Hướng dẫn phát triển](#cấu-trúc-của-extension)
+Kho **236 extension cho vBook** do **Nahona** quản lý. [Xem danh mục JSON](plugin.json) · [Hướng dẫn phát triển](#cấu-trúc-của-extension)
 
 ## Thêm kho vào vBook
 
@@ -13,6 +13,9 @@ https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/plugin.json
 ```
 
 Nếu đã thêm kho bằng đường dẫn này, bạn chỉ cần làm mới danh sách để xem các bản cập nhật.
+
+> **Lưu ý về UAA (18+)**
+> UAA Truyện Chữ và UAA Video yêu cầu đăng nhập. Máy chủ đăng nhập mặc định lần lượt là `api.t269yue1604.com` và `api.t26sep1601.com`. Chỉ nhập mật khẩu sau khi xác minh máy chủ với UAA.
 
 ## Danh sách extension
 
@@ -97,7 +100,7 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 </details>
 
 <details>
-<summary><strong>Truyện chữ Trung Quốc (10)</strong></summary>
+<summary><strong>Truyện chữ Trung Quốc (11)</strong></summary>
 
 | Extension | Tiếng | Phiên bản | Tải |
 |---|---|---:|---|
@@ -111,6 +114,7 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [RouRouWu Truyện Trung](rourouwu/) | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/rourouwu/plugin.zip) |
 | [Sinodan Truyện Trung](sinodan/) **18+** | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sinodan/plugin.zip) |
 | [VV Bút Thú Các](vvbiquge/) | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vvbiquge/plugin.zip) |
+| [UAA Truyện Chữ](uaa-novel/) **18+** | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/uaa-novel/plugin.zip) |
 
 </details>
 
@@ -170,7 +174,7 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 </details>
 
 <details>
-<summary><strong>Video (62)</strong></summary>
+<summary><strong>Video (63)</strong></summary>
 
 | Extension | Tiếng | Phiên bản | Tải |
 |---|---|---:|---|
@@ -236,6 +240,7 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Đản Đản Tán Rạp Phim](dandanzan/) | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dandanzan/plugin.zip) |
 | [Độc Bá Khố Phim](dbku/) | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dbku/plugin.zip) |
 | [Ảnh Tịch Phim](yingxi/) | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yingxi/plugin.zip) |
+| [UAA Video](uaa-video/) **18+** | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/uaa-video/plugin.zip) |
 
 </details>
 

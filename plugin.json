@@ -2652,6 +2652,30 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tvtruyen/icon.png"
     },
     {
+      "name": "UAA Truyện Chữ",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://uaa.com",
+      "description": "UAA - truyện chữ Trung Quốc qua API app + web mirror, cần đăng nhập tài khoản UAA trong cấu hình",
+      "type": "chinese_novel",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/uaa-novel/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/uaa-novel/icon.png"
+    },
+    {
+      "name": "UAA Video",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://uaa.com",
+      "description": "UAA - video Trung Quốc miễn phí qua API app, cần đăng nhập tài khoản UAA trong cấu hình",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/uaa-video/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/uaa-video/icon.png"
+    },
+    {
       "name": "Diễn Đàn Unity",
       "author": "Nahona",
       "version": 4,
