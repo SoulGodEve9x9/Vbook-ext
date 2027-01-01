@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "Thành Sắc Mạn Họa Trung",
+    "name": "Thành Sắc Mạn Họa Truyện Tranh",
     "author": "Nahona",
-    "version": 1,
+    "version": 3,
     "source": "https://www.csmanhua.cc",
     "regexp": "csmanhua\\.cc/cs-\\d+/",
     "description": "成色漫画 - truyện tranh Trung 18+",

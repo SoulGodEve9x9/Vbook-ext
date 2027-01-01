@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "VV Bút Thú Các",
+    "name": "VV Bút Thú Các Truyện Chữ",
     "author": "Nahona",
-    "version": 3,
+    "version": 5,
     "source": "http://www.vvbiquge.net",
     "regexp": "(www\\.)?vvbiquge\\.(net|cc|org)/book/\\d+/?$",
     "description": "vvbiquge.net",

@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "Kỳ Thư Võng",
+    "name": "Kỳ Thư Võng Truyện Chữ",
     "author": "Nahona",
-    "version": 1,
+    "version": 3,
     "source": "https://www.gatxt.com",
     "description": "Đọc truyện chữ Trung Quốc miễn phí trên www.gatxt.com (biquge-gatxt-base64, utf-8)",
     "locale": "zh-CN",

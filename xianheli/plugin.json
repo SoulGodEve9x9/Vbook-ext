@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "Hà Ly Tiểu Thuyết Trung",
+    "name": "Hà Ly Truyện Chữ",
     "author": "Nahona",
-    "version": 1,
+    "version": 3,
     "source": "https://www.xianheli.com",
     "regexp": "(www\\.)?xianheli\\.com/book/\\d+/",
     "description": "河狸小说网 - truyện Trung 18+",

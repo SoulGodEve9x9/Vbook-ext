@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "TED Bài Nói - Audio",
+    "name": "TED Audio",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://www.ted.com",
     "description": "TED Talks Daily (Audio) qua podcast RSS chính thức",
     "locale": "en",

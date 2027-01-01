@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "Một Phim",
+    "name": "MotPhim Video",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://motphimc.mom",
     "description": "Xem phim Vietsub, thuyết minh trên MotPhim",
     "locale": "vi",

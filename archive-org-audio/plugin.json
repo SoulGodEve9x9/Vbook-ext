@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "Kho Lưu Trữ Internet - Audio",
+    "name": "Archive.org Audio",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://archive.org",
     "description": "Nghe audio miễn phí trên Internet Archive",
     "locale": "en",

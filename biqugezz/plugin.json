@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "Bút Thú Các ZZ",
+    "name": "Bút Thú Các ZZ Truyện Chữ",
     "author": "Nahona",
-    "version": 2,
+    "version": 4,
     "source": "https://www.biqugezz.com",
     "regexp": "(www.)?biqugezz.com/go/\\d+/?$",
     "description": "",

@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "Toàn Bản Tiểu Thuyết",
+    "name": "Toàn Bản Tiểu Thuyết IO",
     "author": "Nahona",
-    "version": 5,
+    "version": 7,
     "source": "https://quanben.io",
     "description": "Đọc truyện chữ Trung Quốc trên quanben.io (quanben, utf-8)",
     "locale": "zh-CN",

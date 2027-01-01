@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "Trung Văn Tiểu Thuyết Trung",
+    "name": "Trung Văn Tiểu Thuyết 51USZ",
     "author": "Nahona",
-    "version": 1,
+    "version": 3,
     "source": "https://www.51usz.net",
     "regexp": "(www\\.)?51usz\\.net/txt_\\d+/",
     "description": "中文小说网 - truyện Trung 18+",

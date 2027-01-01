@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "Tả Biên Văn Học Trung",
+    "name": "Tả Biên Văn Học Truyện Chữ",
     "author": "Nahona",
-    "version": 1,
+    "version": 3,
     "source": "https://www.zbwx.org",
     "regexp": "(www\\.)?zbwx\\.org/book/\\d+/",
     "description": "左边文学 - truyện Trung 18+",

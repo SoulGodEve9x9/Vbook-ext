@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "Thư Viện Sách Nói Mở",
+    "name": "Open Rights Library Audio",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://www.openrightslibrary.com",
     "description": "Free classic audiobooks, no account",
     "locale": "en",

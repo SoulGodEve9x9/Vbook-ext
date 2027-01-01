@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "Nhiên Văn Tiểu Thuyết Trung",
+    "name": "Nhiên Văn Truyện Chữ",
     "author": "Nahona",
-    "version": 1,
+    "version": 3,
     "source": "https://www.ranwen.in",
     "regexp": "(www\\.)?ranwen\\.in/book/\\d+/",
     "description": "燃文小说网 - truyện Trung 18+",

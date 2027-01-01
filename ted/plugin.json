@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "TED Bài Nói",
+    "name": "TED Video",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://www.ted.com",
     "description": "TED Talks - free video",
     "locale": "en",

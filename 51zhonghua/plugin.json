@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "360 Tiểu Thuyết Trung",
+    "name": "51 Trung Hoa Truyện Chữ",
     "author": "Nahona",
-    "version": 1,
+    "version": 3,
     "source": "https://www.51zhonghua.com",
     "regexp": "(www\\.)?51zhonghua\\.com/txt_[a-z]+/",
     "description": "360小说网 - truyện Trung 18+",

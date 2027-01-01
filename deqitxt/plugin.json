@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "Đắc Kỳ Tiểu Thuyết",
+    "name": "Đắc Kỳ Truyện Chữ",
     "author": "Nahona",
-    "version": 5,
+    "version": 7,
     "source": "https://www.deqitxt.com",
     "description": "Đọc truyện chữ Trung Quốc trên www.deqitxt.com (deqi, utf-8)",
     "locale": "zh-CN",

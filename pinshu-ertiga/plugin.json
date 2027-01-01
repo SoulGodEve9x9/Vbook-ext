@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "name": "Phẩm Thư Võng Trung",
+    "name": "Phẩm Thư Võng Truyện Chữ",
     "author": "Nahona",
-    "version": 1,
+    "version": 3,
     "source": "https://www.ertigaclubindonesia.org",
     "regexp": "(www\\.)?ertigaclubindonesia\\.org/book_[a-z]+/",
     "description": "品书网 - truyện Trung 18+",
