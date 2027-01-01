@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Tháp Độc Tiểu Thuyết",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.tadu.com",
+    "description": "Đọc truyện chữ Trung Quốc miễn phí trên www.tadu.com (tadu-api, utf-8)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?www\\.tadu\\.com/book/\\d+/?$",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.tadu.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Phi Lô Tiểu Thuyết",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://b.faloo.com",
+    "description": "Đọc truyện chữ Trung Quốc miễn phí trên b.faloo.com (faloo, gbk)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?b\\.faloo\\.com/\\d+\\.html$",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://b.faloo.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

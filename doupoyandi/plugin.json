@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Đấu Phá Tiểu Thuyết Võng",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.doupoyandi.com",
+    "description": "Đọc truyện chữ Trung Quốc miễn phí trên www.doupoyandi.com (empirecms-doupo, utf-8)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?www\\.doupoyandi\\.com/dp[a-z]+/[^/]+/$",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.doupoyandi.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

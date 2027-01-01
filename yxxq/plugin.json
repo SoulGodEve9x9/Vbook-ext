@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Ảnh Tượng Tinh Cầu",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.yxxq38.cc",
+    "description": "映像星球 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?yxxq38\\.cc(/v/\\d+-v\\.html)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.yxxq38.cc",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

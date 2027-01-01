@@ -397,6 +397,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bqg9/icon.png"
     },
     {
+      "name": "Bút Thú Các BQQUGE",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.bqquge.org",
+      "description": "Đọc truyện chữ Trung Quốc miễn phí trên www.bqquge.org (biquge-bqquge, utf-8)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bqquge/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bqquge/icon.png"
+    },
+    {
       "name": "Bút Hạ Văn Học",
       "author": "Nahona",
       "version": 5,
@@ -407,6 +419,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bxwx66/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bxwx66/icon.png"
+    },
+    {
+      "name": "Bút Hạ Văn Học BXWXW",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.bxwxw.org",
+      "description": "Đọc truyện chữ Trung Quốc miễn phí trên www.bxwxw.org (bxwxw, utf-8)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bxwxw/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bxwxw/icon.png"
     },
     {
       "name": "Bút Thú Các byqg",
@@ -690,6 +714,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dongmanmanhua/icon.png"
     },
     {
+      "name": "Đấu Phá Tiểu Thuyết Võng",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.doupoyandi.com",
+      "description": "Đọc truyện chữ Trung Quốc miễn phí trên www.doupoyandi.com (empirecms-doupo, utf-8)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/doupoyandi/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/doupoyandi/icon.png"
+    },
+    {
       "name": "Douyin Tiểu Thuyết",
       "author": "Nahona",
       "version": 2,
@@ -802,6 +838,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/exiledrebels/icon.png"
     },
     {
+      "name": "Phi Lô Tiểu Thuyết",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://b.faloo.com",
+      "description": "Đọc truyện chữ Trung Quốc miễn phí trên b.faloo.com (faloo, gbk)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/faloo/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/faloo/icon.png"
+    },
+    {
       "name": "FanFox Truyện Tranh",
       "author": "Nahona",
       "version": 5,
@@ -896,6 +944,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ganma/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ganma/icon.png"
+    },
+    {
+      "name": "Kỳ Thư Võng",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.gatxt.com",
+      "description": "Đọc truyện chữ Trung Quốc miễn phí trên www.gatxt.com (biquge-gatxt-base64, utf-8)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/gatxt/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/gatxt/icon.png"
     },
     {
       "name": "GenK Tin Tức",
@@ -1153,6 +1213,30 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/isotls/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/isotls/icon.png"
+    },
+    {
+      "name": "Tấn Giang Văn Học Thành",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.jjwxc.net",
+      "description": "Đọc truyện chữ Trung Quốc miễn phí trên www.jjwxc.net (jjwxc, gbk)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/jjwxc/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/jjwxc/icon.png"
+    },
+    {
+      "name": "Kịch Trường TV",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.juchangtv.cc",
+      "description": "剧场tv - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/juchangtv/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/juchangtv/icon.png"
     },
     {
       "name": "Kakuyomu Tiểu Thuyết Nhật",
@@ -2117,6 +2201,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/quanben-io/icon.png"
     },
     {
+      "name": "Toàn Bản Tiểu Thuyết XS",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://quanben-xiaoshuo.com",
+      "description": "Đọc truyện chữ Trung Quốc miễn phí trên quanben-xiaoshuo.com (quanben, utf-8)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/quanben-xiaoshuo/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/quanben-xiaoshuo/icon.png"
+    },
+    {
       "name": "Toàn Bản Tiểu Thuyết 5",
       "author": "Nahona",
       "version": 5,
@@ -2333,6 +2429,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/syosetu/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/syosetu/icon.png"
+    },
+    {
+      "name": "Tháp Độc Tiểu Thuyết",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.tadu.com",
+      "description": "Đọc truyện chữ Trung Quốc miễn phí trên www.tadu.com (tadu-api, utf-8)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tadu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tadu/icon.png"
     },
     {
       "name": "Tapas Truyện Tranh",
@@ -2894,6 +3002,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xemphim-site/icon.png"
     },
     {
+      "name": "Tiêu Tương Thư Viện",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.xxsy.net",
+      "description": "Đọc truyện chữ Trung Quốc miễn phí trên www.xxsy.net (xxsy-yuewen, utf-8)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xxsy/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xxsy/icon.png"
+    },
+    {
       "name": "Quang Tốc Phim Ảnh",
       "author": "Nahona",
       "version": 1,
@@ -2928,6 +3048,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yunxuange/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yunxuange/icon.png"
+    },
+    {
+      "name": "Ảnh Tượng Tinh Cầu",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.yxxq38.cc",
+      "description": "映像星球 - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yxxq/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yxxq/icon.png"
     },
     {
       "name": "Zet Truyện Tranh",

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Tấn Giang Văn Học Thành",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.jjwxc.net",
+    "description": "Đọc truyện chữ Trung Quốc miễn phí trên www.jjwxc.net (jjwxc, gbk)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?www\\.jjwxc\\.net/onebook\\.php\\?novelid=\\d+$",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.jjwxc.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}
