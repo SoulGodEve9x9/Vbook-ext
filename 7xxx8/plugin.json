@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "78 Phim Đêm",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.7xxx8.cc",
+    "description": "78午夜小电影 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?7xxx8\\.cc(/watch/\\d+)",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.7xxx8.cc",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

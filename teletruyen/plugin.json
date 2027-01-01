@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Tè Le Truyện Tranh",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://teletruyen.com",
+    "description": "Đọc truyện tranh 18+ tiếng Việt trên Tè Le Truyện Tranh (teletruyen.com)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?teletruyen\\.com/[^/]+/?",
+    "type": "comic",
+    "nsfw": true,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://teletruyen.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

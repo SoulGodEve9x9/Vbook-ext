@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "91Porn Video",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://v91porn.com",
+    "description": "91porn - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?v91porn\\.com(/\\d+)",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://v91porn.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

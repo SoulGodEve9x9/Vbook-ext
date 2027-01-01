@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Tủ Sách H+ Truyện Chữ",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://tusachiep.xyz",
+    "description": "Đọc truyện chữ 18+ tiếng Việt trên Tủ Sách H+ (chương VIP giữ khóa theo site)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?tusachiep\\.xyz/truyen/[^/]+/?",
+    "type": "novel",
+    "nsfw": true,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://tusachiep.xyz",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

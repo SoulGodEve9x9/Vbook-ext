@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "VinaHentai Truyện Tranh",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://vinahentai.love",
+    "description": "Đọc truyện tranh 18+ tiếng Việt trên VinaHentai Truyện Tranh (vinahentai.love)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?vinahentai\\.love/truyen-hentai/[^/]+/?",
+    "type": "comic",
+    "nsfw": true,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://vinahentai.love",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

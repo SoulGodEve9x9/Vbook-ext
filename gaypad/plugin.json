@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "name": "Gaypad Tiểu Thuyết Trung",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://g.gaypad.net",
+    "regexp": "/(incest|gay-sex-in-the-city|bdsm|military-sex|campus-sex|career-sex|sports|wuxia)/\\d+-",
+    "description": "Gaypad - truyện Trung 18+",
+    "locale": "zh_CN",
+    "language": "javascript",
+    "type": "chinese_novel",
+    "tag": "nsfw",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

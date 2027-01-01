@@ -1,0 +1,1 @@
+function execute() { return Response.success([{"title": "Mới nhất", "input": "/", "script": "search.js"}, {"title": "Vietsub", "input": "/phim-sex-vietsub/", "script": "search.js"}, {"title": "Việt Nam", "input": "/phim-sex-viet-nam/", "script": "search.js"}]); }

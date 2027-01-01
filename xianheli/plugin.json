@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "Hà Ly Tiểu Thuyết Trung",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.xianheli.com",
+    "regexp": "(www\\.)?xianheli\\.com/book/\\d+/",
+    "description": "河狸小说网 - truyện Trung 18+",
+    "locale": "zh_CN",
+    "language": "javascript",
+    "type": "chinese_novel",
+    "tag": "nsfw",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

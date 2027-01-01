@@ -1,0 +1,1 @@
+function execute() { return Response.success([{"title": "Đô thị", "input": "/bbs4/index.php?app=forum&act=threadsearch&type=%E9%83%BD%E5%B8%82", "script": "up.js"}, {"title": "Học đường", "input": "/bbs4/index.php?app=forum&act=threadsearch&type=%E6%A0%A1%E5%9B%AD", "script": "up.js"}, {"title": "Mới nhất", "input": "/bbs4/index.php", "script": "up.js"}]); }

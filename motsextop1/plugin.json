@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "SexTop1 Phim Vietsub",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://motsextop1.net",
+    "description": "Xem phim 18+ Vietsub trên SexTop1 (motsextop1.net)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?motsextop1\\.net/[^/]+\\.html",
+    "type": "video",
+    "nsfw": true,
+    "language": "javascript",
+    "format": "series"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://motsextop1.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

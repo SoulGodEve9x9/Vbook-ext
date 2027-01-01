@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Navy Team Truyện BL",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://navyteams.com",
+    "description": "Đọc truyện tranh 18+ tiếng Việt trên Navy Team Truyện BL (navyteams.com)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?navyteams\\.com/truyen/[^/]+/?",
+    "type": "comic",
+    "nsfw": true,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://navyteams.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

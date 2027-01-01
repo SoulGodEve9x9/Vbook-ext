@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "PhimSexClub Vietsub",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://phimsexclub.com",
+    "description": "Xem phim 18+ Vietsub trên PhimSexClub",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?phimsexclub\\.com/phim/[^/]+/?",
+    "type": "video",
+    "nsfw": true,
+    "language": "javascript",
+    "format": "series"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://phimsexclub.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

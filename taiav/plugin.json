@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "TaiAV",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://taiav.com",
+    "description": "Taiav - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?taiav\\.com(/cn/movie/[a-f0-9]+)",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://taiav.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

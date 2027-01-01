@@ -1,0 +1,1 @@
+function execute() { return Response.success([{"title": "Trang chủ", "input": "/", "script": "up.js"}, {"title": "Vợ chồng", "input": "/wife/", "script": "up.js"}, {"title": "Học đường", "input": "/school/", "script": "up.js"}]); }

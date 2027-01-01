@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Thiên Thai Truyện Manhwa18",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://thienthaitruyen17.com",
+    "description": "Đọc truyện tranh 18+ tiếng Việt trên Thiên Thai Truyện Manhwa18 (thienthaitruyen17.com)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?thienthaitruyen17\\.com/truyen-tranh/[^/]+/?",
+    "type": "comic",
+    "nsfw": true,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://thienthaitruyen17.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

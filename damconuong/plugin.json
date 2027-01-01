@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Dâm Cô Nương Truyện Tranh",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://damconuong.you",
+    "description": "Đọc truyện tranh 18+ tiếng Việt trên Dâm Cô Nương (damconuong.you)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?damconuong\\.you/truyen/[^/]+/?",
+    "type": "comic",
+    "nsfw": true,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://damconuong.you",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

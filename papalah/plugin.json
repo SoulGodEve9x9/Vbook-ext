@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "PaPaLah",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.papalah.com",
+    "description": "啪啪啦 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?papalah\\.com(/v/\\d+/[^/]+)",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.papalah.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

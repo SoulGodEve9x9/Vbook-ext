@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Hắc Liệu Bất Đả Dương",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://hl365.com",
+    "description": "黑料不打烊 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?hl365\\.com(/archives/\\d+\\.html)",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://hl365.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

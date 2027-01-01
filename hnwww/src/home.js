@@ -1,0 +1,1 @@
+function execute() { return Response.success([{"title": "Trang chủ", "input": "/", "script": "up.js"}, {"title": "Ngôn tình", "input": "/yanqing/fl/1/", "script": "up.js"}, {"title": "Bảng xếp hạng", "input": "/top/", "script": "up.js"}]); }

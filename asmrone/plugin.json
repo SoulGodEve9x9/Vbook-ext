@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "ASMR.one Audio 18+",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://asmr.one",
+    "description": "Nghe audio ASMR 18+ trên ASMR.one",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?asmr\\.one/work/\\d+/?",
+    "type": "audio",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://asmr.one",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

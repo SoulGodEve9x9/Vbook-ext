@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "HentaiStream Phim 18+",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://hentaistream.xxx",
+    "description": "Xem phim 18+ trên HentaiStream",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?hentaistream\\.xxx/series/[^/]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://hentaistream.xxx",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

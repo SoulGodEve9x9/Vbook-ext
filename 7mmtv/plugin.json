@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "7MMTV Trung Văn",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://7mmtv.sx",
+    "description": "7mmtv - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?7mmtv\\.sx(/zh/[a-z_]+_content/\\d+/[^/]+\\.html)",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://7mmtv.sx",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

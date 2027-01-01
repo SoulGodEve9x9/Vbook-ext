@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Việt Manhwa 18+",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://vietmanhwa.org",
+    "description": "Đọc truyện tranh 18+ tiếng Việt trên Việt Manhwa 18+ (vietmanhwa.org)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?vietmanhwa\\.org/manhwa-18/[^/]+/?",
+    "type": "comic",
+    "nsfw": true,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://vietmanhwa.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

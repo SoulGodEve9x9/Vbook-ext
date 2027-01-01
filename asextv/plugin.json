@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "A-SEX-TV",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://asextv.xyz",
+    "description": "A-SEX-TV - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?asextv\\.xyz(/video/\\d+)",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://asextv.xyz",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

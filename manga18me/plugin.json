@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Manga18.me Truyện Tranh 18+",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://manga18.me",
+    "description": "Đọc truyện tranh 18+ trên Manga18.me",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?manga18\\.me/manga/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://manga18.me",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

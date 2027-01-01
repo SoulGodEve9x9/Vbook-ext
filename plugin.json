@@ -6,6 +6,18 @@
   },
   "data": [
     {
+      "name": "123AV Trung Văn",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://123av.com",
+      "description": "123AV - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/123av/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/123av/icon.png"
+    },
+    {
       "name": "17K Tiểu Thuyết",
       "author": "Nahona",
       "version": 5,
@@ -16,6 +28,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/17k/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/17k/icon.png"
+    },
+    {
+      "name": "Cấm Mạn Thiên Đường Tiểu Thuyết Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://18mh.net",
+      "description": "禁漫天堂小说 - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/18mh-novel/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/18mh-novel/icon.png"
     },
     {
       "name": "22MT Truyện Trung",
@@ -54,6 +78,78 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/2bqg/icon.png"
     },
     {
+      "name": "3Hentai Truyện Tranh 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://3hentai.net",
+      "description": "Đọc truyện tranh 18+ trên 3Hentai",
+      "type": "comic",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/3hentai/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/3hentai/icon.png"
+    },
+    {
+      "name": "51 Phim Ngắn AI",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://51spai.com",
+      "description": "51短视频 - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/51spai/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/51spai/icon.png"
+    },
+    {
+      "name": "Trung Văn Tiểu Thuyết Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.51usz.net",
+      "description": "中文小说网 - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/51usz/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/51usz/icon.png"
+    },
+    {
+      "name": "360 Tiểu Thuyết Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.51zhonghua.com",
+      "description": "360小说网 - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/51zhonghua/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/51zhonghua/icon.png"
+    },
+    {
+      "name": "69 Tiểu Thuyết Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://69story.com",
+      "description": "69成人小说网 - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/69story/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/69story/icon.png"
+    },
+    {
+      "name": "7MMTV Trung Văn",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://7mmtv.sx",
+      "description": "7mmtv - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/7mmtv/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/7mmtv/icon.png"
+    },
+    {
       "name": "Thất Tinh Văn Học",
       "author": "Nahona",
       "version": 5,
@@ -66,6 +162,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/7xwx/icon.png"
     },
     {
+      "name": "78 Phim Đêm",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.7xxx8.cc",
+      "description": "78午夜小电影 - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/7xxx8/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/7xxx8/icon.png"
+    },
+    {
       "name": "85 Tiểu Thuyết",
       "author": "Nahona",
       "version": 5,
@@ -76,6 +184,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/85novel/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/85novel/icon.png"
+    },
+    {
+      "name": "85PO Video",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.85ro.com",
+      "description": "85PO - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/85ro/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/85ro/icon.png"
     },
     {
       "name": "Bút Thú Các 8tsw",
@@ -114,6 +234,30 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/91dj1/icon.png"
     },
     {
+      "name": "91 Ma Đậu",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://91md.me",
+      "description": "91麻豆 - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/91md/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/91md/icon.png"
+    },
+    {
+      "name": "99 Video Nhiệt",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://99vv99.com",
+      "description": "久久热视频 - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/99vv99/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/99vv99/icon.png"
+    },
+    {
       "name": "AAHHSS Truyện Trung",
       "author": "Nahona",
       "version": 5,
@@ -125,6 +269,18 @@
       "tag": "nsfw",
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/aahhss/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/aahhss/icon.png"
+    },
+    {
+      "name": "Adult Fan Fiction Truyện 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://anime2.adult-fanfiction.org",
+      "description": "Đọc truyện chữ 18+ trên Adult",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/adultfanfiction/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/adultfanfiction/icon.png"
     },
     {
       "name": "aFamily Tin Tức",
@@ -225,6 +381,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/anitaku-io/icon.png"
     },
     {
+      "name": "AO3 Truyện Explicit 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://archiveofourown.org",
+      "description": "Đọc truyện chữ 18+ trên AO3",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ao3-explicit/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ao3-explicit/icon.png"
+    },
+    {
       "name": "Apple Podcast",
       "author": "Nahona",
       "version": 4,
@@ -271,6 +439,30 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/arstechnica/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/arstechnica/icon.png"
+    },
+    {
+      "name": "A-SEX-TV",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://asextv.xyz",
+      "description": "A-SEX-TV - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/asextv/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/asextv/icon.png"
+    },
+    {
+      "name": "ASMR.one Audio 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://asmr.one",
+      "description": "Nghe audio ASMR 18+ trên ASMR.one",
+      "type": "audio",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/asmrone/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/asmrone/icon.png"
     },
     {
       "name": "BBC Tin Tức",
@@ -369,6 +561,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/blender-video/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/blender-video/icon.png"
+    },
+    {
+      "name": "BMPB Tiểu Thuyết Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.bmpb.net",
+      "description": "免费小说网站 - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bmpb/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bmpb/icon.png"
     },
     {
       "name": "Book18 Truyện Trung",
@@ -507,6 +711,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chumenys/icon.png"
     },
     {
+      "name": "CHYOA Truyện Chữ 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://chyoa.com",
+      "description": "Đọc truyện chữ 18+ trên CHYOA",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chyoa/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chyoa/icon.png"
+    },
+    {
       "name": "CNA Tin Tức",
       "author": "Nahona",
       "version": 4,
@@ -579,6 +795,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/conglianhao/icon.png"
     },
     {
+      "name": "Cấm Kỵ Thư Ốc Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.cool18.com",
+      "description": "禁忌书屋 - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/cool18/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/cool18/icon.png"
+    },
+    {
       "name": "Truyện Cổ Tích",
       "author": "Nahona",
       "version": 3,
@@ -590,6 +818,30 @@
       "language": "javascript",
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/cotich/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/cotich/icon.png"
+    },
+    {
+      "name": "Thành Sắc Mạn Họa Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.csmanhua.cc",
+      "description": "成色漫画 - truyện tranh Trung 18+",
+      "type": "comic",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/csmanhua/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/csmanhua/icon.png"
+    },
+    {
+      "name": "Dâm Cô Nương Truyện Tranh",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://damconuong.you",
+      "description": "Đọc truyện tranh 18+ tiếng Việt trên Dâm Cô Nương (damconuong.you)",
+      "type": "comic",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/damconuong/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/damconuong/icon.png"
     },
     {
       "name": "Đản Đản Tán Rạp Phim",
@@ -714,6 +966,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dongmanmanhua/icon.png"
     },
     {
+      "name": "Doujins Truyện Tranh 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://doujins.com",
+      "description": "Đọc truyện tranh 18+ trên Doujins",
+      "type": "comic",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/doujins/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/doujins/icon.png"
+    },
+    {
       "name": "Đấu Phá Tiểu Thuyết Võng",
       "author": "Nahona",
       "version": 1,
@@ -799,6 +1063,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dw-en/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dw-en/icon.png"
+    },
+    {
+      "name": "ESJ Zone Tiểu Thuyết Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.esjzone.cc",
+      "description": "ESJ Zone - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/esjzone/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/esjzone/icon.png"
     },
     {
       "name": "ESO Phim Thiên Văn",
@@ -958,6 +1234,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/gatxt/icon.png"
     },
     {
+      "name": "Gaypad Tiểu Thuyết Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://g.gaypad.net",
+      "description": "Gaypad - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/gaypad/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/gaypad/icon.png"
+    },
+    {
       "name": "GenK Tin Tức",
       "author": "Nahona",
       "version": 4,
@@ -1092,6 +1380,90 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/haopian/icon.png"
     },
     {
+      "name": "Hạt Đậu Xanh Truyện Sắc",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://hatdauxanh.com",
+      "description": "Đọc truyện chữ sắc/H tiếng Việt trên HatDauXanh",
+      "type": "novel",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hatdauxanh/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hatdauxanh/icon.png"
+    },
+    {
+      "name": "HentaiEra Truyện Tranh 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://hentaiera.com",
+      "description": "Đọc truyện tranh 18+ trên HentaiEra",
+      "type": "comic",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentaiera/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentaiera/icon.png"
+    },
+    {
+      "name": "HentaiFox TV Phim 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://hentaifox.tv",
+      "description": "Xem phim 18+ trên HentaiFox",
+      "type": "video",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentaifox-tv/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentaifox-tv/icon.png"
+    },
+    {
+      "name": "HentaiNexus Truyện Tranh 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://hentainexus.com",
+      "description": "Đọc truyện tranh 18+ trên HentaiNexus",
+      "type": "comic",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentainexus/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentainexus/icon.png"
+    },
+    {
+      "name": "HentaiPlay Phim 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://hentaiplay.net",
+      "description": "Xem phim 18+ trên HentaiPlay",
+      "type": "video",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentaiplay/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentaiplay/icon.png"
+    },
+    {
+      "name": "HentaiStream Phim 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://hentaistream.xxx",
+      "description": "Xem phim 18+ trên HentaiStream",
+      "type": "video",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentaistream/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentaistream/icon.png"
+    },
+    {
+      "name": "HentaiWorld Phim 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://hentaiworld.tv",
+      "description": "Xem phim 18+ trên HentaiWorld",
+      "type": "video",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentaiworld/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentaiworld/icon.png"
+    },
+    {
       "name": "Hòa Đồ Thư",
       "author": "Nahona",
       "version": 5,
@@ -1152,6 +1524,30 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hjwzw/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hjwzw/icon.png"
+    },
+    {
+      "name": "Hắc Liệu Bất Đả Dương",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://hl365.com",
+      "description": "黑料不打烊 - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hl365/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hl365/icon.png"
+    },
+    {
+      "name": "H Tiểu Thuyết Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.hnwww.net",
+      "description": "h小说阅读网 - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hnwww/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hnwww/icon.png"
     },
     {
       "name": "Hồng Quả Phim Ngắn",
@@ -1249,6 +1645,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kakuyomu/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kakuyomu/icon.png"
+    },
+    {
+      "name": "KanAV Trung Văn",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://kanav.ad",
+      "description": "KanAV - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kanav/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kanav/icon.png"
     },
     {
       "name": "Khán Mạn Truyện Tranh",
@@ -1401,6 +1809,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kkphim/icon.png"
     },
     {
+      "name": "K Mạn Họa Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.kmh001.com",
+      "description": "K漫画 - truyện tranh Trung 18+",
+      "type": "comic",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kmh001/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kmh001/icon.png"
+    },
+    {
       "name": "KnoxT Truyện Dịch",
       "author": "Nahona",
       "version": 5,
@@ -1531,6 +1951,18 @@
       "nsfw": true,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/manga18fx/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/manga18fx/icon.png"
+    },
+    {
+      "name": "Manga18.me Truyện Tranh 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://manga18.me",
+      "description": "Đọc truyện tranh 18+ trên Manga18.me",
+      "type": "comic",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/manga18me/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/manga18me/icon.png"
     },
     {
       "name": "Mangabats Truyện Tranh",
@@ -1761,6 +2193,30 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/manhwa18cc/icon.png"
     },
     {
+      "name": "Manhwa18.net Truyện Tranh 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://manhwa18.net",
+      "description": "Đọc truyện tranh 18+ trên Manhwa18.net",
+      "type": "comic",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/manhwa18net/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/manhwa18net/icon.png"
+    },
+    {
+      "name": "Manhwa19 Truyện Tranh",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://manhwa19.com",
+      "description": "Đọc truyện tranh 18+ tiếng Việt trên Manhwa19 (manhwa19.com)",
+      "type": "comic",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/manhwa19/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/manhwa19/icon.png"
+    },
+    {
       "name": "ManhwaDen Truyện Tranh",
       "author": "Nahona",
       "version": 5,
@@ -1771,6 +2227,18 @@
       "nsfw": true,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/manhwaden/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/manhwaden/icon.png"
+    },
+    {
+      "name": "MCStories Truyện Chữ 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://mcstories.com",
+      "description": "Đọc truyện chữ 18+ trên MCStories",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/mcstories/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/mcstories/icon.png"
     },
     {
       "name": "Diễn Đàn Discourse Meta",
@@ -1859,6 +2327,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/motphim/icon.png"
     },
     {
+      "name": "SexTop1 Phim Vietsub",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://motsextop1.net",
+      "description": "Xem phim 18+ Vietsub trên SexTop1 (motsextop1.net)",
+      "type": "video",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/motsextop1/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/motsextop1/icon.png"
+    },
+    {
       "name": "MX Động Mạn",
       "author": "Nahona",
       "version": 5,
@@ -1894,6 +2374,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nasa-images/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nasa-images/icon.png"
+    },
+    {
+      "name": "Navy Team Truyện BL",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://navyteams.com",
+      "description": "Đọc truyện tranh 18+ tiếng Việt trên Navy Team Truyện BL (navyteams.com)",
+      "type": "comic",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/navyteams/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/navyteams/icon.png"
     },
     {
       "name": "Mèo Netflix Phim",
@@ -2064,6 +2556,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/openrightslibrary/icon.png"
     },
     {
+      "name": "PaPaLah",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.papalah.com",
+      "description": "啪啪啦 - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/papalah/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/papalah/icon.png"
+    },
+    {
       "name": "PawRead Truyện",
       "author": "Nahona",
       "version": 4,
@@ -2086,6 +2590,18 @@
       "nsfw": true,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/peertube-tv/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/peertube-tv/icon.png"
+    },
+    {
+      "name": "Phim18VN Vietsub",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://phim18vn.blog",
+      "description": "Xem phim 18+ Vietsub trên Phim18VN",
+      "type": "video",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phim18vn/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phim18vn/icon.png"
     },
     {
       "name": "Phim 3S",
@@ -2153,6 +2669,30 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phimgi/icon.png"
     },
     {
+      "name": "PhimSexClub Vietsub",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://phimsexclub.com",
+      "description": "Xem phim 18+ Vietsub trên PhimSexClub",
+      "type": "video",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phimsexclub/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phimsexclub/icon.png"
+    },
+    {
+      "name": "Tịch Mịch Thư Ốc Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.php-help.net",
+      "description": "寂寞书屋 - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/php-help/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/php-help/icon.png"
+    },
+    {
       "name": "Phiêu Thiên Văn Học",
       "author": "Nahona",
       "version": 5,
@@ -2163,6 +2703,30 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/piaotia/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/piaotia/icon.png"
+    },
+    {
+      "name": "Phẩm Thư Võng Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.ertigaclubindonesia.org",
+      "description": "品书网 - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pinshu-ertiga/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pinshu-ertiga/icon.png"
+    },
+    {
+      "name": "Porn87 Đài Loan",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://porn87.com",
+      "description": "Porn87 - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porn87/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porn87/icon.png"
     },
     {
       "name": "PPnix Phim",
@@ -2177,6 +2741,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ppnix/icon.png"
     },
     {
+      "name": "Pururin Truyện Tranh 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://pururin.me",
+      "description": "Đọc truyện tranh 18+ trên Pururin",
+      "type": "comic",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pururin/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pururin/icon.png"
+    },
+    {
       "name": "Toàn Bản Đồng Nhân Tiểu Thuyết",
       "author": "Nahona",
       "version": 5,
@@ -2187,6 +2763,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/qbtr/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/qbtr/icon.png"
+    },
+    {
+      "name": "QinAV",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.qinav.com",
+      "description": "qinav - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/qinav/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/qinav/icon.png"
     },
     {
       "name": "Toàn Bản Tiểu Thuyết",
@@ -2237,6 +2825,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/quotev/icon.png"
     },
     {
+      "name": "Nhiên Văn Tiểu Thuyết Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.ranwen.in",
+      "description": "燃文小说网 - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ranwen/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ranwen/icon.png"
+    },
+    {
       "name": "ReadNovelFull Truyện",
       "author": "Nahona",
       "version": 4,
@@ -2259,6 +2859,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/reelshort/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/reelshort/icon.png"
+    },
+    {
+      "name": "91 Nhiệt Bạo",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://resao.com",
+      "description": "91热爆 - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/resao/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/resao/icon.png"
     },
     {
       "name": "Rổ Phim HD",
@@ -2322,6 +2934,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/rysp/icon.png"
     },
     {
+      "name": "Sắc Hiệp Audio",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.sachiep.site",
+      "description": "Nghe truyện audio 18+ tiếng Việt trên Sắc Hiệp (tập miễn phí)",
+      "type": "audio",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sachiep-audio/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sachiep-audio/icon.png"
+    },
+    {
       "name": "Sách Nói Online",
       "author": "Nahona",
       "version": 3,
@@ -2332,6 +2956,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sachnoi/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sachnoi/icon.png"
+    },
+    {
+      "name": "SexStories Truyện Chữ 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://sexstories.com",
+      "description": "Đọc truyện chữ 18+ trên SexStories",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sexstories/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sexstories/icon.png"
     },
     {
       "name": "Shonen Jump+ Truyện Tranh",
@@ -2407,6 +3043,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/stardusttv/icon.png"
     },
     {
+      "name": "StoriesOnline Truyện Chữ 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://storiesonline.net",
+      "description": "Đọc truyện chữ 18+ trên StoriesOnline",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/storiesonline/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/storiesonline/icon.png"
+    },
+    {
       "name": "Sunday Webry Truyện Tranh",
       "author": "Nahona",
       "version": 5,
@@ -2443,6 +3091,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tadu/icon.png"
     },
     {
+      "name": "TaiAV",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://taiav.com",
+      "description": "Taiav - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/taiav/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/taiav/icon.png"
+    },
+    {
       "name": "Tapas Truyện Tranh",
       "author": "Nahona",
       "version": 4,
@@ -2453,6 +3113,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tapas/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tapas/icon.png"
+    },
+    {
+      "name": "Tasexy",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.tasexy.com",
+      "description": "Tasexy - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tasexy/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tasexy/icon.png"
     },
     {
       "name": "TED Bài Nói - Audio",
@@ -2477,6 +3149,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ted/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ted/icon.png"
+    },
+    {
+      "name": "Tè Le Truyện Tranh",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://teletruyen.com",
+      "description": "Đọc truyện tranh 18+ tiếng Việt trên Tè Le Truyện Tranh (teletruyen.com)",
+      "type": "comic",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/teletruyen/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/teletruyen/icon.png"
     },
     {
       "name": "Thanh Niên",
@@ -2526,6 +3210,18 @@
       "language": "javascript",
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/thegioimoi/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/thegioimoi/icon.png"
+    },
+    {
+      "name": "Thiên Thai Truyện Manhwa18",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://thienthaitruyen17.com",
+      "description": "Đọc truyện tranh 18+ tiếng Việt trên Thiên Thai Truyện Manhwa18 (thienthaitruyen17.com)",
+      "type": "comic",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/thienthaitruyen/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/thienthaitruyen/icon.png"
     },
     {
       "name": "This American Life Podcast",
@@ -2718,6 +3414,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/truyendichhay/icon.png"
     },
     {
+      "name": "Truyện Hay TQ Truyện Sắc",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://truyenhaytq.com",
+      "description": "Đọc truyện chữ sắc/H tiếng Việt trên Truyện Hay TQ (mục Truyện Sắc)",
+      "type": "novel",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/truyenhaytq/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/truyenhaytq/icon.png"
+    },
+    {
       "name": "Truyện Hoàn",
       "author": "Nahona",
       "version": 4,
@@ -2770,6 +3478,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/truyenonline-net/icon.png"
     },
     {
+      "name": "Truyện Tranh Gay BL",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://truyentranhgay.org",
+      "description": "Đọc truyện tranh 18+ tiếng Việt trên Truyện Tranh Gay BL (truyentranhgay.org)",
+      "type": "comic",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/truyentranhgay/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/truyentranhgay/icon.png"
+    },
+    {
       "name": "Thiên Thiên Văn Học",
       "author": "Nahona",
       "version": 5,
@@ -2792,6 +3512,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tuoitre/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tuoitre/icon.png"
+    },
+    {
+      "name": "Tủ Sách H+ Truyện Chữ",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://tusachiep.xyz",
+      "description": "Đọc truyện chữ 18+ tiếng Việt trên Tủ Sách H+ (chương VIP giữ khóa theo site)",
+      "type": "novel",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tusachiep/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tusachiep/icon.png"
     },
     {
       "name": "Tu Trân Truyện",
@@ -2856,6 +3588,42 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/unity-discussions/icon.png"
     },
     {
+      "name": "91Porn Video",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://v91porn.com",
+      "description": "91porn - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/v91porn/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/v91porn/icon.png"
+    },
+    {
+      "name": "Viet69VN Phim Vietsub",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://viet69vn.com",
+      "description": "Xem phim 18+ Vietsub trên Viet69VN",
+      "type": "video",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/viet69vn/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/viet69vn/icon.png"
+    },
+    {
+      "name": "Việt Manhwa 18+",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://vietmanhwa.org",
+      "description": "Đọc truyện tranh 18+ tiếng Việt trên Việt Manhwa 18+ (vietmanhwa.org)",
+      "type": "comic",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vietmanhwa/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vietmanhwa/icon.png"
+    },
+    {
       "name": "VietnamPlus Tiếng Anh",
       "author": "Nahona",
       "version": 4,
@@ -2866,6 +3634,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vietnamplus-en/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vietnamplus-en/icon.png"
+    },
+    {
+      "name": "VinaHentai Truyện Tranh",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://vinahentai.love",
+      "description": "Đọc truyện tranh 18+ tiếng Việt trên VinaHentai Truyện Tranh (vinahentai.love)",
+      "type": "comic",
+      "locale": "vi_VN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vinahentai/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vinahentai/icon.png"
     },
     {
       "name": "VnExpress Quốc Tế",
@@ -2965,6 +3745,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/woopread/icon.png"
     },
     {
+      "name": "X6AV",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://x6av.com",
+      "description": "X6AV - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/x6av/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/x6av/icon.png"
+    },
+    {
       "name": "Bút Thú Các xbqg",
       "author": "Nahona",
       "version": 5,
@@ -3002,6 +3794,30 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xemphim-site/icon.png"
     },
     {
+      "name": "Hà Ly Tiểu Thuyết Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.xianheli.com",
+      "description": "河狸小说网 - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xianheli/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xianheli/icon.png"
+    },
+    {
+      "name": "Tân Toàn Bản Tiểu Thuyết Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.xqb5.info",
+      "description": "新全本小说网 - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xqb5/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xqb5/icon.png"
+    },
+    {
       "name": "Tiêu Tương Thư Viện",
       "author": "Nahona",
       "version": 1,
@@ -3012,6 +3828,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xxsy/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xxsy/icon.png"
+    },
+    {
+      "name": "Thổ Đậu Phim Ngắn",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://yangmeidj.net",
+      "description": "土豆短剧 - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yangmeidj/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yangmeidj/icon.png"
     },
     {
       "name": "Quang Tốc Phim Ảnh",
@@ -3060,6 +3888,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yxxq/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yxxq/icon.png"
+    },
+    {
+      "name": "Tả Biên Văn Học Trung",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.zbwx.org",
+      "description": "左边文学 - truyện Trung 18+",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/zbwx/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/zbwx/icon.png"
     },
     {
       "name": "Zet Truyện Tranh",

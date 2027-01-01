@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "HentaiWorld Phim 18+",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://hentaiworld.tv",
+    "description": "Xem phim 18+ trên HentaiWorld",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?hentaiworld\\.tv/videos/[^/]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://hentaiworld.tv",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

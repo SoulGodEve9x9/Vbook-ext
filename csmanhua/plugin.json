@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "name": "Thành Sắc Mạn Họa Trung",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.csmanhua.cc",
+    "regexp": "csmanhua\\.cc/cs-\\d+/",
+    "description": "成色漫画 - truyện tranh Trung 18+",
+    "locale": "zh_CN",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

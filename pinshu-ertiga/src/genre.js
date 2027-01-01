@@ -1,0 +1,1 @@
+function execute() { return Response.success([{"title": "Cao lạt", "input": "/fenlei/gaola/1/", "script": "up.js"}, {"title": "Đô thị", "input": "/fenlei/dushi/1/", "script": "up.js"}, {"title": "Huyền huyễn", "input": "/fenlei/xuanhuan/1/", "script": "up.js"}, {"title": "Toàn bản", "input": "/full/all/1/", "script": "up.js"}]); }

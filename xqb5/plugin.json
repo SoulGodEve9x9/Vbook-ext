@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "Tân Toàn Bản Tiểu Thuyết Trung",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.xqb5.info",
+    "regexp": "(www\\.)?xqb5\\.info/book/\\d+/",
+    "description": "新全本小说网 - truyện Trung 18+",
+    "locale": "zh_CN",
+    "language": "javascript",
+    "type": "chinese_novel",
+    "tag": "nsfw",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

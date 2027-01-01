@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "91 Nhiệt Bạo",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://resao.com",
+    "description": "91热爆 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?resao\\.com(/videos/\\d+/[^/]+/)",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://resao.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

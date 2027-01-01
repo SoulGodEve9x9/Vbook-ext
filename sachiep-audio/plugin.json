@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Sắc Hiệp Audio",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.sachiep.site",
+    "description": "Nghe truyện audio 18+ tiếng Việt trên Sắc Hiệp (tập miễn phí)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?sachiep\\.site/\\d{4}/\\d{2}/[^/]+\\.html",
+    "type": "audio",
+    "nsfw": true,
+    "language": "javascript",
+    "format": "album"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.sachiep.site",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

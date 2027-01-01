@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "AO3 Truyện Explicit 18+",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://archiveofourown.org",
+    "description": "Đọc truyện chữ 18+ trên AO3",
+    "locale": "en",
+    "regexp": "(https?://)?archiveofourown\\.org/works/\\d+/?(\\?.*)?",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://archiveofourown.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

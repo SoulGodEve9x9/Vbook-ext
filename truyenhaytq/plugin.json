@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Truyện Hay TQ Truyện Sắc",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://truyenhaytq.com",
+    "description": "Đọc truyện chữ sắc/H tiếng Việt trên Truyện Hay TQ (mục Truyện Sắc)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?truyenhaytq\\.com/[^/]+\\.\\d+/?",
+    "type": "novel",
+    "nsfw": true,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://truyenhaytq.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

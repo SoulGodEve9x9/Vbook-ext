@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Thổ Đậu Phim Ngắn",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://yangmeidj.net",
+    "description": "土豆短剧 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?yangmeidj\\.net(/watch/details/[a-z0-9]+-dv\\.html)",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://yangmeidj.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

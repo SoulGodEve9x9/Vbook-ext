@@ -1,0 +1,1 @@
+function execute() { return Response.success([{title:"Sắc Hiệp",input:"/search/label/S%E1%BA%AFc%20Hi%E1%BB%87p",script:"search.js"},{title:"Ngôn Tình",input:"/search/label/Ng%C3%B4n%20T%C3%ACnh",script:"search.js"},{title:"Hoàn Thành",input:"/search/label/Ho%C3%A0n%20Th%C3%A0nh",script:"search.js"}]); }

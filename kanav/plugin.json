@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "KanAV Trung Văn",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://kanav.ad",
+    "description": "KanAV - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?kanav\\.ad(/index\\.php/vod/play/id/\\d+/sid/\\d+/nid/\\d+\\.html)",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://kanav.ad",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

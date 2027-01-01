@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Pururin Truyện Tranh 18+",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://pururin.me",
+    "description": "Đọc truyện tranh 18+ trên Pururin",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?pururin\\.me/gallery/\\d+/[^/]+/?",
+    "type": "comic",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://pururin.me",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

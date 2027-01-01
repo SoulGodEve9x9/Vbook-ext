@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "HentaiPlay Phim 18+",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://hentaiplay.net",
+    "description": "Xem phim 18+ trên HentaiPlay",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?hentaiplay\\.net/[^/]+-episode-\\d+[^/]*/",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://hentaiplay.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

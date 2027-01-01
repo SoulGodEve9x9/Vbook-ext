@@ -1,0 +1,1 @@
+function execute() { return Response.success([{title:"Vietsub",input:"/genre/phim-sex-vietsub",script:"search.js"},{title:"Việt Nam",input:"/genre/viet-nam",script:"search.js"},{title:"Trung Quốc",input:"/genre/trung-quoc",script:"search.js"},{title:"Hàn Quốc",input:"/genre/han-quoc",script:"search.js"},{title:"Châu Âu",input:"/genre/chau-au",script:"search.js"}]); }

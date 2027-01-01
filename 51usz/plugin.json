@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "Trung Văn Tiểu Thuyết Trung",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.51usz.net",
+    "regexp": "(www\\.)?51usz\\.net/txt_\\d+/",
+    "description": "中文小说网 - truyện Trung 18+",
+    "locale": "zh_CN",
+    "language": "javascript",
+    "type": "chinese_novel",
+    "tag": "nsfw",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

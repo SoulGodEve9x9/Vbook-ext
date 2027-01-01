@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Manhwa19 Truyện Tranh",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://manhwa19.com",
+    "description": "Đọc truyện tranh 18+ tiếng Việt trên Manhwa19 (manhwa19.com)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?manhwa19\\.com/[^/]+/?",
+    "type": "comic",
+    "nsfw": true,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://manhwa19.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

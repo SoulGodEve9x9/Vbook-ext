@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "3Hentai Truyện Tranh 18+",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://3hentai.net",
+    "description": "Đọc truyện tranh 18+ trên 3Hentai",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?3hentai\\.net/d/\\d+/?",
+    "type": "comic",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://3hentai.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

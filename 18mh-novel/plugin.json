@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "name": "Cấm Mạn Thiên Đường Tiểu Thuyết Trung",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://18mh.net",
+    "regexp": "18mh\\.net/novel/detail/\\d+",
+    "description": "禁漫天堂小说 - truyện Trung 18+",
+    "locale": "zh_CN",
+    "language": "javascript",
+    "type": "chinese_novel",
+    "tag": "nsfw",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

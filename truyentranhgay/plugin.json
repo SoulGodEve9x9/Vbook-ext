@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Truyện Tranh Gay BL",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://truyentranhgay.org",
+    "description": "Đọc truyện tranh 18+ tiếng Việt trên Truyện Tranh Gay BL (truyentranhgay.org)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?truyentranhgay\\.org/truyen/[^/]+/?",
+    "type": "comic",
+    "nsfw": true,
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://truyentranhgay.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}
