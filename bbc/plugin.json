@@ -2,7 +2,7 @@
   "metadata": {
     "name": "BBC Tin Tức",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://www.bbc.co.uk",
     "description": "BBC News qua RSS chính thức",
     "locale": "en",

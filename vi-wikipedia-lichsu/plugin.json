@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Wikipedia Lịch Sử Việt",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://vi.wikipedia.org",
     "description": "Đọc lịch sử Việt Nam, triều đại, nhân vật, chiến tranh trên Wikipedia tiếng Việt (mục lục theo phần)",
     "locale": "vi_VN",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

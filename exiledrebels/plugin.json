@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Exiled Rebels Truyện Dịch",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://exiledrebelsscanlations.com",
     "description": "Read novels on Exiled Rebels",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

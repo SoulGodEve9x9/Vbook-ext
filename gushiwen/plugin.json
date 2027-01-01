@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Cổ Văn Đảo Lịch Sử",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://www.gushiwen.cn",
     "description": "Đọc cổ văn, sử thư Trung Quốc trên Cổ Văn Đảo (古文岛, nguyên Cổ Thi Văn Võng)",
     "locale": "zh-CN",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

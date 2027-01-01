@@ -2,7 +2,7 @@
   "metadata": {
     "name": "[APP] Wuxiaworld Truyện Chữ",
     "author": "Nahona",
-    "version": 2,
+    "version": 3,
     "source": "https://www.wuxiaworld.com",
     "description": "Đọc truyện Wuxiaworld: guest đọc chương free; đăng nhập tài khoản chính chủ (email/mật khẩu hoặc Cookie) để hiện chương advance và đọc chương karma/advance đã mở",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

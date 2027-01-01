@@ -2,7 +2,7 @@
   "metadata": {
     "name": "ZinManga Truyện Tranh",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://www.zinmanga.net",
     "description": "Đọc truyện tranh trên ZinManga",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

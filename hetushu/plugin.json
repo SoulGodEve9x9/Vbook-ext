@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Hòa Đồ Thư Truyện Chữ",
     "author": "Nahona",
-    "version": 7,
+    "version": 8,
     "source": "https://hetushu.com",
     "description": "Read novels on 和图书",
     "locale": "zh",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

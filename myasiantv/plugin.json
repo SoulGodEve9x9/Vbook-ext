@@ -2,7 +2,7 @@
   "metadata": {
     "name": "MyAsianTV Phim Châu Á",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://www17.myasiantv.tv",
     "description": "Watch Asian drama, movies and shows in HD on MyAsianTV",
     "locale": "en",
@@ -14,6 +14,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

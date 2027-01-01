@@ -2,7 +2,7 @@
   "metadata": {
     "name": "[APP] CHZZK Video",
     "author": "Nahona",
-    "version": 2,
+    "version": 3,
     "source": "https://chzzk.naver.com",
     "description": "CHZZK app (com.navercorp.game.android.community) - live free guest; dán cookie Naver chính chủ cho live 19+/hội viên",
     "locale": "vi",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

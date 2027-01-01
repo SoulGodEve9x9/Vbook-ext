@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Dramacool OR.AT",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://dramacool.or.at",
     "description": "Watch Asian drama English sub on Dramacool",
     "locale": "en",
@@ -14,6 +14,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

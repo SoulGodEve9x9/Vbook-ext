@@ -2,7 +2,7 @@
   "metadata": {
     "name": "SexTop1 Phim Vietsub",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://motsextop1.net",
     "description": "Xem phim 18+ Vietsub trên SexTop1 (motsextop1.net)",
     "locale": "vi_VN",
@@ -14,6 +14,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

@@ -32,11 +32,19 @@ function parseNovels(doc){
   doc.select("a[href]").forEach(function(a){
     var href=a.attr("href")||"";
     if(!/^\/novel\/[^\/]+$/.test(href))return;
-    var link=abs(href); if(seen[link])return;
+    var link=abs(href);
     var name=cleanText(a.text()); var img=a.select("img").first();
     var cover=img.attr("src")||"";
-    if(!name)name=cleanText(img.attr("alt"));
-    if(!name)return; seen[link]=1;
+    var alt=cleanText(img.attr("alt"));
+    if(alt&&(!name||/^(ongoing|completed)$/i.test(name)))name=alt;
+    if(!name||/^(ongoing|completed)$/i.test(name))return;
+    if(seen[link]!==undefined){
+      var old=items[seen[link]];
+      if(name.length>old.name.length)old.name=name;
+      if(!old.cover&&cover)old.cover=abs(cover);
+      return;
+    }
+    seen[link]=items.length;
     items.push({name:name,link:link,cover:abs(cover),description:""});
   });
   return items;

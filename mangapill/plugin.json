@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Mangapill Truyện Tranh",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://mangapill.com",
     "description": "Đọc truyện tranh trên Mangapill",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

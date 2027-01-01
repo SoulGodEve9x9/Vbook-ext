@@ -22,9 +22,10 @@ function execute(url) {
     let author = "";
     let m = bodyText.match(/\u4f5c\u8005[:\uff1a]\s*([^\s\u3002\uff0c,]{1,20})/);
     if (m) author = m[1];
+    let fanqieMeta = fanqieDetailMeta(doc);
     return Response.success({
         name: name, author: author, cover: cover, description: desc,
-        detail: author ? ("\u4f5c\u8005: " + author) : "", url: url,
-        type: "novel", format: "novel", ongoing: true, genres: []
+        detail: fanqieJoinDetail(author ? ("\u4f5c\u8005: " + author) : "", fanqieMeta), url: url,
+        type: "novel", format: "novel", ongoing: fanqieMeta.ongoing === null ? true : fanqieMeta.ongoing, genres: fanqieMeta.genres
     });
 }

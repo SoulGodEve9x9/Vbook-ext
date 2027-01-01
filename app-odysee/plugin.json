@@ -2,7 +2,7 @@
   "metadata": {
     "name": "[APP] Odysee Video",
     "author": "Nahona",
-    "version": 2,
+    "version": 3,
     "source": "https://odysee.com",
     "description": "Odysee app (io.odysee.app) - video free guest; dán auth_token/cookie chính chủ cho membership/nội dung trả phí",
     "locale": "vi",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

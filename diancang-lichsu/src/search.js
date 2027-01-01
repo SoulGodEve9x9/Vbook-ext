@@ -9,7 +9,16 @@ function execute(query, page) {
         url = BASE_URL + SEARCH_TEMPLATE.replace("{q}", encodeURIComponent(query)).replace("{page}", page);
         if (SEARCH_TEMPLATE.indexOf("{page}") === -1 && parseInt(page) > 1) url = buildPageUrl(url, page);
     } else {
-        url = buildPageUrl(BASE_URL + (GENRE_TABS.length ? GENRE_TABS[0].input : "/"), page);
+        if (parseInt(page) > 1) return Response.success([], "");
+        let resp = fetch(BASE_URL + "/e/search/index.php", {
+            method: "POST",
+            headers: { "Content-Type": "application/x-www-form-urlencoded", "Referer": BASE_URL + "/lishizhuanji/" },
+            body: "tbname=bookname&show=title%2Cwriter&tempid=1&keyboard=" + encodeURIComponent(query)
+        });
+        if (!resp.ok) return Response.error("HTTP " + resp.status);
+        let found = parseList(resp.html(), BASE_URL + "/e/search/index.php");
+        if (!found.length) return Response.error("Không tìm thấy \"" + query + "\" trong Lịch sử truyền ký");
+        return Response.success(found, "");
     }
     let response = fetch(url);
     if (!response.ok) return Response.error("HTTP " + response.status);

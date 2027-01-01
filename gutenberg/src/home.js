@@ -1,1 +1,1 @@
-function execute() { return Response.success([{"title": "Popular", "input": "/ebooks/search/?sort_order=downloads", "script": "search.js"}]); }
+function execute() { return Response.success([{ title: "Khám phá", input: "", script: "explore.js", type: "explore" }, {"title": "Popular", "input": "/ebooks/search/?sort_order=downloads", "script": "search.js"}]); }

@@ -31,9 +31,11 @@ function execute(url) {
         seen[href] = true;
         genres.push({ title: title, input: absUrl(href, url).replace(BASE_URL, ""), script: "search.js" });
     });
+    let meta = detailMeta(doc);
+    if (!description && meta.synopsis) description = meta.synopsis;
     return Response.success({
         name: name, author: cleanText(doc.select("meta[name=author]").attr("content")),
-        cover: cover, description: description, detail: description, url: url,
-        type: "video", format: "series", ongoing: true, genres: genres.slice(0, 30)
+        cover: cover, description: description, detail: meta.detail || description, url: url,
+        type: "video", format: "series", ongoing: true, genres: genres.filter(function (g) { return !/^(Tags|Genres|Genre|Category)$/i.test(g.title); }).slice(0, 30)
     });
 }

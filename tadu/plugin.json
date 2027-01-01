@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Tháp Độc Truyện Chữ",
     "author": "Nahona",
-    "version": 3,
+    "version": 4,
     "source": "https://www.tadu.com",
     "description": "Đọc truyện chữ Trung Quốc miễn phí trên www.tadu.com (tadu-api, utf-8)",
     "locale": "zh-CN",

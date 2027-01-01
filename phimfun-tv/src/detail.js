@@ -21,9 +21,10 @@ function execute(url) {
             }
         }
     });
+    let meta = detailMeta(doc);
     return Response.success({
-        name: name, author: "", cover: cover, description: desc,
-        detail: desc, url: url, type: "video", format: "series",
-        ongoing: true, genres: genres
+        name: name, author: meta.author, cover: cover, description: desc || meta.synopsis,
+        detail: meta.detail || desc, url: url, type: "video", format: "series",
+        ongoing: true, genres: genres.length ? genres : meta.genres
     });
 }

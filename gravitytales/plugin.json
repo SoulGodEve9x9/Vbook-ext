@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Gravity Tales Truyện Dịch",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://gravitytales.com",
     "description": "Read novels on Gravity Tales",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

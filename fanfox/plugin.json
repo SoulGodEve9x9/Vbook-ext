@@ -2,7 +2,7 @@
   "metadata": {
     "name": "FanFox Truyện Tranh",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://fanfox.net",
     "description": "Đọc truyện tranh trên FanFox",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

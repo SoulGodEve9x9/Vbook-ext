@@ -2,7 +2,7 @@
   "metadata": {
     "name": "[APP] Bilibili Video",
     "author": "Nahona",
-    "version": 2,
+    "version": 3,
     "source": "https://www.bilibili.com",
     "description": "Bilibili: guest xem video/bangumi free; đăng nhập tài khoản chính chủ (trang hỗ trợ hoặc dán Cookie SESSDATA) để xem tập Đại hội viên",
     "locale": "vi",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

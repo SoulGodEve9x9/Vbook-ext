@@ -2,7 +2,7 @@
   "metadata": {
     "name": "7XXX8 Video",
     "author": "Nahona",
-    "version": 2,
+    "version": 3,
     "source": "https://www.7xxx8.cc",
     "description": "78午夜小电影 - phim/video Trung Quốc miễn phí",
     "locale": "zh",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

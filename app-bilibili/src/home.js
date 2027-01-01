@@ -1,5 +1,5 @@
 function execute() {
-    return Response.success([
+    return Response.success([{ title: "Khám phá", input: "", script: "explore.js", type: "explore" },
         { title: "Phổ biến", input: "popular", script: "search.js" },
         { title: "Bangumi", input: "pgc:1", script: "search.js" },
         { title: "Quốc sáng", input: "pgc:4", script: "search.js" },

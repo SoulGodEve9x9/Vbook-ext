@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Syosetu Tiểu Thuyết Nhật",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://ncode.syosetu.com",
     "description": "Read novels on 小説家になろう",
     "locale": "ja",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

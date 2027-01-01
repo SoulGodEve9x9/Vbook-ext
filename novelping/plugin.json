@@ -2,7 +2,7 @@
   "metadata": {
     "name": "NovelPing Truyện",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://novelping.com",
     "description": "Read novels on NovelPing",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

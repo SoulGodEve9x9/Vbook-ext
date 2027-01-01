@@ -2,7 +2,7 @@
   "metadata": {
     "name": "LxManga Truyện Tranh",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://lxmanga.org",
     "description": "Đọc truyện tranh trên LxManga",
     "locale": "vi",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

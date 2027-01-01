@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Sơn Hà Tuế Thì Lịch Sử TQ",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://shanhesuishi.pages.dev",
     "description": "Đọc nhân vật, sự kiện lịch sử Trung Quốc theo triều đại trên Sơn Hà Tuế Thì (山河岁时)",
     "locale": "zh-CN",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

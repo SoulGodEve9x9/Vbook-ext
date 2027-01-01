@@ -2,7 +2,7 @@
   "metadata": {
     "name": "MoboReels Phim Ngắn",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://www.moboreels.com",
     "description": "MoboReels - free video",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

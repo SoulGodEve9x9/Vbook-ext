@@ -15,7 +15,7 @@ function execute(query, page) {
         items.push({
             name: list[i].title || "", cover: list[i].thumbnail || "",
             link: BASE_URL + "/Drama/" + encodeURIComponent(list[i].title || "drama") + "?id=" + list[i].id,
-            description: "", tag: list[i].episodesCount ? (list[i].episodesCount + " eps") : ""
+            description: [list[i].country || "", list[i].status || "", list[i].releaseDate ? String(list[i].releaseDate).substring(0, 4) : ""].filter(function (x) { return x; }).join(" · "), tag: list[i].episodesCount ? (list[i].episodesCount + " tập") : ""
         });
     }
     return Response.success(items, query === "last" ? String(parseInt(page) + 1) : "");

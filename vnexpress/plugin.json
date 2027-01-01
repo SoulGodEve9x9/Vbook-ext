@@ -2,7 +2,7 @@
   "metadata": {
     "name": "VnExpress Tin Tức",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://vnexpress.net",
     "description": "Đọc tin tức VnExpress qua RSS chính thức",
     "locale": "vi",

@@ -14,6 +14,7 @@ function execute(url) {
     if (page.categories) {
         page.categories.forEach(function (c) {
             let t = c.title.replace(/^[^:]+:/, "");
+            if (/\(提及\)|^\d+年|使用.*的条目|维基.*条目/.test(t)) return;
             if (genres.length < 10) genres.push({ title: t, input: t, script: "search.js" });
         });
     }

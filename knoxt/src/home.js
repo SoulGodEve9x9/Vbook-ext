@@ -1,1 +1,1 @@
-function execute() { return Response.success([{"title": "Series", "input": "/series/", "script": "search.js"}]); }
+function execute() { return Response.success([{ title: "Khám phá", input: "", script: "explore.js", type: "explore" }, {"title": "Series", "input": "/series/", "script": "search.js"}]); }

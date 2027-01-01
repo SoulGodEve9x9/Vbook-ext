@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Wikisource Sử Thư TQ",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://zh.wikisource.org",
     "description": "Đọc sử thư gốc Trung Quốc: Sử Ký, Tư Trị Thông Giám, Hán Thư trên Wikisource (维基文库)",
     "locale": "zh-CN",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

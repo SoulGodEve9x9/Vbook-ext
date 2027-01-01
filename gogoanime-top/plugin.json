@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Gogoanime Top",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://gogoanime.top",
     "description": "Watch anime online free English sub and dub on Gogoanime.top",
     "locale": "en",
@@ -14,6 +14,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

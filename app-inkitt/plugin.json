@@ -2,7 +2,7 @@
   "metadata": {
     "name": "[APP] Inkitt Truyện Chữ",
     "author": "Nahona",
-    "version": 2,
+    "version": 3,
     "source": "https://www.inkitt.com",
     "description": "Đọc truyện chữ trên Inkitt; guest đọc preview chương đầu, đăng nhập tài khoản chính chủ (email/mật khẩu tài khoản có sẵn hoặc secret_token) để đọc chương đã mở",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

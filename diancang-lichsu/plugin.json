@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Trung Hoa Điển Tàng Lịch Sử",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://www.diancang.xyz/lishizhuanji/",
     "description": "Đọc sách lịch sử truyền ký Trung Quốc theo chương trên Trung Hoa Điển Tàng (中华典藏)",
     "locale": "zh-CN",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

@@ -2,7 +2,7 @@
   "metadata": {
     "name": "HentaiFox TV Phim 18+",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://hentaifox.tv",
     "description": "Xem phim 18+ trên HentaiFox",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

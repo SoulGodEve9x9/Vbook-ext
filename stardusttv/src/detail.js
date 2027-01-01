@@ -2,6 +2,7 @@ load('config.js');
 function execute(url) {
     url = normalizeUrl(url);
     let name = ""; let cover = ""; let description = "";
+    let meta = {detail:"",genres:[],author:"",synopsis:""};
     if (SITE.mode === "archive" || SITE.mode === "nasa" || SITE.mode === "peertube" || SITE.mode === "loc") {
         let id = url.replace(/\/+$/, "").split("/").pop();
         if (SITE.mode === "archive") {
@@ -36,6 +37,8 @@ function execute(url) {
             for (let i = 0; i < cards.length; i++) if (cards[i].link === url && cards[i].cover) { cover = cards[i].cover; break; }
         }
         description = og(doc, "description");
+        meta = detailMeta(doc);
+        if (!description && meta.synopsis) description = meta.synopsis;
     }
-    return Response.success({ name: name, author: SITE.name, cover: cover, description: description, detail: "", url: url, type: "video", format: SITE.format, ongoing: false, genres: [] });
+    return Response.success({ name: name, author: meta.author || SITE.name, cover: cover, description: description, detail: meta.detail, url: url, type: "video", format: SITE.format, ongoing: false, genres: meta.genres });
 }

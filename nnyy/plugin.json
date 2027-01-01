@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Nỗ Nỗ Ảnh Viện Video",
     "author": "Nahona",
-    "version": 6,
+    "version": 7,
     "source": "https://nnyy.in",
     "description": "努努影院 - phim/video Trung Quốc miễn phí",
     "locale": "zh",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

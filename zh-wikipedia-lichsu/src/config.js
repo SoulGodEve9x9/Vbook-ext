@@ -9,14 +9,15 @@ let GENRE_TABS = [{"title": "中国朝代", "input": "中国朝代"}, {"title": 
 function api(params) {
     let qs = [];
     for (let k in params) qs.push(encodeURIComponent(k) + "=" + encodeURIComponent(params[k]));
-    let response = fetch(API_URL + "?" + qs.join("&"), {
-        headers: { "User-Agent": "Nahona-vBook-history/1.0 (free reading extension)" }
-    });
+    let url = API_URL + "?" + qs.join("&");
+    let headers = { "User-Agent": "Nahona-vBook-history/1.0 (free reading extension)" };
+    let response = fetch(url, { headers: headers });
+    if (!response.ok) response = fetch(url, { headers: headers });
     if (!response.ok) return null;
-    return response.json();
+    try { return response.json(); } catch (e) { return null; }
 }
 function titleOf(url) {
-    let m = (url || "").split("#")[0].match(/\/wiki\/(.+)$/);
+    let m = (url || "").split("#")[0].split("?")[0].match(/\/wiki\/(.+)$/);
     if (!m) return "";
     try { return decodeURIComponent(m[1]).replace(/_/g, " "); } catch (e) { return m[1].replace(/_/g, " "); }
 }
@@ -33,7 +34,8 @@ function searchItems(query, page) {
         prop: "pageimages|extracts", piprop: "thumbnail", pithumbsize: "400",
         exintro: "1", explaintext: "1", exchars: "220", exlimit: "max"
     });
-    if (!data || !data.query || !data.query.pages) return { items: [], next: "" };
+    if (!data) return { items: [], next: "", error: "api" };
+    if (!data.query || !data.query.pages) return { items: [], next: "" };
     let pages = [];
     for (let id in data.query.pages) pages.push(data.query.pages[id]);
     pages.sort(function (a, b) { return (a.index || 99) - (b.index || 99); });

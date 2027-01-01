@@ -9,7 +9,7 @@ function mapItems(items) {
         out.push({
             name: it.name || it.origin_name || "", cover: cover,
             link: BASE_URL + "/phim/" + it.slug,
-            description: (it.origin_name || "") + (it.year ? " (" + it.year + ")" : ""),
+            description: [(it.origin_name || ""), it.year ? "(" + it.year + ")" : "", it.episode_current || "", it.lang || "", it.quality || ""].filter(function (x) { return x; }).join(" · "),
             tag: it.episode_current || it.quality || ""
         });
     }

@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Phim 3S",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://phim3s.net",
     "description": "Xem phim online HD Vietsub trên Phim3S",
     "locale": "vi",
@@ -14,6 +14,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

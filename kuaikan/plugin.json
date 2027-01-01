@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Khoái Khán Mạn Họa Truyện Tranh",
     "author": "Nahona",
-    "version": 7,
+    "version": 8,
     "source": "https://www.kuaikanmanhua.com",
     "description": "Đọc truyện tranh trên Kuaikan Manhua",
     "locale": "zh-CN",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

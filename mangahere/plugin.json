@@ -2,7 +2,7 @@
   "metadata": {
     "name": "MangaHere Truyện Tranh",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "http://www.mangahere.cc",
     "description": "Đọc truyện tranh trên MangaHere",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

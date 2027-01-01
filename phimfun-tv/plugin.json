@@ -2,7 +2,7 @@
   "metadata": {
     "name": "PhimFun TV",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://phimfun.tv",
     "description": "Xem phim Vietsub, thuyết minh trên PhimFun",
     "locale": "vi",
@@ -14,6 +14,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Dâm Cô Nương Truyện Tranh",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://damconuong.you",
     "description": "Đọc truyện tranh 18+ tiếng Việt trên Dâm Cô Nương (damconuong.you)",
     "locale": "vi_VN",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

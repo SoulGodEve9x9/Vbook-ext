@@ -2,7 +2,7 @@
   "metadata": {
     "name": "85 Tiểu Thuyết",
     "author": "Nahona",
-    "version": 7,
+    "version": 8,
     "source": "https://www.85novel.com",
     "description": "Read novels on 85小說網",
     "locale": "zh",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

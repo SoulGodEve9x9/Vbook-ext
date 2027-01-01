@@ -2,7 +2,7 @@
   "metadata": {
     "name": "[APP] Dreame Truyện Chữ",
     "author": "Nahona",
-    "version": 2,
+    "version": 3,
     "source": "https://www.dreame.com",
     "description": "Đọc truyện Dreame: guest đọc chương free; đăng nhập tài khoản chính chủ (email/mật khẩu hoặc Cookie u/s) để đọc chương coin đã mua",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

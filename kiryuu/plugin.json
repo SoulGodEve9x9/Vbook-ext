@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Kiryuu Truyện Tranh",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://v8.kiryuu.to",
     "description": "Đọc truyện tranh trên Kiryuu",
     "locale": "id",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

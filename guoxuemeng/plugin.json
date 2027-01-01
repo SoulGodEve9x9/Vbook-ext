@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Quốc Học Mộng Lịch Sử",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://www.guoxuemeng.com",
     "description": "Đọc sử thư Trung Quốc nguyên văn: Sử Ký, Tư Trị Thông Giám, Tam Quốc Chí, Hán Thư trên Quốc Học Mộng (国学梦)",
     "locale": "zh-CN",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Chinese Stories Lịch Sử TQ",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://www.chinesestories.net",
     "description": "Đọc truyện nhân vật lịch sử Trung Quốc: hoàng đế, tướng quân, tư tưởng gia trên Chinese Stories",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

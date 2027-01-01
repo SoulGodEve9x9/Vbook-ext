@@ -2,7 +2,7 @@
   "metadata": {
     "name": "KadoKomi Truyện Tranh",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://comic-walker.com",
     "description": "Đọc truyện tranh trên カドコミ (コミックウォーカー)",
     "locale": "ja",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

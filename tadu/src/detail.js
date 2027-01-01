@@ -33,9 +33,10 @@ function execute(url) {
         let m = doc.select("body").text().match(/作者[:：]\s*([^\s。，,]{1,20})/);
         if (m) author = m[1];
     }
+    let fanqieMeta = fanqieDetailMeta(doc);
     return Response.success({
         name: name, author: author, cover: cover, description: desc,
-        detail: author ? ("作者: " + author) : "", url: url,
-        type: "novel", format: "novel", ongoing: true, genres: []
+        detail: fanqieJoinDetail(author ? ("作者: " + author) : "", fanqieMeta), url: url,
+        type: "novel", format: "novel", ongoing: fanqieMeta.ongoing === null ? true : fanqieMeta.ongoing, genres: fanqieMeta.genres
     });
 }

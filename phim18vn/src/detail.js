@@ -15,5 +15,6 @@ function execute(url) {
             if (t && !seen[href] && genres.length < 10) { seen[href] = 1; genres.push({ title: t, input: absUrl(href), script: "search.js" }); }
         }
     });
-    return Response.success({ name: name, author: "", cover: cover, description: desc, detail: desc, url: url, type: "video", format: "series", ongoing: false, genres: genres });
+    let meta = detailMeta(doc);
+    return Response.success({ name: name, author: meta.author, cover: cover, description: desc || meta.synopsis, detail: meta.detail || desc, url: url, type: "video", format: "series", ongoing: false, genres: genres.length ? genres : meta.genres });
 }

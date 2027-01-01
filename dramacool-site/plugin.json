@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Dramacool",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://dramacool.site",
     "description": "Watch Kdrama, movies and shows English sub on Dramacool.site",
     "locale": "en",
@@ -14,6 +14,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

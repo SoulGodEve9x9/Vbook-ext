@@ -7,7 +7,7 @@ function execute(url) {
     let json = response.json();
     return Response.success({
         name: json.title || "", author: json.country || "", cover: json.thumbnail || "",
-        description: json.description || "", detail: (json.country || "") + " " + (json.status || ""),
+        description: json.description || "", detail: [json.country || "", json.status || "", json.releaseDate ? String(json.releaseDate).substring(0, 4) : "", json.episodesCount ? json.episodesCount + " tập" : ""].filter(function (x) { return x; }).join(" · "),
         url: url, type: "video", format: "series", ongoing: json.status !== "Completed", genres: []
     });
 }

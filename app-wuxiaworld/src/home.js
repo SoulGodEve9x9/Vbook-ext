@@ -1,1 +1,1 @@
-function execute(){return Response.success([{title:"Novels",input:"/novels",script:"search.js"},{title:"Fantasy",input:"/novels/?genre=Fantasy",script:"search.js"},{title:"Cultivation",input:"/novels/?genre=Cultivation",script:"search.js"}]);}
+function execute(){return Response.success([{title:"Trang chủ",input:"",script:"explore.js",type:"explore"},{title:"Novels",input:"/novels",script:"search.js"},{title:"Fantasy",input:"/novels/?genre=Fantasy",script:"search.js"},{title:"Cultivation",input:"/novels/?genre=Cultivation",script:"search.js"}]);}

@@ -2,7 +2,7 @@
   "metadata": {
     "name": "HentaiPlay Phim 18+",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://hentaiplay.net",
     "description": "Xem phim 18+ trên HentaiPlay",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

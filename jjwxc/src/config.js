@@ -96,9 +96,10 @@ function parseItems(doc, pageUrl) {
         if (!cover && linkCover[href]) cover = linkCover[href];
         if (!cover && titleCover[name]) cover = titleCover[name];
         if (!cover) cover = coverFromTpl(href);
-        if (!map[href]) { map[href] = { name: name, link: href, cover: cover, description: "" }; order.push(href); }
+        if (!map[href]) { map[href] = { name: name, link: href, cover: cover, description: fanqieRowDesc(el, name) }; order.push(href); }
         else {
             if (cover && !map[href].cover) map[href].cover = cover;
+            if (!map[href].description) map[href].description = fanqieRowDesc(el, name);
             if (name.length > map[href].name.length && name.length < 60) map[href].name = name;
         }
     });
@@ -115,3 +116,126 @@ function hasNext(doc, page) {
     return found;
 }
 let GENRES = [{"title": "月度排行榜", "input": "/topten.php?orderstr=5", "script": "search.js"}, {"title": "新晋作者榜", "input": "/topten.php?orderstr=3", "script": "search.js"}];
+
+let FANQIE_HOME_INPUT = "/topten.php?orderstr=5";
+let FANQIE_TABS = GENRES;
+let FANQIE_GENRE_TABS = GENRES;
+
+// FANQIE_UPGRADE: helpers for the Fanqie-style explore page + richer items.
+// Description comes only from real text around the detail link in the DOM
+// (author / latest chapter / category / intro already on the page); detail
+// meta comes only from og:novel:* tags the page itself declares.
+function fanqieClean(s) { return String(s || "").replace(/\s+/g, " ").trim(); }
+function fanqiePath(href) {
+    let m = String(href || "").match(/^https?:\/\/[^\/?#]+([^?#]*)/i);
+    return m ? m[1] : String(href || "");
+}
+function fanqieFetchDoc(url) {
+    try {
+        if (typeof fetchDoc === "function") return fetchDoc(url);
+    } catch (error) {}
+    let response = fetch(url);
+    if (!response.ok) return null;
+    return response.html();
+}
+function fanqieRowDesc(el, name) {
+    try {
+        if (!el || !name) return "";
+        let node = el.parent();
+        let best = "";
+        for (let depth = 0; depth < 4 && node; depth++) {
+            let tag = "";
+            try { tag = String(node.tagName() || "").toLowerCase(); } catch (error) {}
+            if (tag === "ul" || tag === "ol" || tag === "table" || tag === "tbody" ||
+                tag === "body" || tag === "html" || tag === "main") break;
+            let txt = fanqieClean(node.text());
+            if (txt.length > 260) break;
+            if (txt.length > name.length + 7) {
+                let seen = {}, count = 0, anchors = 0;
+                let hasDetailRe = false;
+                try { hasDetailRe = typeof DETAIL_RE !== "undefined" && !!DETAIL_RE; } catch (error) {}
+                node.select("a[href]").forEach(function (a) {
+                    anchors++;
+                    let h = a.attr("href") || "";
+                    let hit = false;
+                    if (hasDetailRe) {
+                        try { hit = DETAIL_RE.test(h) || DETAIL_RE.test(fanqiePath(h)); } catch (error) {}
+                    } else {
+                        hit = !!h && h.charAt(0) !== "#";
+                    }
+                    if (hit && !seen[h]) { seen[h] = true; count++; }
+                });
+                if (count <= 2 && anchors <= 8) { best = txt; break; }
+                if (count > 2) break;
+            }
+            node = node.parent();
+        }
+        if (!best) return "";
+        let desc = best;
+        let idx = desc.indexOf(name);
+        if (idx !== -1) desc = desc.substring(0, idx) + " " + desc.substring(idx + name.length);
+        desc = fanqieClean(desc)
+            .replace(/^[\s|\-·:：,，、\[\]【】]+/, "")
+            .replace(/[\s|\-·]+$/, "")
+            .replace(/(开始阅读|立即阅读|阅读全文|Start Reading|Read Now|Continue Reading)/gi, "");
+        desc = fanqieClean(desc);
+        if (desc.length < 4 || desc === name) return "";
+        if (desc.length > 140) desc = desc.substring(0, 140) + "…";
+        return desc;
+    } catch (error) { return ""; }
+}
+function fanqieMetaContent(doc, keys) {
+    for (let i = 0; i < keys.length; i++) {
+        let v = doc.select('meta[property="' + keys[i] + '"]').attr("content") ||
+            doc.select('meta[name="' + keys[i] + '"]').attr("content") || "";
+        v = fanqieClean(v);
+        if (v) return v;
+    }
+    return "";
+}
+function fanqieDetailMeta(doc) {
+    let meta = { genres: [], parts: [], ongoing: null };
+    try {
+        let category = fanqieMetaContent(doc, ["og:novel:category", "og:novel:genre", "article:section", "book:genre"]);
+        let status = fanqieMetaContent(doc, ["og:novel:status", "book:status"]);
+        let latest = fanqieMetaContent(doc, ["og:novel:latest_chapter_name", "og:novel:latest_chapter"]);
+        let updated = fanqieMetaContent(doc, ["og:novel:update_time", "article:modified_time", "og:updated_time"]);
+        let author = fanqieMetaContent(doc, ["og:novel:author"]);
+        if (author && author.length <= 40) meta.parts.push("Tác giả: " + author);
+        if (category && category.length <= 60) meta.parts.push(category);
+        if (status && status.length <= 30) meta.parts.push(status);
+        if (latest && latest.length <= 80) meta.parts.push("Chương mới: " + latest);
+        if (updated) meta.parts.push("Cập nhật: " + updated.substring(0, 16));
+        if (/完结|完本|已完|completed|complete|hoàn thành/i.test(status)) meta.ongoing = false;
+        else if (/连载|更新中|ongoing|đang/i.test(status)) meta.ongoing = true;
+        let tabs = [];
+        try { tabs = (FANQIE_GENRE_TABS || []).concat(FANQIE_TABS || []); } catch (error) {}
+        let hasSearch = false;
+        try { if (typeof SEARCH !== "undefined" && SEARCH) hasSearch = true; } catch (error) {}
+        try { if (typeof SEARCH_URL !== "undefined" && SEARCH_URL) hasSearch = true; } catch (error) {}
+        let names = category ? category.split(/[,，、|\/]/) : [];
+        for (let i = 0; i < names.length && meta.genres.length < 6; i++) {
+            let gname = fanqieClean(names[i]);
+            if (!gname || gname.length > 30) continue;
+            let input = "";
+            for (let j = 0; j < tabs.length; j++) {
+                if (tabs[j].title === gname) { input = tabs[j].input; break; }
+            }
+            if (!input && hasSearch) input = gname;
+            if (input) meta.genres.push({ title: gname, input: input, script: "search.js" });
+        }
+    } catch (error) {}
+    return meta;
+}
+function fanqieJoinDetail(orig, meta) {
+    let parts = [];
+    if (orig) parts.push(orig);
+    let extra = (meta && meta.parts) ? meta.parts : [];
+    for (let i = 0; i < extra.length; i++) {
+        let p = extra[i];
+        let value = p.indexOf(": ") !== -1 ? p.substring(p.indexOf(": ") + 2) : p;
+        if (orig && (orig.indexOf(p) !== -1 || orig.indexOf(value) !== -1)) continue;
+        parts.push(p);
+    }
+    return parts.join(" · ");
+}

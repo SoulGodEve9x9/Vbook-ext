@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Spectra Phim",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://spectra.video",
     "description": "Spectra Video - free video",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

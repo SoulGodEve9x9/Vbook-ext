@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Chinese History Timeline Lịch Sử TQ",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://chinahistorytimeline.com/en",
     "description": "Đọc lịch sử Trung Quốc theo triều đại, nhân vật, chiến tranh trên Chinese History Timeline",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

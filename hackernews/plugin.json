@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Hacker News Diễn Đàn",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://news.ycombinator.com",
     "description": "Hacker News qua Algolia API công khai",
     "locale": "en",

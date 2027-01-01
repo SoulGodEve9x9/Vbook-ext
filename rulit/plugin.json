@@ -2,7 +2,7 @@
   "metadata": {
     "name": "RuLit Truyện",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://www.rulit.me",
     "description": "Read novels on RuLit",
     "locale": "ru",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

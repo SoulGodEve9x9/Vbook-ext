@@ -41,11 +41,19 @@ function parseRanking(doc){
   doc.select("a[href]").forEach(function(a){
     var href=a.attr("href")||"";
     var m=href.match(/^\/story\/(\d+)-([^\/]+)$/); if(!m)return;
-    var link=BASE+"/story/"+m[1]; if(seen[link])return;
+    var link=BASE+"/story/"+m[1];
     var name=cleanText(a.text()); var img=a.select("img").first();
     var cover=img.attr("src")||img.attr("data-src")||"";
+    if(cover.indexOf("default")!==-1)cover="";
     if(!name)name=cleanText(img.attr("alt"));
-    if(!name)return; seen[link]=1;
+    if(!name||name.length<3)return;
+    if(seen[link]!==undefined){
+      var old=items[seen[link]];
+      if(name.length>old.name.length)old.name=name;
+      if(!old.cover&&cover)old.cover=cover;
+      return;
+    }
+    seen[link]=items.length;
     items.push({name:name,link:link,cover:cover,description:""});
   });
   return items;

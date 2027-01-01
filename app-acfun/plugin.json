@@ -2,7 +2,7 @@
   "metadata": {
     "name": "[APP] AcFun Video",
     "author": "Nahona",
-    "version": 2,
+    "version": 3,
     "source": "https://www.acfun.cn",
     "description": "AcFun app (tv.acfundanmaku.video) - video free guest; dán cookie chính chủ để xem nội dung yêu cầu đăng nhập",
     "locale": "vi",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

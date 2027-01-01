@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Lobsters Diễn Đàn",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://lobste.rs",
     "description": "Diễn đàn Lobsters qua JSON công khai",
     "locale": "en",

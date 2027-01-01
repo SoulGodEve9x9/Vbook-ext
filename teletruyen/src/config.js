@@ -36,6 +36,22 @@ function pathOf(url) {
     return p;
 }
 function cleanText(s) { return (s || "").replace(/\s+/g, " ").trim(); }
+function isGenreHref(href) {
+    // Genre/category link, including sibling links under a genre directory
+    // (e.g. GENRE_PATH=/directory/ -> /directory/action/, /genre/action ->
+    // /genre/romance). Used by explore chips, genre tab and detail genres.
+    if (!href) return false;
+    if (/(genre|category|the-loai|tag|genres|classify|webtoon-genre|manga-genre|publication-genre)/i.test(href)) return true;
+    try {
+        let gp = (GENRE_PATH || "").replace(/\/+$/, "");
+        if (!gp) return false;
+        let parent = /(genre|category|the-loai|tag|genres|directory|classify|sort)$/i.test(gp) ? gp : gp.substring(0, gp.lastIndexOf("/"));
+        if (!parent || parent === "/") return false;
+        let path = pathOf(absUrl(href, BASE_URL)).replace(/\/+$/, "");
+        return path.indexOf(parent + "/") === 0 && path.substring(parent.length + 1).indexOf("/") === -1;
+    } catch (e) { return false; }
+}
+
 function imgSrcOf(img) {
     if (!img) return "";
     let attrs = ["data-src", "data-original", "data-lazy-src", "data-url", "data-echo", "src"];
@@ -51,6 +67,33 @@ function imgSrcOf(img) {
 function badTitle(t) {
     return !t || /^(read now|read first|read last|chapter|chuong|episode|cover|\[cover\]|home|next|prev|blank|history|search|login)/i.test(t);
 }
+function cardMetaOf(a) {
+    // Latest chapter / status / relative time from the real card text around
+    // a detail link. Only short ancestors are read so a neighbouring card's
+    // chapter is never borrowed. Nothing is invented: no match, no text.
+    let meta = { description: "", tag: "" };
+    try {
+        let node = a;
+        for (let i = 0; i < 4 && node; i++) {
+            let t = cleanText(node.text());
+            if (t && t.length <= 260) {
+                if (!meta.description) {
+                    let m = t.match(/(?:chapter|chap|episode|ep|chương|chuong)\.?\s*[:#]?\s*(\d+(?:\.\d+)?)/i);
+                    if (!m) m = t.match(/第\s*(\d+(?:\.\d+)?)\s*[话話回]/);
+                    if (m) {
+                        meta.description = "Chương " + m[1];
+                        let tm = t.match(/(\d+\s*(?:giờ|phút|ngày|tuần|tháng|hours?|days?|mins?|minutes?)\s*(?:trước|ago))/i);
+                        if (tm) meta.description += " · " + tm[1];
+                    }
+                }
+                if (!meta.tag && /(^|\s)(completed|complete|hoàn thành|full|完结|完結)(\s|$)/i.test(t)) meta.tag = "Hoàn thành";
+                if (meta.description && meta.tag) break;
+            }
+            node = node.parent();
+        }
+    } catch (e) {}
+    return meta;
+}
 function parseListing(doc, pageUrl) {
     let items = [];
     let byLink = {};
@@ -60,7 +103,8 @@ function parseListing(doc, pageUrl) {
         if (!DETAIL_RE.test(path)) return;
         if (EXCLUDE_RE && EXCLUDE_RE.test(path)) return;
         let img = a.select("img").first();
-        let cover = imgSrcOf(img);
+        let cover = "";
+        a.select("img").forEach(function (im) { if (!cover) cover = imgSrcOf(im); });
         let title = cleanText(a.attr("title") || img.attr("alt") || a.text());
         if (!cover || badTitle(title)) {
             try {
@@ -68,7 +112,7 @@ function parseListing(doc, pageUrl) {
                 for (let i = 0; i < 3; i++) {
                     node = node.parent();
                     if (!node) break;
-                    if (!cover) cover = imgSrcOf(node.select("img").first());
+                    if (!cover) node.select("img").forEach(function (im) { if (!cover) cover = imgSrcOf(im); });
                     if (badTitle(title)) {
                         let t = cleanText(node.text());
                         if (t && t.length < 140 && !badTitle(t)) title = t;
@@ -83,14 +127,17 @@ function parseListing(doc, pageUrl) {
             if (title.substring(0, half).trim() === title.substring(half).trim()) title = title.substring(0, half).trim();
         }
         let cur = byLink[href];
-        if (!cur) { cur = { name: "", cover: "", link: href }; byLink[href] = cur; items.push(cur); }
+        if (!cur) { cur = { name: "", cover: "", link: href, description: "", tag: "" }; byLink[href] = cur; items.push(cur); }
         if (title.length > cur.name.length) cur.name = title.substring(0, 140);
         if (cover && !cur.cover) cur.cover = absUrl(cover, pageUrl);
+        if (!cur.description || !cur.tag) { let meta = cardMetaOf(a); if (!cur.description) cur.description = meta.description; if (!cur.tag) cur.tag = meta.tag; }
     });
     let out = [];
     for (let i = 0; i < items.length; i++) {
         if (items[i].name) {
             let item = { name: items[i].name, cover: items[i].cover, link: items[i].link };
+            if (items[i].description) item.description = items[i].description;
+            if (items[i].tag) item.tag = items[i].tag;
             if (IMAGE_REFERRER === "origin") item.referrerpolicy = "origin";
             if (IMAGE_REFERRER === "none") item.referrerpolicy = "no-referrer";
             out.push(item);

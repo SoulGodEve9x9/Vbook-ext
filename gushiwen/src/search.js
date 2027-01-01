@@ -9,7 +9,10 @@ function execute(query, page) {
         url = BASE_URL + SEARCH_TEMPLATE.replace("{q}", encodeURIComponent(query)).replace("{page}", page);
         if (SEARCH_TEMPLATE.indexOf("{page}") === -1 && parseInt(page) > 1) url = buildPageUrl(url, page);
     } else {
-        url = buildPageUrl(BASE_URL + (GENRE_TABS.length ? GENRE_TABS[0].input : "/"), page);
+        if (parseInt(page) > 1) return Response.success([], "");
+        let found = keywordSearch(query, ["/", "/shiwens/"]);
+        if (!found.length) return Response.error("Không tìm thấy \"" + query + "\" trong danh mục của site");
+        return Response.success(found, "");
     }
     let response = fetch(url);
     if (!response.ok) return Response.error("HTTP " + response.status);

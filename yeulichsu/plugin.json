@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Yêu Lịch Sử",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://yeulichsu.edu.vn",
     "description": "Đọc tóm tắt triều đại, nhân vật, di tích lịch sử Việt Nam và thế giới trên Yêu Lịch Sử",
     "locale": "vi_VN",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

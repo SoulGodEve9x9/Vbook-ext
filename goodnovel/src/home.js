@@ -1,1 +1,1 @@
-function execute() { return Response.success([{"title": "Browse", "input": "/stories/novels", "script": "search.js"}, {"title": "Romance", "input": "/stories/Romance-novels", "script": "search.js"}]); }
+function execute() { return Response.success([{ title: "Khám phá", input: "", script: "explore.js", type: "explore" }, {"title": "Browse", "input": "/stories/novels", "script": "search.js"}, {"title": "Romance", "input": "/stories/Romance-novels", "script": "search.js"}]); }

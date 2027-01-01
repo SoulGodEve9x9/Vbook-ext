@@ -11,9 +11,10 @@ function execute(url) {
     let desc = doc.select("meta[property=\"og:description\"]").attr("content") || "";
     let cover = doc.select("meta[property=\"og:image\"]").attr("content") || coverOf(m[1]);
     if (cover.indexOf("//") === 0) cover = "https:" + cover;
+    let fanqieMeta = fanqieDetailMeta(doc);
     return Response.success({
         name: name, author: author, cover: cover, description: desc,
-        detail: author ? ("作者: " + author) : "", url: BASE_URL + "/book/" + m[1] + "/",
-        type: "novel", format: "novel", ongoing: true, genres: []
+        detail: fanqieJoinDetail(author ? ("作者: " + author) : "", fanqieMeta), url: BASE_URL + "/book/" + m[1] + "/",
+        type: "novel", format: "novel", ongoing: fanqieMeta.ongoing === null ? true : fanqieMeta.ongoing, genres: fanqieMeta.genres
     });
 }

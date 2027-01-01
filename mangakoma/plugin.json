@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Mangakoma Truyện Tranh",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://mangakoma.com",
     "description": "Đọc truyện tranh trên Mangakoma",
     "locale": "ja",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Ái Thư Ba Truyện Chữ",
     "author": "Nahona",
-    "version": 7,
+    "version": 8,
     "source": "http://www.aishu8.com",
     "description": "Read novels on 爱书吧小说网",
     "locale": "zh",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

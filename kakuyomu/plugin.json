@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Kakuyomu Tiểu Thuyết Nhật",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://kakuyomu.jp",
     "description": "Read novels on Kakuyomu",
     "locale": "ja",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

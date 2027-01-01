@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Gutenberg Truyện Chữ",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://www.gutenberg.org",
     "description": "Read novels on Project Gutenberg",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

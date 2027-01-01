@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Shonen Jump+ Truyện Tranh",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://shonenjumpplus.com",
     "description": "Đọc truyện tranh trên Shonen Jump+",
     "locale": "ja",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

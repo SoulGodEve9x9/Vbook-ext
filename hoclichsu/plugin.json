@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Học Lịch Sử",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://hoclichsu.com",
     "description": "Đọc nhân vật và sự kiện lịch sử Việt Nam trên Học Lịch Sử",
     "locale": "vi_VN",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

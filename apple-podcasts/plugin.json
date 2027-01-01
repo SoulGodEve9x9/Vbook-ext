@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Apple Podcast",
     "author": "Nahona",
-    "version": 4,
+    "version": 5,
     "source": "https://podcasts.apple.com",
     "description": "Podcast qua iTunes Search API + RSS feed của show",
     "locale": "en",

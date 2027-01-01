@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Lịch Sử Thế Giới",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://lichsuthegioi.com",
     "description": "Đọc bách khoa lịch sử Việt Nam và thế giới: nhân vật, văn minh cổ đại, chiến tranh trên LichSuTheGioi",
     "locale": "vi_VN",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

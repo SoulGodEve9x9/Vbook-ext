@@ -8,7 +8,7 @@ function execute(url) {
             if (parseInt(s.level) <= 3 && out.length < 120) {
                 let name = cleanText(s.line.replace(/<[^>]+>/g, ""));
                 if (name) out.push({
-                    name: name, url: linkOf(title) + "#sec-" + s.index,
+                    name: name, url: linkOf(title) + "?sec=" + s.index,
                     description: "", lock: false, pay: false
                 });
             }

@@ -2,7 +2,7 @@
   "metadata": {
     "name": "MangaDistrict Truyện Tranh",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://mangadistrict.com",
     "description": "Đọc truyện tranh trên MangaDistrict",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

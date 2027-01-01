@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Anime TV Việt",
     "author": "Nahona",
-    "version": 5,
+    "version": 6,
     "source": "https://animetvn.gay",
     "description": "Xem anime Vietsub trên AnimeTVN",
     "locale": "vi",
@@ -14,6 +14,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

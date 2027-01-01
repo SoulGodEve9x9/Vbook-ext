@@ -12,8 +12,8 @@ let TOC_NAME = "阅读全文";
 let CONTENT_SEL = "";
 let FALLBACK_COVER = "";
 let COVER_TEMPLATE = "";
-let HOME_TABS = [{"title": "陈列展览 Triển lãm", "input": "/"}, {"title": "专题展览 Chuyên đề", "input": "/zl/ztcl/"}];
-let GENRE_TABS = [{"title": "Triển lãm", "input": "/"}, {"title": "Chuyên đề", "input": "/zl/ztcl/"}];
+let HOME_TABS = [{"title": "专题展览 Chuyên đề", "input": "/zl/ztcl/"}, {"title": "历史文化 Lịch sử văn hóa", "input": "/zl/lszl/lswh/"}, {"title": "重大主题 Chủ đề lớn", "input": "/zl/lszl/zdzt/"}, {"title": "艺术创新 Nghệ thuật", "input": "/zl/lszl/yscx/"}, {"title": "国际交流 Quốc tế", "input": "/zl/lszl/gjjl/"}];
+let GENRE_TABS = [{"title": "专题展览 Chuyên đề", "input": "/zl/ztcl/"}, {"title": "历史文化 Lịch sử văn hóa", "input": "/zl/lszl/lswh/"}, {"title": "重大主题 Chủ đề lớn", "input": "/zl/lszl/zdzt/"}, {"title": "艺术创新 Nghệ thuật", "input": "/zl/lszl/yscx/"}, {"title": "国际交流 Quốc tế", "input": "/zl/lszl/gjjl/"}];
 let FORCE_NEXT_MIN = 0;
 
 function hostOf(url) {
@@ -34,7 +34,7 @@ function normalizeUrl(url) {
 }
 function absUrl(href, pageUrl) {
     if (!href) return "";
-    href = href.replace(/^\s+|\s+$/g, "");
+    href = href.replace(/^\s+|\s+$/g, "").replace(/\/\.\//g, "/");
     if (!href || href.indexOf("data:") === 0 || href.indexOf("javascript:") === 0) return "";
     if (href.indexOf("//") === 0) return "https:" + href;
     if (href.indexOf("http") === 0) return href;
@@ -42,9 +42,9 @@ function absUrl(href, pageUrl) {
     if (pageUrl) {
         let base = pageUrl.split("#")[0].split("?")[0];
         let dir = base.substring(0, base.lastIndexOf("/") + 1);
-        return dir + href;
+        return (dir + href).replace(/\/\.\//g, "/");
     }
-    return BASE_URL + "/" + href;
+    return (BASE_URL + "/" + href).replace(/\/\.\//g, "/");
 }
 function pathOf(url) {
     let m = (url || "").match(/^https?:\/\/[^/]+(\/[^?#]*)?/i);
@@ -119,18 +119,27 @@ function containerOf(a) {
         if (!p || p.size() === 0) break;
         el = p;
         let tag = (el.tagName() || "").toLowerCase();
-        if (tag === "article" || tag === "li" || tag === "figure") break;
+        if (tag === "article" || tag === "li" || tag === "figure" || tag === "tr") break;
+        let cls = (el.attr("class") || "").toLowerCase();
+        if (/(^|\s)(sons|card|post-item|article-item)(\s|$)/.test(cls)) break;
         if (el.select("a[href]").size() > 6) break;
     }
     return el;
 }
 function descFrom(a, container, title) {
+    let own = [];
+    a.select("p").forEach(function (el) {
+        let t = cleanText(el.text());
+        if (t.length >= 35 && t.length <= 2000 && t.indexOf(title) === -1) own.push(t);
+    });
+    if (own.length) return own[0].length > 220 ? own[0].substring(0, 217) + "..." : own[0];
+    if (container.select("a[href]").size() > 6) return "";
     let cands = [];
     let sels = [".excerpt", ".entry-summary", ".summary", ".description", ".desc", "[class*=excerpt]", "[class*=summary]", "p"];
     for (let i = 0; i < sels.length; i++) {
         container.select(sels[i]).forEach(function (el) {
             let t = cleanText(el.text());
-            if (t.length >= 35 && t.length <= 600 && t.indexOf(title) === -1) cands.push(t);
+            if (t.length >= 35 && t.length <= 2000 && t.indexOf(title) === -1) cands.push(t);
         });
         if (cands.length) break;
     }
@@ -155,13 +164,19 @@ function tagFrom(container) {
             if (t && t.length < 60 && parts.indexOf(t) === -1) parts.push(t);
         }
     }
+    if (!parts.length) {
+        let dm = cleanText(container.text()).match(/\d{4}\s*\/\s*\d{1,2}\s*\/\s*\d{1,2}|\d{4}-\d{1,2}-\d{1,2}/);
+        if (dm) parts.push(dm[0].replace(/\s+/g, ""));
+    }
     return parts.join(" · ");
 }
 function titleFrom(a) {
     let heading = a.select("h1, h2, h3, h4, h5").first();
     let t = "";
     if (heading.size() > 0) t = cleanName(heading.text());
-    if (!t) t = cleanName(a.attr("title"));
+    let titleAttr = cleanName(a.attr("title"));
+    if (titleAttr && titleAttr.length > t.length && titleAttr.indexOf(t) === 0) t = titleAttr;
+    if (!t) t = titleAttr;
     if (!t) t = cleanName(a.text());
     if (!t || t.length < 4) {
         let img = a.select("img").first();
@@ -248,7 +263,29 @@ function parseList(doc, pageUrl) {
         if (!items[i].cover && COVER_TEMPLATE) {
             items[i].cover = COVER_TEMPLATE.replace("{title}", encodeURIComponent(items[i].name));
         }
-        if (!items[i].cover && FALLBACK_COVER) items[i].cover = FALLBACK_COVER;
+    }
+    // Clean glued names, move date-like tags to time, drop repeated
+    // descriptions/covers (container leakage / site logo on every card).
+    let descCount = {}, coverCount = {};
+    for (let i = 0; i < items.length; i++) {
+        let it = items[i];
+        for (let L = 2; L <= 6; L++) {
+            if (it.name.length > L * 2 && it.name.substring(0, L) === it.name.substring(L, L * 2)) {
+                it.name = it.name.substring(L); break;
+            }
+        }
+        let glue = it.name.match(/^(.*?)(c\. \d.*)$/) || it.name.match(/^(.*?)\s*(展期\s*.*)$/);
+        if (glue && glue[1].length >= 2) {
+            if (!it.description) it.description = glue[2];
+            it.name = glue[1].replace(/\s+$/, "");
+        }
+        if (it.tag && /(ago$|^\d{4}[\s\-\/年])/.test(it.tag)) { it.time = it.tag; it.tag = ""; }
+        if (it.description) descCount[it.description] = (descCount[it.description] || 0) + 1;
+        if (it.cover) coverCount[it.cover] = (coverCount[it.cover] || 0) + 1;
+    }
+    for (let i = 0; i < items.length; i++) {
+        if (items[i].description && descCount[items[i].description] >= 3) items[i].description = "";
+        if (items[i].cover && coverCount[items[i].cover] >= 4) items[i].cover = "";
     }
     return items;
 }
@@ -271,11 +308,23 @@ function parseToc(doc, detailUrl) {
     }
     return [{ name: TOC_NAME, url: detailUrl, description: "", lock: false, pay: false }];
 }
+function cleanContentHtml(html) {
+    if (!html) return html;
+    let markers = ["关键词：", "关键词:", "上一篇", "See all articles", "Related articles", "Related posts", ">Advertisement<", "收起</"];
+    for (let i = 0; i < markers.length; i++) {
+        let idx = html.indexOf(markers[i]);
+        if (idx > 2000 && idx > html.length * 0.5) html = html.substring(0, idx);
+    }
+    return html;
+}
 function pickContent(doc) {
-    doc.select("script, style, ins, iframe, form, nav, header, footer, aside").forEach(function (el) { el.remove(); });
-    doc.select(".related, .related-posts, .comments, #comments, .sidebar, .share, .social-share, .newsletter, .advertisement, .cookie, .breadcrumb, .pagination, .post-navigation, .author-box, .wp-block-embed").forEach(function (el) { el.remove(); });
+    doc.select("script, style, ins, iframe, form, nav, header, footer, aside, textarea, .entry-meta, .post-meta, .adsbygoogle").forEach(function (el) { el.remove(); });
+    doc.select(".related, .related-posts, .comments, #comments, .sidebar, .share, .social-share, .newsletter, .advertisement, .cookie, .breadcrumb, .pagination, .post-navigation, .author-box, .wp-block-embed, [class*=related], [class*=advert]").forEach(function (el) { el.remove(); });
+    if (CONTENT_SEL) {
+        let chosen = doc.select(CONTENT_SEL).first();
+        if (chosen.size() > 0 && cleanText(chosen.text()).length > 200) return cleanContentHtml(chosen.html());
+    }
     let sels = [];
-    if (CONTENT_SEL) sels.push(CONTENT_SEL);
     let base = ["article .entry-content", ".entry-content", ".post-content", ".article-content", ".article-body",
         ".story-content", ".content-article", "#article-content", "#content-body", ".text-content",
         ".entry", "article", "main article", "#content", ".content", "main", ".post", ".detail-content"];
@@ -305,10 +354,10 @@ function pickContent(doc) {
         cands.forEach(function (c) {
             if (c.pt >= 0.85 * mx && (!deep || c.total < deep.total)) deep = c;
         });
-        if (deep && deep.pt > bestScore * 0.9) return deep.el.html();
+        if (deep && deep.pt > bestScore * 0.9) return cleanContentHtml(deep.el.html());
     }
-    if (best) return best.html();
-    return doc.select("body").html();
+    if (best) return cleanContentHtml(best.html());
+    return cleanContentHtml(doc.select("body").html());
 }
 function buildPageUrl(url, page) {
     page = parseInt(page) || 1;
@@ -337,4 +386,23 @@ function hasNextPage(doc, page) {
         if (txt === String(page + 1)) found = true;
     });
     return found;
+}
+
+function keywordSearch(query, inputs) {
+    let q = cleanText(query).toLowerCase();
+    let tokens = q.split(" ");
+    let out = [], seen = {};
+    for (let i = 0; i < inputs.length; i++) {
+        let url = normalizeUrl(inputs[i]);
+        let response = fetch(url);
+        if (!response.ok) continue;
+        let items = parseList(response.html(), url);
+        for (let j = 0; j < items.length; j++) {
+            let hay = (items[j].name + " " + (items[j].description || "") + " " + (items[j].tag || "")).toLowerCase();
+            let ok = true;
+            for (let k = 0; k < tokens.length; k++) if (tokens[k] && hay.indexOf(tokens[k]) === -1) ok = false;
+            if (ok && !seen[items[j].link]) { seen[items[j].link] = 1; out.push(items[j]); }
+        }
+    }
+    return out;
 }

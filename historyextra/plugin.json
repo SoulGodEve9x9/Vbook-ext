@@ -2,7 +2,7 @@
   "metadata": {
     "name": "HistoryExtra Lịch Sử",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://www.historyextra.com",
     "description": "Đọc bài lịch sử theo thời kỳ: Tudor, trung cổ, Victoria trên HistoryExtra (bài miễn phí)",
     "locale": "en",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

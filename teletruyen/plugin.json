@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Tè Le Truyện Tranh",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://teletruyen.com",
     "description": "Đọc truyện tranh 18+ tiếng Việt trên Tè Le Truyện Tranh (teletruyen.com)",
     "locale": "vi_VN",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

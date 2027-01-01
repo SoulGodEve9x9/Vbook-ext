@@ -13,7 +13,7 @@ function execute(url) {
     let cover = doc.select("meta[property=og:image]").attr("content")
         || doc.select("meta[name=twitter:image]").attr("content") || "";
     if (!cover) {
-        let img = doc.select("article img, .entry-content img, main img").first();
+        let img = doc.select("article img, .entry-content img, main img, .content img, img").first();
         if (img.size() > 0) cover = imgSrc(img, url);
     }
     if (!cover && COVER_TEMPLATE) cover = COVER_TEMPLATE.replace("{title}", encodeURIComponent(name));
@@ -24,11 +24,28 @@ function execute(url) {
         || doc.select("meta[property=og:description]").attr("content") || "";
     let descEl = doc.select(".entry-summary, .excerpt, .summary, .description, .lead, .sapo").first();
     if (descEl.size() > 0 && descEl.text().length > 60) desc = descEl.html();
+    let authorSplit = name.match(/^(.*?)\s*作者[:：]\s*(.+)$/);
+    if (authorSplit) { name = authorSplit[1]; if (!author) author = authorSplit[2]; }
+    if (desc && (desc === name || (desc.length < 30 && /官方网站|official website/i.test(desc)))) desc = "";
+    if (!cover || /(favicon|logo|og-default|wechat_share|siteimg|APP\.png)/i.test(cover)) {
+        let altImg = "";
+        doc.select("img").forEach(function (im) {
+            if (altImg) return;
+            let s = imgSrc(im, url);
+            if (s && !/(favicon|logo|icon|share|siteimg|APP\.png|btn|button)/i.test(s)) altImg = s;
+        });
+        cover = altImg || cover;
+    }
+    if (!author) {
+        let src = cleanText(doc.select(".source").first().text());
+        if (src) author = src.replace(/\s*〔/g, " · ").replace(/〕/g, "");
+    }
     let genres = [];
     let seen = {};
     doc.select("a[href]").forEach(function (a) {
         let href = a.attr("href") || "";
-        if (!/(category|genre|tag|topic|period|danh-muc|the-loai|chuyen-muc|era|dynast|people|wars|series)/i.test(href)) return;
+        if (!/(category|genre|tag|topic|period|danh-muc|the-loai|chuyen-muc)/i.test(href)) return;
+        if (DETAIL_RE && (new RegExp(DETAIL_RE)).test(pathOf(absUrl(href, url)))) return;
         let t = cleanText(a.text());
         if (!t || t.length > 45 || seen[href] || genres.length >= 10) return;
         seen[href] = 1;

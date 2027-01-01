@@ -2,7 +2,7 @@
   "metadata": {
     "name": "[APP] Pluto TV Phim",
     "author": "Nahona",
-    "version": 2,
+    "version": 3,
     "source": "https://pluto.tv",
     "description": "Pluto TV app (tv.pluto.android) - phim free guest có quảng cáo, không VIP; đăng nhập tài khoản tuỳ chọn",
     "locale": "vi",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

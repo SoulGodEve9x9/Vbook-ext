@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Phượng Hoàng Lịch Sử",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://history.ifeng.com",
     "description": "Đọc bài lịch sử Trung Quốc và thế giới trên Phượng Hoàng Võng Lịch Sử (凤凰网历史)",
     "locale": "zh-CN",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

@@ -2,7 +2,7 @@
   "metadata": {
     "name": "85PO Video",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://www.85ro.com",
     "description": "85PO - phim/video Trung Quốc miễn phí",
     "locale": "zh",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

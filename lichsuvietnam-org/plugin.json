@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Lịch Sử Việt Nam ORG",
     "author": "Nahona",
-    "version": 1,
+    "version": 2,
     "source": "https://lichsuvietnam.org",
     "description": "Đọc bài lịch sử Việt Nam, lịch sử Trung Quốc, lịch sử thế giới trên lichsuvietnam.org",
     "locale": "vi_VN",
@@ -13,6 +13,7 @@
   },
   "script": {
     "home": "home.js",
+    "explore": "explore.js",
     "genre": "genre.js",
     "search": "search.js",
     "detail": "detail.js",

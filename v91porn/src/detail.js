@@ -50,16 +50,18 @@ function execute(url) {
     if (ogDesc) description = (ogDesc.attr("content") || "").trim();
     let bodyText = doc.select("body").text() || "";
     let ongoing = /连载|更新至|更新中/.test(bodyText) && bodyText.indexOf("已完结") < 0;
+    let meta = detailMeta(doc);
+    if (!description && meta.synopsis) description = meta.synopsis;
     return Response.success({
         name: name,
-        author: SITE.name,
+        author: meta.author || SITE.name,
         cover: cover,
         description: description,
-        detail: "",
+        detail: meta.detail,
         url: url,
         type: "video",
         format: SITE.format,
         ongoing: ongoing,
-        genres: []
+        genres: meta.genres
     });
 }
