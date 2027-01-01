@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Nghiên Cứu Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://nghiencuulichsu.com",
+    "description": "Đọc bài nghiên cứu, biên khảo lịch sử Việt Nam, phương Đông, phương Tây trên Nghiên Cứu Lịch Sử",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?nghiencuulichsu\\.com/\\d{4}/\\d{2}/\\d{2}/[^/]+/$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://nghiencuulichsu.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

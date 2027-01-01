@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "name": "[APP] Hinovel Truyện Chữ",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.hinovel.com",
+    "description": "Đọc truyện chữ trên Hinovel; guest đọc chương free, đăng nhập tài khoản chính chủ (Cookie access_token sau khi login Google/Facebook trên web) để đọc chương coin đã mua",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?hinovel\\.com/story/[^/]+_[a-z0-9]+$",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "support_url": "https://www.hinovel.com/",
+    "COOKIE": {
+      "title": "Cookie access_token Hinovel (dán tay)",
+      "subtitle": "Đăng nhập Google/Facebook ở trang support_url rồi dán cookie access_token=... hoặc chỉ giá trị token; web giữ phiên 7 ngày",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "debug_login": {
+      "name": "Kiểm tra đăng nhập Hinovel (debug)",
+      "description": "Báo trạng thái cấu hình và phiên đăng nhập. Không in token.",
+      "script": "debug.js"
+    }
+  }
+}

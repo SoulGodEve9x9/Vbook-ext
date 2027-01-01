@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "name": "[APP] Khởi Điểm Độc Thư Tiểu Thuyết",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://m.qidian.com",
+    "description": "Đọc Khởi Điểm: guest đọc chương free; đăng nhập tài khoản chính chủ (trang hỗ trợ hoặc dán Cookie) để đọc chương VIP đã mua",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?m\\.qidian\\.com/book/\\d+/?$",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "support_url": "https://m.qidian.com/",
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://m.qidian.com",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie Khởi Điểm (tuỳ chọn — để trống đọc free)",
+      "subtitle": "Đăng nhập ở trang hỗ trợ (m.qidian.com, quét QR/SMS) trong trình duyệt vBook để extension tự lấy phiên, hoặc dán Cookie m.qidian.com của bạn (cần ywkey, ywguid, _csrfToken). Chương VIP chỉ mở khi tài khoản đã mua.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "auth_debug": {
+      "name": "Kiểm tra đăng nhập Khởi Điểm (debug)",
+      "description": "In trạng thái đăng nhập (nguồn phiên, tên cookie, kết quả kiểm tra). Không in cookie/token/mật khẩu.",
+      "script": "debug.js"
+    }
+  }
+}

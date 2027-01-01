@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Spartacus Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://spartacus-educational.com",
+    "description": "Đọc lịch sử Anh, Mỹ, Đức, Nga, chiến tranh thế giới, nhân vật trên Spartacus Educational",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?spartacus\\-educational\\.com/[A-Za-z0-9]+\\.htm$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://spartacus-educational.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

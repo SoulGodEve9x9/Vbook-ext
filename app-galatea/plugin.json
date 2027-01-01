@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "name": "[APP] Galatea Truyện Chữ",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://galatea.com",
+    "description": "Đọc truyện Galatea: guest đọc chương free đầu; dán Cookie tài khoản chính chủ để hiện toàn bộ mục lục và đọc chương subscription/points đã mở",
+    "locale": "en",
+    "regexp": "(https?://)?galatea\\.com/en/story/[^/]+-\\d+$",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "support_url": "https://galatea.com/en/p/login",
+    "COOKIE": {
+      "title": "Cookie Galatea (tuỳ chọn)",
+      "subtitle": "Đăng nhập ở trang hỗ trợ (galatea.com/en/p/login) rồi dán Cookie phiên galatea.com của bạn. Để trống = guest chỉ đọc chương free đầu.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "auth_debug": {
+      "name": "Kiểm tra đăng nhập Galatea (debug)",
+      "description": "In trạng thái cấu hình đăng nhập. Không in cookie/token/mật khẩu.",
+      "script": "debug.js"
+    }
+  }
+}

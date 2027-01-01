@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Trung Hoa Điển Tàng Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.diancang.xyz/lishizhuanji/",
+    "description": "Đọc sách lịch sử truyền ký Trung Quốc theo chương trên Trung Hoa Điển Tàng (中华典藏)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?diancang\\.xyz/lishizhuanji/\\d+/$",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.diancang.xyz",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

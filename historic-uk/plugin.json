@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Historic UK Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.historic-uk.com/HistoryUK/",
+    "description": "Đọc lịch sử Anh, Scotland, Wales, nhân vật và văn hóa trên Historic UK",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?historic\\-uk\\.com/(HistoryUK|CultureUK)/[^/]+/[^/]+/$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.historic-uk.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

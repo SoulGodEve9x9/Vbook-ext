@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "TheCollector Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.thecollector.com/history/",
+    "description": "Đọc lịch sử cổ đại, trung cổ, nhân vật, văn minh trên TheCollector",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?thecollector\\.com/[^/]+/$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.thecollector.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

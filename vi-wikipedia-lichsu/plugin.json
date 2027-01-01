@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Wikipedia Lịch Sử Việt",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://vi.wikipedia.org",
+    "description": "Đọc lịch sử Việt Nam, triều đại, nhân vật, chiến tranh trên Wikipedia tiếng Việt (mục lục theo phần)",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?vi\\.wikipedia\\.org/wiki/.+",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://vi.wikipedia.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

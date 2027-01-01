@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "name": "[APP] CHZZK Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://chzzk.naver.com",
+    "description": "CHZZK app (com.navercorp.game.android.community) - live free guest; dán cookie Naver chính chủ cho live 19+/hội viên",
+    "locale": "vi",
+    "regexp": "(https?://)?chzzk\\.naver\\.com/live/[0-9a-f]{32}",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "support_url": "https://nid.naver.com/nidlogin.login",
+    "COOKIE": {
+      "title": "Cookie Naver/CHZZK (tuỳ chọn)",
+      "subtitle": "Đăng nhập Naver ở trang hỗ trợ rồi dán Cookie chứa NID_AUT và NID_SES của bạn. Để trống = guest.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://chzzk.naver.com",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "auth_debug": {
+      "name": "Kiểm tra đăng nhập CHZZK (debug)",
+      "description": "In trạng thái cấu hình cookie và loggedIn từ getUserStatus. Không in cookie.",
+      "script": "debug.js"
+    }
+  }
+}

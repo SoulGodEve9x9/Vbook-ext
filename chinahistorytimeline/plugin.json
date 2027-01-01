@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Chinese History Timeline Lịch Sử TQ",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://chinahistorytimeline.com/en",
+    "description": "Đọc lịch sử Trung Quốc theo triều đại, nhân vật, chiến tranh trên Chinese History Timeline",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?chinahistorytimeline\\.com/en/(people/[^/]+/[^/]+|eras/[^/]+|[^/]+)$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://chinahistorytimeline.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

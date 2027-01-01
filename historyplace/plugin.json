@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "History Place Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.historyplace.com",
+    "description": "Đọc diễn văn lịch sử, chiến tranh, nhân vật trên The History Place",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?historyplace\\.com/(speeches|unitedstates|worldhistory|worldwar2|civilwar|lincoln|kennedy)/[^/]+(/[^/]+)?\\.html?$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.historyplace.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

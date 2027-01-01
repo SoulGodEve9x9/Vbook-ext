@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "name": "[APP] Dreame Truyện Chữ",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.dreame.com",
+    "description": "Đọc truyện Dreame: guest đọc chương free; đăng nhập tài khoản chính chủ (email/mật khẩu hoặc Cookie u/s) để đọc chương coin đã mua",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?dreame\\.com/story/\\d+[^/]*/?$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "support_url": "https://www.dreame.com/login",
+    "EMAIL": {
+      "title": "Email Dreame (tuỳ chọn)",
+      "subtitle": "Tài khoản Dreame của bạn. Để trống = guest chỉ đọc chương free.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "PASSWORD": {
+      "title": "Mật khẩu Dreame (tuỳ chọn)",
+      "subtitle": "Chỉ gửi tới wap-api.dreame.com khi đăng nhập (mã hoá RSA như web).",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie Dreame (tuỳ chọn)",
+      "subtitle": "Thay cho email/mật khẩu nếu đăng nhập Google/Facebook/Apple: dán Cookie chứa u=...; s=... từ phiên dreame.com của bạn.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "auth_debug": {
+      "name": "Kiểm tra đăng nhập Dreame (debug)",
+      "description": "In trạng thái cấu hình đăng nhập. Không in cookie/token/mật khẩu.",
+      "script": "debug.js"
+    }
+  }
+}

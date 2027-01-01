@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "name": "[APP] BravoNovel Truyện Chữ",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.bravonovel.com",
+    "description": "Đọc truyện BravoNovel: guest đọc chương free; dán Cookie tài khoản chính chủ để đọc chương coin/Pearls đã mua",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?bravonovel\\.com/[a-z0-9-]+-\\d+$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "support_url": "https://www.bravonovel.com/",
+    "COOKIE": {
+      "title": "Cookie BravoNovel (tuỳ chọn)",
+      "subtitle": "Đăng nhập Google/Facebook/Line ở trang hỗ trợ (bravonovel.com, nút SIGN IN) rồi dán Cookie phiên của bạn. Để trống = guest chỉ đọc chương free.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "auth_debug": {
+      "name": "Kiểm tra đăng nhập BravoNovel (debug)",
+      "description": "In trạng thái cấu hình đăng nhập. Không in cookie/token/mật khẩu.",
+      "script": "debug.js"
+    }
+  }
+}

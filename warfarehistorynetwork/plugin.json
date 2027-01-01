@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Warfare History Lịch Sử Quân Sự",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://warfarehistorynetwork.com",
+    "description": "Đọc lịch sử quân sự, trận đánh, tướng lĩnh các thời kỳ trên Warfare History Network",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?warfarehistorynetwork\\.com/article/[^/]+/$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://warfarehistorynetwork.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

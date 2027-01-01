@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "All That Is Interesting Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://allthatsinteresting.com/tag/history",
+    "description": "Đọc bài và ảnh lịch sử thế giới trên All That’s Interesting",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?allthatsinteresting\\.com/[^/]+$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://allthatsinteresting.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "UNRV Lịch Sử La Mã",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.unrv.com",
+    "description": "Đọc lịch sử La Mã cổ đại: nhân vật, quân sự, văn hóa, chính trị trên UNRV",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?unrv\\.com/(articles|culture|military|government|religion|people)/[^/]+\\.php$|^/[^/]+\\.php$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.unrv.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

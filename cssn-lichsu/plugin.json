@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Xã Hội Khoa Học Lịch Sử Học",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.cssn.cn/lsx/",
+    "description": "Đọc nghiên cứu lịch sử học Trung Quốc trên Trung Quốc Xã Hội Khoa Học Võng (中国社会科学网)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?cssn\\.cn/[^/]+(/[^/]+)*/t\\d+_\\d+\\.shtml$",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.cssn.cn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

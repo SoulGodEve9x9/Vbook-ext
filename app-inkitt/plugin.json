@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "name": "[APP] Inkitt Truyện Chữ",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.inkitt.com",
+    "description": "Đọc truyện chữ trên Inkitt; guest đọc preview chương đầu, đăng nhập tài khoản chính chủ (email/mật khẩu tài khoản có sẵn hoặc secret_token) để đọc chương đã mở",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?inkitt\\.com/stories/\\d+[^/]*/?$",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "support_url": "https://www.inkitt.com/",
+    "EMAIL": {
+      "title": "Email Inkitt (tài khoản có sẵn của bạn)",
+      "subtitle": "Chỉ điền email đã có tài khoản: endpoint app là login_or_signup, email mới có thể bị tạo tài khoản",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "PASSWORD": {
+      "title": "Mật khẩu Inkitt",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "TOKEN": {
+      "title": "secret_token Inkitt (dán tay, thay cho email/mật khẩu)",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "debug_login": {
+      "name": "Kiểm tra đăng nhập Inkitt (debug)",
+      "description": "Báo trạng thái cấu hình và phiên đăng nhập. Không in token/mật khẩu.",
+      "script": "debug.js"
+    }
+  }
+}

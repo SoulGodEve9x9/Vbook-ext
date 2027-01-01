@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "name": "[APP] Buenovela Truyện Chữ",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.buenovela.com",
+    "description": "Đọc truyện chữ tiếng Tây Ban Nha trên Buenovela; guest đọc chương free, đăng nhập tài khoản chính chủ (email/mật khẩu hoặc Cookie TOKEN) để đọc chương coin đã mua",
+    "locale": "es",
+    "regexp": "(https?://)?(www\\.)?buenovela\\.com/libro/[^/]+_\\d+$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "support_url": "https://www.buenovela.com/login",
+    "EMAIL": {
+      "title": "Email Buenovela (tài khoản của bạn)",
+      "subtitle": "Để trống nếu dùng Cookie TOKEN bên dưới",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "PASSWORD": {
+      "title": "Mật khẩu Buenovela",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie TOKEN Buenovela (dán tay, thay cho email/mật khẩu)",
+      "subtitle": "Đăng nhập ở trang support_url rồi dán cookie TOKEN=... hoặc chỉ giá trị token",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "debug_login": {
+      "name": "Kiểm tra đăng nhập Buenovela (debug)",
+      "description": "Báo trạng thái cấu hình và phiên đăng nhập. Không in token/mật khẩu.",
+      "script": "debug.js"
+    }
+  }
+}

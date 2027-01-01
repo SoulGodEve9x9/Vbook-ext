@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Cổ Văn Đảo Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.gushiwen.cn",
+    "description": "Đọc cổ văn, sử thư Trung Quốc trên Cổ Văn Đảo (古文岛, nguyên Cổ Thi Văn Võng)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?gushiwen\\.cn/shiwenv_[a-z0-9]+\\.aspx$",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.gushiwen.cn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

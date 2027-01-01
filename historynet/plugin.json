@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "HistoryNet Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://historynet.com",
+    "description": "Đọc bài lịch sử quân sự, chiến tranh, nhân vật trên HistoryNet",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?historynet\\.com/[^/]+/$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://historynet.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

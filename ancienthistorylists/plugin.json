@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Ancient History Lists Cổ Đại",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.ancienthistorylists.com",
+    "description": "Đọc danh sách nhân vật, văn minh cổ đại: Trung Quốc, Hy Lạp, La Mã, Ai Cập trên Ancient History Lists",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?ancienthistorylists\\.com/[^/]+/[^/]+/$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.ancienthistorylists.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

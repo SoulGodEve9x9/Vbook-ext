@@ -1,0 +1,1 @@
+function execute(){return Response.success([{title:"Browse",input:"/en/browse",script:"search.js"},{title:"Billionaire Romance",input:"/en/browse/billionaire-romance-256",script:"search.js"},{title:"Werewolves",input:"/en/browse/werewolves-shifters-4673",script:"search.js"}]);}

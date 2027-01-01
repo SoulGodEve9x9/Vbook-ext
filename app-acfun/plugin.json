@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "name": "[APP] AcFun Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.acfun.cn",
+    "description": "AcFun app (tv.acfundanmaku.video) - video free guest; dán cookie chính chủ để xem nội dung yêu cầu đăng nhập",
+    "locale": "vi",
+    "regexp": "(https?://)?(www\\.)?acfun\\.cn/v/ac\\d+",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "support_url": "https://www.acfun.cn/login/",
+    "COOKIE": {
+      "title": "Cookie AcFun (tuỳ chọn)",
+      "subtitle": "Đăng nhập ở trang hỗ trợ (acfun.cn/login) rồi dán Cookie chứa acPasstoken và auth_key của bạn. Để trống = guest.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.acfun.cn",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "auth_debug": {
+      "name": "Kiểm tra đăng nhập AcFun (debug)",
+      "description": "In trạng thái cấu hình cookie và kết quả personalInfo. Không in cookie.",
+      "script": "debug.js"
+    }
+  }
+}

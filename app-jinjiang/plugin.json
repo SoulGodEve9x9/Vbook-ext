@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "name": "[APP] Tấn Giang Tiểu Thuyết",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://m.jjwxc.net",
+    "description": "Đọc Tấn Giang: guest đọc chương free; đăng nhập tài khoản chính chủ (trang hỗ trợ hoặc dán Cookie) để đọc chương VIP đã mua",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?m\\.jjwxc\\.net/book2/\\d+/?$",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "support_url": "https://m.jjwxc.net/my/login",
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://m.jjwxc.net",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie Tấn Giang (tuỳ chọn — để trống đọc free)",
+      "subtitle": "Đăng nhập ở trang hỗ trợ (m.jjwxc.net/my/login) trong trình duyệt vBook để extension tự lấy phiên, hoặc dán Cookie phiên jjwxc.net của bạn vào đây. Chương VIP chỉ mở khi tài khoản đã mua.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "auth_debug": {
+      "name": "Kiểm tra đăng nhập Tấn Giang (debug)",
+      "description": "In trạng thái đăng nhập (nguồn phiên, tên cookie, kết quả kiểm tra). Không in cookie/token/mật khẩu.",
+      "script": "debug.js"
+    }
+  }
+}

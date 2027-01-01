@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Wikipedia History Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://en.wikipedia.org",
+    "description": "Đọc lịch sử thế giới, cổ đại, đế quốc, chiến tranh trên Wikipedia tiếng Anh",
+    "locale": "en",
+    "regexp": "(https?://)?en\\.wikipedia\\.org/wiki/.+",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://en.wikipedia.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

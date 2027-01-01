@@ -1,0 +1,1 @@
+function execute(){return Response.success([{title:"Romance",input:"/genre/Romance_23",script:"search.js"},{title:"Werewolf",input:"/genre/WerewolfVampire_24",script:"search.js"},{title:"Adult Romance",input:"/genre/Adult-Romance_38",script:"search.js"}]);}

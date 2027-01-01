@@ -1,0 +1,1 @@
+function execute(){return Response.success([{title:"Romance",input:"/all-genres/17-romance.html",script:"search.js"},{title:"Ranking",input:"/ranking",script:"search.js"},{title:"Fantasy",input:"/all-genres/1-fantasy.html",script:"search.js"},{title:"Paranormal",input:"/all-genres/14-paranormal.html",script:"search.js"}]);}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "History Hit Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.historyhit.com",
+    "description": "Đọc bài lịch sử thế giới, khám phá, nhân vật trên History Hit",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?historyhit\\.com/[^/]+/$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.historyhit.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+function execute() {
+    return Response.success([
+        { title: "Bangumi", input: "pgc:1", script: "search.js" },
+        { title: "Quốc sáng", input: "pgc:4", script: "search.js" },
+        { title: "Điện ảnh", input: "pgc:2", script: "search.js" },
+        { title: "Truyền hình", input: "pgc:5", script: "search.js" },
+        { title: "Tài liệu", input: "pgc:3", script: "search.js" },
+        { title: "综艺", input: "pgc:7", script: "search.js" }
+    ]);
+}

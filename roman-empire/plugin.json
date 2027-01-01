@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Roman Empire Lịch Sử La Mã",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://roman-empire.net",
+    "description": "Đọc lịch sử Đế quốc La Mã: hoàng đế, chiến tranh, xã hội, kiến trúc trên Roman Empire",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?roman\\-empire\\.net/(rise-and-fall|discoveries|society|architecture|military|emperors|daily-life|culture)/[^/]+$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://roman-empire.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

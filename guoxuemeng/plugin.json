@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Quốc Học Mộng Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.guoxuemeng.com",
+    "description": "Đọc sử thư Trung Quốc nguyên văn: Sử Ký, Tư Trị Thông Giám, Tam Quốc Chí, Hán Thư trên Quốc Học Mộng (国学梦)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?guoxuemeng\\.com/guoxue/\\d+\\.html$",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.guoxuemeng.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

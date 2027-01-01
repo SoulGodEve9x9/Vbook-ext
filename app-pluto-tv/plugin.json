@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "name": "[APP] Pluto TV Phim",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://pluto.tv",
+    "description": "Pluto TV app (tv.pluto.android) - phim free guest có quảng cáo, không VIP; đăng nhập tài khoản tuỳ chọn",
+    "locale": "vi",
+    "regexp": "(https?://)?pluto\\.tv/on-demand/movies/[0-9a-f]{24}",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "support_url": "https://pluto.tv/account/sign-in",
+    "EMAIL": {
+      "title": "Email Pluto TV (tuỳ chọn)",
+      "subtitle": "Pluto free, không bắt buộc. Điền cùng mật khẩu nếu muốn dùng tài khoản của bạn; để trống = guest.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "PASSWORD": {
+      "title": "Mật khẩu Pluto TV (tuỳ chọn)",
+      "subtitle": "Chỉ gửi tới boot.pluto.tv khi khởi tạo phiên. Để trống = guest.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie Pluto TV (tuỳ chọn)",
+      "subtitle": "Dán Cookie pluto.tv từ phiên đăng nhập của bạn nếu không dùng email/mật khẩu.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://pluto.tv",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "auth_debug": {
+      "name": "Kiểm tra đăng nhập Pluto TV (debug)",
+      "description": "In trạng thái cấu hình và phiên boot/vùng. Không in email/mật khẩu/cookie/token.",
+      "script": "debug.js"
+    }
+  }
+}

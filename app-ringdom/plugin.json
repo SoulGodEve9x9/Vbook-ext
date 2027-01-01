@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "name": "[APP] Ringdom Truyện Chữ",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.ringdomstory.com",
+    "description": "Đọc truyện Ringdom: guest đọc chương free; đăng nhập tài khoản chính chủ (email/mật khẩu hoặc Cookie u/s) để đọc chương coin đã mua",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?ringdomstory\\.com/novel/[^/]+\\.html$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "support_url": "https://www.ringdomstory.com/login",
+    "EMAIL": {
+      "title": "Email Ringdom (tuỳ chọn)",
+      "subtitle": "Tài khoản Ringdom của bạn. Để trống = guest chỉ đọc chương free.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "PASSWORD": {
+      "title": "Mật khẩu Ringdom (tuỳ chọn)",
+      "subtitle": "Chỉ gửi tới ringdomstory.com khi đăng nhập (mã hoá RSA như web).",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie Ringdom (tuỳ chọn)",
+      "subtitle": "Thay cho email/mật khẩu nếu đăng nhập Google/Facebook: dán Cookie chứa u=...; s=... từ phiên ringdomstory.com của bạn.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "auth_debug": {
+      "name": "Kiểm tra đăng nhập Ringdom (debug)",
+      "description": "In trạng thái cấu hình đăng nhập. Không in cookie/token/mật khẩu.",
+      "script": "debug.js"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Battlefields Lịch Sử Chiến Tranh",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.battlefields.org",
+    "description": "Đọc lịch sử chiến tranh Mỹ: Cách mạng, Nội chiến, trận đánh, nhân vật trên American Battlefield Trust",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?battlefields\\.org/learn/(articles|topics)/[^/]+$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.battlefields.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

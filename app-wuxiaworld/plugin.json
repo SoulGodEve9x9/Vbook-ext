@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "name": "[APP] Wuxiaworld Truyện Chữ",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.wuxiaworld.com",
+    "description": "Đọc truyện Wuxiaworld: guest đọc chương free; đăng nhập tài khoản chính chủ (email/mật khẩu hoặc Cookie) để hiện chương advance và đọc chương karma/advance đã mở",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?wuxiaworld\\.com/novel/[^/]+/?$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "support_url": "https://www.wuxiaworld.com/account/login",
+    "EMAIL": {
+      "title": "Email Wuxiaworld (tuỳ chọn)",
+      "subtitle": "Tài khoản Wuxiaworld của bạn. Để trống = guest chỉ đọc chương free.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "PASSWORD": {
+      "title": "Mật khẩu Wuxiaworld (tuỳ chọn)",
+      "subtitle": "Chỉ gửi tới wuxiaworld.com/account/login khi đăng nhập.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie Wuxiaworld (tuỳ chọn)",
+      "subtitle": "Thay cho email/mật khẩu: dán Cookie phiên đăng nhập wuxiaworld.com của bạn (đăng nhập ở trang hỗ trợ).",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "auth_debug": {
+      "name": "Kiểm tra đăng nhập Wuxiaworld (debug)",
+      "description": "In trạng thái cấu hình đăng nhập. Không in cookie/token/mật khẩu.",
+      "script": "debug.js"
+    }
+  }
+}

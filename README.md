@@ -1,6 +1,6 @@
 # Vbook-ext
 
-Kho **322 extension cho vBook** do **Nahona** quản lý. [Xem danh mục JSON](plugin.json) · [Hướng dẫn phát triển](#cấu-trúc-của-extension)
+Kho **384 extension cho vBook** do **Nahona** quản lý. [Xem danh mục JSON](plugin.json) · [Hướng dẫn phát triển](#cấu-trúc-của-extension)
 
 ## Thêm kho vào vBook
 
@@ -22,14 +22,26 @@ Nếu đã thêm kho bằng đường dẫn này, bạn chỉ cần làm mới d
 Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để xem mã nguồn hoặc chọn **ZIP** để tải gói cài đặt. Ký hiệu **18+** dựa trên nhãn `nsfw` trong danh mục.
 
 <details>
-<summary><strong>Truyện chữ (78)</strong></summary>
+<summary><strong>Truyện chữ (118)</strong></summary>
 
 | Extension | Tiếng | Phiên bản | Tải |
 |---|---|---:|---|
 | [17K Tiểu Thuyết](17k/) | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/17k/plugin.zip) |
 | [85 Tiểu Thuyết](85novel/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/85novel/plugin.zip) |
+| [[APP] BravoNovel Truyện Chữ](app-bravonovel/) | Anh | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-bravonovel/plugin.zip) |
+| [[APP] Buenovela Truyện Chữ](app-buenovela/) | Tây Ban Nha | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-buenovela/plugin.zip) |
+| [[APP] Dreame Truyện Chữ](app-dreame/) | Anh | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-dreame/plugin.zip) |
+| [[APP] Galatea Truyện Chữ](app-galatea/) **18+** | Anh | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-galatea/plugin.zip) |
+| [[APP] Hinovel Truyện Chữ](app-hinovel/) **18+** | Anh | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-hinovel/plugin.zip) |
+| [[APP] Inkitt Truyện Chữ](app-inkitt/) **18+** | Anh | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-inkitt/plugin.zip) |
+| [[APP] Ringdom Truyện Chữ](app-ringdom/) | Anh | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-ringdom/plugin.zip) |
+| [[APP] Wuxiaworld Truyện Chữ](app-wuxiaworld/) | Anh | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-wuxiaworld/plugin.zip) |
 | [Adult Fan Fiction Truyện 18+](adultfanfiction/) **18+** | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/adultfanfiction/plugin.zip) |
+| [All That Is Interesting Lịch Sử](allthatsinteresting-lichsu/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/allthatsinteresting-lichsu/plugin.zip) |
+| [Ancient History Lists Cổ Đại](ancienthistorylists/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ancienthistorylists/plugin.zip) |
+| [Ancient Origins Lịch Sử Cổ Đại](ancient-origins/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ancient-origins/plugin.zip) |
 | [AO3 Truyện Explicit 18+](ao3-explicit/) **18+** | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ao3-explicit/plugin.zip) |
+| [Battlefields Lịch Sử Chiến Tranh](battlefields/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/battlefields/plugin.zip) |
 | [Bút Hạ Văn Học 66 Truyện Chữ](bxwx66/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bxwx66/plugin.zip) |
 | [Bút Thú Các 2BQG Truyện Chữ](2bqg/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/2bqg/plugin.zip) |
 | [Bút Thú Các BQG9 Truyện Chữ](bqg9/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bqg9/plugin.zip) |
@@ -41,24 +53,42 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Bút Thú Các Conglianhao Truyện Chữ](conglianhao/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/conglianhao/plugin.zip) |
 | [Bút Thú Các XBQG Truyện Chữ](xbqg/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xbqg/plugin.zip) |
 | [Bút Tiên Các Truyện Chữ](bixiange/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bixiange/plugin.zip) |
+| [Chinese History Saga Lịch Sử TQ](mandatesaga/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/mandatesaga/plugin.zip) |
+| [Chinese History Timeline Lịch Sử TQ](chinahistorytimeline/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chinahistorytimeline/plugin.zip) |
+| [Chinese Stories Lịch Sử TQ](chinesestories/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chinesestories/plugin.zip) |
 | [CHYOA Truyện Chữ 18+](chyoa/) **18+** | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chyoa/plugin.zip) |
+| [Ducksters Lịch Sử](ducksters-lichsu/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ducksters-lichsu/plugin.zip) |
 | [E Truyện](etruyen/) | Việt | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/etruyen/plugin.zip) |
 | [Exiled Rebels Truyện Dịch](exiledrebels/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/exiledrebels/plugin.zip) |
 | [GoodNovel Truyện](goodnovel/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/goodnovel/plugin.zip) |
 | [Gravity Tales Truyện Dịch](gravitytales/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/gravitytales/plugin.zip) |
+| [Historic UK Lịch Sử](historic-uk/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historic-uk/plugin.zip) |
+| [History Hit Lịch Sử](historyhit/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historyhit/plugin.zip) |
+| [HISTORY Lịch Sử](history-com/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/history-com/plugin.zip) |
+| [History Place Lịch Sử](historyplace/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historyplace/plugin.zip) |
+| [HistoryExtra Lịch Sử](historyextra/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historyextra/plugin.zip) |
+| [HistoryNet Lịch Sử](historynet/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historynet/plugin.zip) |
+| [HistorySnob Lịch Sử](historysnob/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historysnob/plugin.zip) |
 | [Hoàng Kim Ốc Truyện Chữ](hjwzw/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hjwzw/plugin.zip) |
 | [Hòa Đồ Thư Truyện Chữ](hetushu/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hetushu/plugin.zip) |
 | [Hạt Đậu Xanh Truyện Sắc](hatdauxanh/) **18+** | Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hatdauxanh/plugin.zip) |
+| [Học Lịch Sử](hoclichsu/) | Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hoclichsu/plugin.zip) |
 | [ISO Truyện Dịch](isotls/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/isotls/plugin.zip) |
 | [Kakuyomu Tiểu Thuyết Nhật](kakuyomu/) | Nhật | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kakuyomu/plugin.zip) |
+| [Khoa Học Lịch Sử](khoahoc-lichsu/) | Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/khoahoc-lichsu/plugin.zip) |
 | [Kiếm Hiệp](kiemhiep-net/) | Việt | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kiemhiep-net/plugin.zip) |
 | [Kiếm Hiệp Truyện](kiemhieptruyen/) | Việt | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kiemhieptruyen/plugin.zip) |
 | [KnoxT Truyện Dịch](knoxt/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/knoxt/plugin.zip) |
+| [Lịch Sử Thế Giới](lichsuthegioi/) | Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/lichsuthegioi/plugin.zip) |
+| [Lịch Sử Việt Nam ORG](lichsuvietnam-org/) | Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/lichsuvietnam-org/plugin.zip) |
 | [MCStories Truyện Chữ 18+](mcstories/) **18+** | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/mcstories/plugin.zip) |
+| [Medievalists Lịch Sử Trung Cổ](medievalists/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/medievalists/plugin.zip) |
+| [Military History Matters](military-history-matters/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/military-history-matters/plugin.zip) |
 | [MoboReader Truyện](moboreader/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/moboreader/plugin.zip) |
 | [Mê Truyện Chữ](metruyenchu/) | Việt | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/metruyenchu/plugin.zip) |
 | [Mê Truyện Hot](metruyenhot/) | Việt | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/metruyenhot/plugin.zip) |
 | [Mộng Hoa Lâu (Truyenbiz)](truyenbiz/) | Việt | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/truyenbiz/plugin.zip) |
+| [Nghiên Cứu Lịch Sử](nghiencuulichsu/) | Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nghiencuulichsu/plugin.zip) |
 | [Novel Cave Truyện](novelcave/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/novelcave/plugin.zip) |
 | [Novel Mania Truyện](novelmania/) | Bồ Đào Nha | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/novelmania/plugin.zip) |
 | [NovelBuddy Truyện](novelbuddy/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/novelbuddy/plugin.zip) |
@@ -69,10 +99,14 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Phiêu Thiên Văn Học Truyện Chữ](piaotia/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/piaotia/plugin.zip) |
 | [Quotev Truyện](quotev/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/quotev/plugin.zip) |
 | [ReadNovelFull Truyện](readnovelfull/) | Anh | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/readnovelfull/plugin.zip) |
+| [Roman Empire Lịch Sử La Mã](roman-empire/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/roman-empire/plugin.zip) |
 | [RuLit Truyện](rulit/) | Nga | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/rulit/plugin.zip) |
 | [SexStories Truyện Chữ 18+](sexstories/) **18+** | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sexstories/plugin.zip) |
+| [Spartacus Lịch Sử](spartacus-educational/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/spartacus-educational/plugin.zip) |
 | [StoriesOnline Truyện Chữ 18+](storiesonline/) **18+** | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/storiesonline/plugin.zip) |
 | [Syosetu Tiểu Thuyết Nhật](syosetu/) | Nhật | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/syosetu/plugin.zip) |
+| [TheCollector Lịch Sử](thecollector-lichsu/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/thecollector-lichsu/plugin.zip) |
+| [Theoi Thần Thoại Hy Lạp](theoi/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/theoi/plugin.zip) |
 | [Thiên Thiên Văn Học Truyện Chữ](ttwxw/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ttwxw/plugin.zip) |
 | [Gutenberg Truyện Chữ](gutenberg/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/gutenberg/plugin.zip) |
 | [Thư Viện Truyện](thuvientruyen/) | Việt | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/thuvientruyen/plugin.zip) |
@@ -98,8 +132,14 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Tu Trân Truyện](tutrantruyen/) | Việt | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tutrantruyen/plugin.zip) |
 | [Tôi Đọc Truyện](toidoc/) | Việt | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/toidoc/plugin.zip) |
 | [Tủ Sách H+ Truyện Chữ](tusachiep/) **18+** | Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tusachiep/plugin.zip) |
+| [UNRV Lịch Sử La Mã](unrv/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/unrv/plugin.zip) |
 | [Vân Hiên Các Truyện Chữ](yunxuange/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yunxuange/plugin.zip) |
+| [Warfare History Lịch Sử Quân Sự](warfarehistorynetwork/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/warfarehistorynetwork/plugin.zip) |
+| [Wikipedia History Lịch Sử](en-wikipedia-history/) | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/en-wikipedia-history/plugin.zip) |
+| [Wikipedia Lịch Sử Việt](vi-wikipedia-lichsu/) | Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vi-wikipedia-lichsu/plugin.zip) |
+| [Wikisource Sử Liệu Việt](vi-wikisource-sulieu/) | Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vi-wikisource-sulieu/plugin.zip) |
 | [WoopRead Truyện](woopread/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/woopread/plugin.zip) |
+| [Yêu Lịch Sử](yeulichsu/) | Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yeulichsu/plugin.zip) |
 | [Ái Thư Ba Truyện Chữ](aishu8/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/aishu8/plugin.zip) |
 | [Đắc Kỳ Truyện Chữ](deqitxt/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/deqitxt/plugin.zip) |
 | [Đọc Ngôn Tình](docngontinh/) | Việt | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/docngontinh/plugin.zip) |
@@ -108,13 +148,16 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 </details>
 
 <details>
-<summary><strong>Truyện chữ Trung Quốc (35)</strong></summary>
+<summary><strong>Truyện chữ Trung Quốc (48)</strong></summary>
 
 | Extension | Tiếng | Phiên bản | Tải |
 |---|---|---:|---|
 | [22MT Truyện Trung](22mt/) | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/22mt/plugin.zip) |
 | [51 Trung Hoa Truyện Chữ](51zhonghua/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/51zhonghua/plugin.zip) |
 | [69 Tiểu Thuyết](69story/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/69story/plugin.zip) |
+| [[APP] Khởi Điểm Độc Thư Tiểu Thuyết](app-qidian/) | Trung | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-qidian/plugin.zip) |
+| [[APP] QQ Duyệt Độc Tiểu Thuyết](app-qqreader/) | Trung | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-qqreader/plugin.zip) |
+| [[APP] Tấn Giang Tiểu Thuyết](app-jinjiang/) | Trung | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-jinjiang/plugin.zip) |
 | [AAHHSS Truyện Trung](aahhss/) **18+** | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/aahhss/plugin.zip) |
 | [BMPB Tiểu Thuyết Trung](bmpb/) **18+** | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bmpb/plugin.zip) |
 | [Book18 Truyện Trung](book18/) **18+** | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/book18/plugin.zip) |
@@ -123,6 +166,8 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Bút Thú Các ZZ Truyện Chữ](biqugezz/) | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/biqugezz/plugin.zip) |
 | [Cấm Kỵ Thư Ốc Truyện Chữ](cool18/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/cool18/plugin.zip) |
 | [Cấm Mạn Thiên Đường Truyện Chữ](18mh-novel/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/18mh-novel/plugin.zip) |
+| [Cố Cung Bác Vật Viện Lịch Sử](dpm-lichsu/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dpm-lichsu/plugin.zip) |
+| [Cổ Văn Đảo Lịch Sử](gushiwen/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/gushiwen/plugin.zip) |
 | [Douyin Tiểu Thuyết](douyinxs/) | Trung | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/douyinxs/plugin.zip) |
 | [ESJ Zone Tiểu Thuyết Trung](esjzone/) **18+** | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/esjzone/plugin.zip) |
 | [Gaypad Tiểu Thuyết Trung](gaypad/) **18+** | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/gaypad/plugin.zip) |
@@ -133,12 +178,17 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [LWXS Truyện Trung](lwxs/) | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/lwxs/plugin.zip) |
 | [Nhiên Văn Truyện Chữ](ranwen/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ranwen/plugin.zip) |
 | [Phi Lô Truyện Chữ](faloo/) | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/faloo/plugin.zip) |
+| [Phượng Hoàng Lịch Sử](ifeng-lichsu/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ifeng-lichsu/plugin.zip) |
 | [Phẩm Thư Võng Truyện Chữ](pinshu-ertiga/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pinshu-ertiga/plugin.zip) |
+| [Quốc Gia Bác Vật Quán Lịch Sử](chnmuseum/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chnmuseum/plugin.zip) |
+| [Quốc Học Mộng Lịch Sử](guoxuemeng/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/guoxuemeng/plugin.zip) |
 | [RouRouWu Truyện Trung](rourouwu/) | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/rourouwu/plugin.zip) |
 | [Sinodan Truyện Trung](sinodan/) **18+** | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sinodan/plugin.zip) |
+| [Sơn Hà Tuế Thì Lịch Sử TQ](shanhesuishi/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/shanhesuishi/plugin.zip) |
 | [Tháp Độc Truyện Chữ](tadu/) | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tadu/plugin.zip) |
 | [Tiêu Tương Thư Viện Truyện Chữ](xxsy/) | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xxsy/plugin.zip) |
 | [Toàn Bản Tiểu Thuyết XS](quanben-xiaoshuo/) | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/quanben-xiaoshuo/plugin.zip) |
+| [Trung Hoa Điển Tàng Lịch Sử](diancang-lichsu/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/diancang-lichsu/plugin.zip) |
 | [Trung Văn Tiểu Thuyết 51USZ](51usz/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/51usz/plugin.zip) |
 | [Tân Toàn Bản Truyện Chữ](xqb5/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xqb5/plugin.zip) |
 | [Tả Biên Văn Học Truyện Chữ](zbwx/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/zbwx/plugin.zip) |
@@ -146,16 +196,22 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Tịch Mịch Thư Ốc Truyện Chữ](php-help/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/php-help/plugin.zip) |
 | [VV Bút Thú Các Truyện Chữ](vvbiquge/) | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vvbiquge/plugin.zip) |
 | [UAA Truyện Chữ](uaa-novel/) **18+** | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/uaa-novel/plugin.zip) |
+| [Wikipedia Lịch Sử TQ](zh-wikipedia-lichsu/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/zh-wikipedia-lichsu/plugin.zip) |
+| [Wikisource Sử Thư TQ](zh-wikisource-shishu/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/zh-wikisource-shishu/plugin.zip) |
+| [Xã Hội Khoa Học Lịch Sử Học](cssn-lichsu/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/cssn-lichsu/plugin.zip) |
 | [Đấu Phá Tiểu Thuyết Võng](doupoyandi/) | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/doupoyandi/plugin.zip) |
 
 </details>
 
 <details>
-<summary><strong>Truyện tranh (64)</strong></summary>
+<summary><strong>Truyện tranh (67)</strong></summary>
 
 | Extension | Tiếng | Phiên bản | Tải |
 |---|---|---:|---|
 | [3Hentai Truyện Tranh 18+](3hentai/) **18+** | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/3hentai/plugin.zip) |
+| [[APP] Lezhin Truyện Tranh](app-lezhin/) **18+** | Anh | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-lezhin/plugin.zip) |
+| [[APP] Toomics Truyện Tranh](app-toomics/) **18+** | Anh | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-toomics/plugin.zip) |
+| [[APP] Đằng Tấn Động Mạn Truyện Tranh](app-tencentac/) | Trung | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-tencentac/plugin.zip) |
 | [Cartoon18 Truyện Tranh](cartoon18/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/cartoon18/plugin.zip) |
 | [Doujins Truyện Tranh 18+](doujins/) **18+** | Anh | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/doujins/plugin.zip) |
 | [Drake Truyện Tranh](drakecomic/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/drakecomic/plugin.zip) |
@@ -223,7 +279,7 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 </details>
 
 <details>
-<summary><strong>Video (97)</strong></summary>
+<summary><strong>Video (103)</strong></summary>
 
 | Extension | Tiếng | Phiên bản | Tải |
 |---|---|---:|---|
@@ -234,10 +290,16 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [85PO Video](85ro/) **18+** | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/85ro/plugin.zip) |
 | [91 Ma Đậu Video](91md/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/91md/plugin.zip) |
 | [91 Nhiệt Bạo Video](resao/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/resao/plugin.zip) |
+| [91crdj Video](91crdj/) **18+** | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/91crdj/plugin.zip) |
 | [91dj1 Video](91dj1/) **18+** | Trung | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/91dj1/plugin.zip) |
-| [91crdj Video](91crdj/) **18+** | Trung | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/91crdj/plugin.zip) |
 | [91Porn Video](v91porn/) **18+** | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/v91porn/plugin.zip) |
 | [99VV99 Video](99vv99/) **18+** | Trung | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/99vv99/plugin.zip) |
+| [[APP] AcFun Video](app-acfun/) | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-acfun/plugin.zip) |
+| [[APP] Bilibili Video](app-bilibili/) | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-bilibili/plugin.zip) |
+| [[APP] CHZZK Video](app-chzzk/) | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-chzzk/plugin.zip) |
+| [[APP] Hà Mã Kịch Trường Video](app-hema/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-hema/plugin.zip) |
+| [[APP] Odysee Video](app-odysee/) | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-odysee/plugin.zip) |
+| [[APP] Pluto TV Phim](app-pluto-tv/) | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-pluto-tv/plugin.zip) |
 | [A-SEX-TV](asextv/) **18+** | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/asextv/plugin.zip) |
 | [Aki Anime](akianime/) | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/akianime/plugin.zip) |
 | [Anime TV Việt](animetvn/) | Việt | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/animetvn/plugin.zip) |
@@ -265,7 +327,7 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [HydraHD Phim](hydrahd/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hydrahd/plugin.zip) |
 | [Hảo Phiến Nghiêm Tuyển Video](haopian/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/haopian/plugin.zip) |
 | [Hắc Liệu Video](hl365/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hl365/plugin.zip) |
-| [Hồng Quả Đoản Kịch Video](hongguo/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hongguo/plugin.zip) |
+| [Hồng Quả Đoản Kịch Video](hongguo/) | Trung | 8 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hongguo/plugin.zip) |
 | [KanAV Trung Văn](kanav/) **18+** | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kanav/plugin.zip) |
 | [Archive.org Video](archive-org-video/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/archive-org-video/plugin.zip) |
 | [Khán Phiến Cuồng Nhân Video](kpkuang/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kpkuang/plugin.zip) |

@@ -1,0 +1,1 @@
+function execute(){return Response.success([{title:"Romance",input:"/genre/romance",script:"search.js"},{title:"Billionaire",input:"/genre/billionaire",script:"search.js"},{title:"Fantasy",input:"/genre/fantasy",script:"search.js"},{title:"Mafia",input:"/genre/mafia",script:"search.js"}]);}

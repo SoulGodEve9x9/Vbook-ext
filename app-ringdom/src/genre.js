@@ -1,0 +1,1 @@
+function execute(){return Response.success([{title:"Category 1",input:"/search/rstack?category=1",script:"search.js"},{title:"All",input:"/search/rstack?category=-1&sortBy=4",script:"search.js"}]);}

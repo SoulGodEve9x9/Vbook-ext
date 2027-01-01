@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "name": "[APP] Hà Mã Kịch Trường Video",
+    "author": "Nahona",
+    "version": 3,
+    "source": "https://www.kuaikaw.cn",
+    "description": "河马剧场 (app com.dz.hmjc) - phim ngắn; guest xem tập free, dán cookie/token VIP chính chủ để hiện tập hội viên",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?kuaikaw\\.cn/drama/\\d+/?(\\?.*)?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "support_url": "https://www.kuaikaw.cn/",
+    "COOKIE": {
+      "title": "Cookie Hà Mã (tuỳ chọn)",
+      "subtitle": "Web không có trang login; dán Cookie từ phiên đăng nhập tài khoản VIP của bạn. Để trống = guest chỉ xem tập free.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "TOKEN": {
+      "title": "Token/tmpid Hà Mã (tuỳ chọn)",
+      "subtitle": "Token phiên đăng nhập app của bạn nếu lấy được; gửi kèm header tmpid/Authorization. Để trống nếu chỉ dùng Cookie.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "auth_debug": {
+      "name": "Kiểm tra đăng nhập Hà Mã (debug)",
+      "description": "In trạng thái cấu hình cookie/token và số tập free/VIP server trả. Không in cookie/token.",
+      "script": "debug.js"
+    }
+  }
+}

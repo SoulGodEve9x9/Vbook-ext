@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Wikisource Sử Thư TQ",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://zh.wikisource.org",
+    "description": "Đọc sử thư gốc Trung Quốc: Sử Ký, Tư Trị Thông Giám, Hán Thư trên Wikisource (维基文库)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?zh\\.wikisource\\.org/wiki/.+",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://zh.wikisource.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

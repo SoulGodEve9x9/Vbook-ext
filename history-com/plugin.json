@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "HISTORY Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.history.com",
+    "description": "Đọc bài lịch sử thế giới, cổ đại, chiến tranh, nhân vật trên HISTORY",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?history\\.com/articles/[^/]+$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.history.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

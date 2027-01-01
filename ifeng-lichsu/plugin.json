@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Phượng Hoàng Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://history.ifeng.com",
+    "description": "Đọc bài lịch sử Trung Quốc và thế giới trên Phượng Hoàng Võng Lịch Sử (凤凰网历史)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?history\\.ifeng\\.com/c/[A-Za-z0-9]+$",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://history.ifeng.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Ducksters Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.ducksters.com/history/",
+    "description": "Đọc lịch sử thế giới và Mỹ dễ hiểu: cổ đại, Trung Quốc, Hy Lạp, trung cổ trên Ducksters",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?ducksters\\.com/history/[^/]+(/[^/]+)?\\.php$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.ducksters.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

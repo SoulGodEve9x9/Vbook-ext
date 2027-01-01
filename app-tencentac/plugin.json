@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "name": "[APP] Đằng Tấn Động Mạn Truyện Tranh",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://m.ac.qq.com",
+    "description": "Đọc Tencent Dongman: guest đọc chương free; đăng nhập tài khoản chính chủ (trang hỗ trợ hoặc dán Cookie) để đọc chương trả phí đã mua/VIP",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?m\\.ac\\.qq\\.com/comic/index/id/\\d+/?$",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "support_url": "https://ac.qq.com/login.shtml?redir=https%3A%2F%2Fac.qq.com%2FHome",
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://m.ac.qq.com",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie Tencent Dongman (tuỳ chọn — để trống đọc free)",
+      "subtitle": "Đăng nhập ở trang hỗ trợ (ac.qq.com, QQ/WeChat) trong trình duyệt vBook để extension tự lấy phiên, hoặc dán Cookie .qq.com của bạn (uin, skey, p_skey). Chương trả phí chỉ mở khi tài khoản đã mua/có VIP.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "auth_debug": {
+      "name": "Kiểm tra đăng nhập Tencent Dongman (debug)",
+      "description": "In trạng thái đăng nhập (nguồn phiên, tên cookie, kết quả kiểm tra). Không in cookie/token/mật khẩu.",
+      "script": "debug.js"
+    }
+  }
+}

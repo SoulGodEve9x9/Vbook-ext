@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "name": "[APP] Bilibili Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.bilibili.com",
+    "description": "Bilibili: guest xem video/bangumi free; đăng nhập tài khoản chính chủ (trang hỗ trợ hoặc dán Cookie SESSDATA) để xem tập Đại hội viên",
+    "locale": "vi",
+    "regexp": "(https?://)?(www\\.)?bilibili\\.com/(video/BV[0-9A-Za-z]+|bangumi/play/ss\\d+)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "support_url": "https://passport.bilibili.com/login",
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.bilibili.com",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie Bilibili (tuỳ chọn — để trống xem free)",
+      "subtitle": "Đăng nhập ở trang hỗ trợ (passport.bilibili.com/login) trong trình duyệt vBook để extension tự lấy phiên, hoặc dán Cookie .bilibili.com của bạn (SESSDATA, bili_jct, DedeUserID; dán riêng giá trị SESSDATA cũng được). Tập hội viên chỉ mở khi tài khoản có Đại hội viên.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "auth_debug": {
+      "name": "Kiểm tra đăng nhập Bilibili (debug)",
+      "description": "In trạng thái đăng nhập (nguồn phiên, tên cookie, kết quả kiểm tra). Không in cookie/token/mật khẩu.",
+      "script": "debug.js"
+    }
+  }
+}

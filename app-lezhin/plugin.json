@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "name": "[APP] Lezhin Truyện Tranh",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.lezhinus.com",
+    "description": "Lezhin Comics; guest chỉ tập miễn phí/freed, đăng nhập tài khoản chính chủ (email/mật khẩu, Cookie phiên hoặc accessToken) để đọc tập coin đã mua",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?lezhinus\\.com/en/comic/[^/]+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "support_url": "https://www.lezhinus.com/en/login",
+    "EMAIL": {
+      "title": "Email Lezhin (tài khoản của bạn)",
+      "subtitle": "Để trống nếu dùng Cookie/accessToken bên dưới",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "PASSWORD": {
+      "title": "Mật khẩu Lezhin",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie phiên Lezhin (dán tay)",
+      "subtitle": "Đăng nhập ở trang support_url rồi dán toàn bộ cookie phiên; dùng để refresh accessToken và mở trang tập đã mua",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "TOKEN": {
+      "title": "accessToken Lezhin (dán tay)",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "debug_login": {
+      "name": "Kiểm tra đăng nhập Lezhin (debug)",
+      "description": "Báo trạng thái cấu hình và accessToken (còn hạn hay không). Không in token/mật khẩu/cookie.",
+      "script": "debug.js"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Medievalists Lịch Sử Trung Cổ",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.medievalists.net",
+    "description": "Đọc bài lịch sử trung cổ, hiệp sĩ, văn minh châu Âu trên Medievalists.net",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?medievalists\\.net/\\d{4}/\\d{2}/[^/]+/$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.medievalists.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

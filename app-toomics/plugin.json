@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "name": "[APP] Toomics Truyện Tranh",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://global.toomics.com/en",
+    "description": "Toomics; guest chỉ tập miễn phí, đăng nhập tài khoản chính chủ (email/mật khẩu hoặc Cookie phiên) để đọc tập VIP/coin đã mua",
+    "locale": "en",
+    "regexp": "(https?://)?global\\.toomics\\.com/en/webtoon/episode/toon/\\d+/?(\\?.*)?",
+    "type": "comic",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "support_url": "https://global.toomics.com/en",
+    "EMAIL": {
+      "title": "Email Toomics (tài khoản của bạn)",
+      "subtitle": "Để trống nếu dùng Cookie phiên bên dưới",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "PASSWORD": {
+      "title": "Mật khẩu Toomics",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie phiên Toomics (dán tay)",
+      "subtitle": "Bấm Sign in ở trang support_url, đăng nhập rồi dán toàn bộ cookie phiên GTOOMICS*",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "debug_login": {
+      "name": "Kiểm tra đăng nhập Toomics (debug)",
+      "description": "Báo trạng thái cấu hình và phiên đăng nhập. Không in cookie/mật khẩu.",
+      "script": "debug.js"
+    }
+  }
+}

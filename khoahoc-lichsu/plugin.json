@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Khoa Học Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://khoahoc.tv/lich-su",
+    "description": "Đọc bài lịch sử, nhân vật, khảo cổ trên KhoaHoc.tv",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?khoahoc\\.tv/[^/]+-\\d+$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://khoahoc.tv",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

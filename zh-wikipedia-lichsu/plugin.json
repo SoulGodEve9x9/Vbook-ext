@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Wikipedia Lịch Sử TQ",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://zh.wikipedia.org",
+    "description": "Đọc lịch sử Trung Quốc, triều đại, nhân vật, chiến tranh trên Wikipedia tiếng Trung (维基百科)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?zh\\.wikipedia\\.org/wiki/.+",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://zh.wikipedia.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

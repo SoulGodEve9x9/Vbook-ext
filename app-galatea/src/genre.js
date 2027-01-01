@@ -1,0 +1,1 @@
+function execute(){return Response.success([{title:"Mafia",input:"/en/browse/mafia-298",script:"search.js"},{title:"Dark Romance",input:"/en/browse/dark-romance-291",script:"search.js"},{title:"Paranormal",input:"/en/browse/paranormal-fantasy-242",script:"search.js"}]);}

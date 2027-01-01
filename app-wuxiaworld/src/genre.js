@@ -1,0 +1,1 @@
+function execute(){return Response.success([{title:"Fantasy",input:"/novels/?genre=Fantasy",script:"search.js"},{title:"Action",input:"/novels/?genre=Action",script:"search.js"},{title:"Xuanhuan",input:"/novels/?genre=Xuanhuan",script:"search.js"},{title:"Comedy",input:"/novels/?genre=Comedy",script:"search.js"}]);}

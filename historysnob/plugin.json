@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "HistorySnob Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.historysnob.com",
+    "description": "Đọc nhân vật lịch sử, chiến tranh, thời kỳ, địa danh trên HistorySnob",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?historysnob\\.com/(historical-figures|war-and-historical-events|eras|places)/[^/]+$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.historysnob.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

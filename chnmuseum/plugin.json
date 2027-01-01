@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Quốc Gia Bác Vật Quán Lịch Sử",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.chnmuseum.cn",
+    "description": "Đọc triển lãm, cổ vật, lịch sử Trung Quốc trên Trung Quốc Quốc Gia Bác Vật Quán (中国国家博物馆)",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?chnmuseum\\.cn/zl/[^/]+(/[^/]+)*/\\d+/t\\d+_\\d+\\.shtml$",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.chnmuseum.cn",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "Chinese History Saga Lịch Sử TQ",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://mandatesaga.com",
+    "description": "Đọc lịch sử Trung Quốc dạng truyện theo mùa: triều đại, nhân vật, chiến tranh trên The Chinese History Saga",
+    "locale": "en",
+    "regexp": "(https?://)?(www\\.)?mandatesaga\\.com/(people|dynasties|wars|series|questions|topics)/[^/]+$",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://mandatesaga.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

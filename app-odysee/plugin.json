@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "name": "[APP] Odysee Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://odysee.com",
+    "description": "Odysee app (io.odysee.app) - video free guest; dán auth_token/cookie chính chủ cho membership/nội dung trả phí",
+    "locale": "vi",
+    "regexp": "(https?://)?odysee\\.com/[^/:]+:[0-9a-f]{40}",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "support_url": "https://odysee.com/$/signin",
+    "AUTH_TOKEN": {
+      "title": "Auth token Odysee (tuỳ chọn)",
+      "subtitle": "auth_token từ phiên đăng nhập của bạn, gửi header X-Lbry-Auth-Token. Để trống = guest.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie Odysee (tuỳ chọn)",
+      "subtitle": "Dán Cookie odysee.com từ phiên đăng nhập của bạn nếu không dùng auth_token.",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://odysee.com",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "auth_debug": {
+      "name": "Kiểm tra đăng nhập Odysee (debug)",
+      "description": "In trạng thái cấu hình auth_token/cookie và probe RPC. Không in token/cookie.",
+      "script": "debug.js"
+    }
+  }
+}

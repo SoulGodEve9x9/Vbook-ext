@@ -212,7 +212,7 @@
     {
       "name": "91crdj Video",
       "author": "Nahona",
-      "version": 6,
+      "version": 7,
       "source": "https://91crdjai.com",
       "description": "91成人短剧 - phim/video Trung Quốc miễn phí",
       "type": "video",
@@ -355,6 +355,42 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/aljazeera/icon.png"
     },
     {
+      "name": "All That Is Interesting Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://allthatsinteresting.com/tag/history",
+      "description": "Đọc bài và ảnh lịch sử thế giới trên All That’s Interesting",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/allthatsinteresting-lichsu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/allthatsinteresting-lichsu/icon.png"
+    },
+    {
+      "name": "Ancient Origins Lịch Sử Cổ Đại",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.ancient-origins.net",
+      "description": "Đọc khảo cổ, văn minh cổ đại, bí ẩn lịch sử trên Ancient Origins",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ancient-origins/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ancient-origins/icon.png"
+    },
+    {
+      "name": "Ancient History Lists Cổ Đại",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.ancienthistorylists.com",
+      "description": "Đọc danh sách nhân vật, văn minh cổ đại: Trung Quốc, Hy Lạp, La Mã, Ai Cập trên Ancient History Lists",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ancienthistorylists/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ancienthistorylists/icon.png"
+    },
+    {
       "name": "Anime TV Việt",
       "author": "Nahona",
       "version": 5,
@@ -391,6 +427,246 @@
       "nsfw": true,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ao3-explicit/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ao3-explicit/icon.png"
+    },
+    {
+      "name": "[APP] AcFun Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.acfun.cn",
+      "description": "AcFun app (tv.acfundanmaku.video) - video free guest; dán cookie chính chủ để xem nội dung yêu cầu đăng nhập",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-acfun/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-acfun/icon.png"
+    },
+    {
+      "name": "[APP] Bilibili Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.bilibili.com",
+      "description": "Bilibili: guest xem video/bangumi free; đăng nhập tài khoản chính chủ (trang hỗ trợ hoặc dán Cookie SESSDATA) để xem tập Đại hội viên",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-bilibili/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-bilibili/icon.png"
+    },
+    {
+      "name": "[APP] BravoNovel Truyện Chữ",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.bravonovel.com",
+      "description": "Đọc truyện BravoNovel: guest đọc chương free; dán Cookie tài khoản chính chủ để đọc chương coin/Pearls đã mua",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-bravonovel/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-bravonovel/icon.png"
+    },
+    {
+      "name": "[APP] Buenovela Truyện Chữ",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.buenovela.com",
+      "description": "Đọc truyện chữ tiếng Tây Ban Nha trên Buenovela; guest đọc chương free, đăng nhập tài khoản chính chủ (email/mật khẩu hoặc Cookie TOKEN) để đọc chương coin đã mua",
+      "type": "novel",
+      "locale": "es",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-buenovela/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-buenovela/icon.png"
+    },
+    {
+      "name": "[APP] CHZZK Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://chzzk.naver.com",
+      "description": "CHZZK app (com.navercorp.game.android.community) - live free guest; dán cookie Naver chính chủ cho live 19+/hội viên",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-chzzk/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-chzzk/icon.png"
+    },
+    {
+      "name": "[APP] Dreame Truyện Chữ",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.dreame.com",
+      "description": "Đọc truyện Dreame: guest đọc chương free; đăng nhập tài khoản chính chủ (email/mật khẩu hoặc Cookie u/s) để đọc chương coin đã mua",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-dreame/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-dreame/icon.png"
+    },
+    {
+      "name": "[APP] Galatea Truyện Chữ",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://galatea.com",
+      "description": "Đọc truyện Galatea: guest đọc chương free đầu; dán Cookie tài khoản chính chủ để hiện toàn bộ mục lục và đọc chương subscription/points đã mở",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-galatea/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-galatea/icon.png"
+    },
+    {
+      "name": "[APP] Hà Mã Kịch Trường Video",
+      "author": "Nahona",
+      "version": 3,
+      "source": "https://www.kuaikaw.cn",
+      "description": "河马剧场 (app com.dz.hmjc) - phim ngắn; guest xem tập free, dán cookie/token VIP chính chủ để hiện tập hội viên",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-hema/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-hema/icon.png"
+    },
+    {
+      "name": "[APP] Hinovel Truyện Chữ",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.hinovel.com",
+      "description": "Đọc truyện chữ trên Hinovel; guest đọc chương free, đăng nhập tài khoản chính chủ (Cookie access_token sau khi login Google/Facebook trên web) để đọc chương coin đã mua",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-hinovel/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-hinovel/icon.png"
+    },
+    {
+      "name": "[APP] Inkitt Truyện Chữ",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.inkitt.com",
+      "description": "Đọc truyện chữ trên Inkitt; guest đọc preview chương đầu, đăng nhập tài khoản chính chủ (email/mật khẩu tài khoản có sẵn hoặc secret_token) để đọc chương đã mở",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-inkitt/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-inkitt/icon.png"
+    },
+    {
+      "name": "[APP] Tấn Giang Tiểu Thuyết",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://m.jjwxc.net",
+      "description": "Đọc Tấn Giang: guest đọc chương free; đăng nhập tài khoản chính chủ (trang hỗ trợ hoặc dán Cookie) để đọc chương VIP đã mua",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-jinjiang/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-jinjiang/icon.png"
+    },
+    {
+      "name": "[APP] Lezhin Truyện Tranh",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.lezhinus.com",
+      "description": "Lezhin Comics; guest chỉ tập miễn phí/freed, đăng nhập tài khoản chính chủ (email/mật khẩu, Cookie phiên hoặc accessToken) để đọc tập coin đã mua",
+      "type": "comic",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-lezhin/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-lezhin/icon.png"
+    },
+    {
+      "name": "[APP] Odysee Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://odysee.com",
+      "description": "Odysee app (io.odysee.app) - video free guest; dán auth_token/cookie chính chủ cho membership/nội dung trả phí",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-odysee/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-odysee/icon.png"
+    },
+    {
+      "name": "[APP] Pluto TV Phim",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://pluto.tv",
+      "description": "Pluto TV app (tv.pluto.android) - phim free guest có quảng cáo, không VIP; đăng nhập tài khoản tuỳ chọn",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-pluto-tv/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-pluto-tv/icon.png"
+    },
+    {
+      "name": "[APP] Khởi Điểm Độc Thư Tiểu Thuyết",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://m.qidian.com",
+      "description": "Đọc Khởi Điểm: guest đọc chương free; đăng nhập tài khoản chính chủ (trang hỗ trợ hoặc dán Cookie) để đọc chương VIP đã mua",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-qidian/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-qidian/icon.png"
+    },
+    {
+      "name": "[APP] QQ Duyệt Độc Tiểu Thuyết",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://book.qq.com",
+      "description": "Đọc QQ阅读: guest đọc chương free; đăng nhập tài khoản chính chủ (trang hỗ trợ hoặc dán Cookie) để đọc chương hội viên/đã mua",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-qqreader/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-qqreader/icon.png"
+    },
+    {
+      "name": "[APP] Ringdom Truyện Chữ",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.ringdomstory.com",
+      "description": "Đọc truyện Ringdom: guest đọc chương free; đăng nhập tài khoản chính chủ (email/mật khẩu hoặc Cookie u/s) để đọc chương coin đã mua",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-ringdom/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-ringdom/icon.png"
+    },
+    {
+      "name": "[APP] Đằng Tấn Động Mạn Truyện Tranh",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://m.ac.qq.com",
+      "description": "Đọc Tencent Dongman: guest đọc chương free; đăng nhập tài khoản chính chủ (trang hỗ trợ hoặc dán Cookie) để đọc chương trả phí đã mua/VIP",
+      "type": "comic",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-tencentac/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-tencentac/icon.png"
+    },
+    {
+      "name": "[APP] Toomics Truyện Tranh",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://global.toomics.com/en",
+      "description": "Toomics; guest chỉ tập miễn phí, đăng nhập tài khoản chính chủ (email/mật khẩu hoặc Cookie phiên) để đọc tập VIP/coin đã mua",
+      "type": "comic",
+      "locale": "en",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-toomics/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-toomics/icon.png"
+    },
+    {
+      "name": "[APP] Wuxiaworld Truyện Chữ",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.wuxiaworld.com",
+      "description": "Đọc truyện Wuxiaworld: guest đọc chương free; đăng nhập tài khoản chính chủ (email/mật khẩu hoặc Cookie) để hiện chương advance và đọc chương karma/advance đã mở",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-wuxiaworld/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/app-wuxiaworld/icon.png"
     },
     {
       "name": "Apple Podcast",
@@ -463,6 +739,18 @@
       "nsfw": true,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/asmrone/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/asmrone/icon.png"
+    },
+    {
+      "name": "Battlefields Lịch Sử Chiến Tranh",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.battlefields.org",
+      "description": "Đọc lịch sử chiến tranh Mỹ: Cách mạng, Nội chiến, trận đánh, nhân vật trên American Battlefield Trust",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/battlefields/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/battlefields/icon.png"
     },
     {
       "name": "BBC Tin Tức",
@@ -699,6 +987,42 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chatgpt-translate-fast/icon.png"
     },
     {
+      "name": "Chinese History Timeline Lịch Sử TQ",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://chinahistorytimeline.com/en",
+      "description": "Đọc lịch sử Trung Quốc theo triều đại, nhân vật, chiến tranh trên Chinese History Timeline",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chinahistorytimeline/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chinahistorytimeline/icon.png"
+    },
+    {
+      "name": "Chinese Stories Lịch Sử TQ",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.chinesestories.net",
+      "description": "Đọc truyện nhân vật lịch sử Trung Quốc: hoàng đế, tướng quân, tư tưởng gia trên Chinese Stories",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chinesestories/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chinesestories/icon.png"
+    },
+    {
+      "name": "Quốc Gia Bác Vật Quán Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.chnmuseum.cn",
+      "description": "Đọc triển lãm, cổ vật, lịch sử Trung Quốc trên Trung Quốc Quốc Gia Bác Vật Quán (中国国家博物馆)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chnmuseum/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chnmuseum/icon.png"
+    },
+    {
       "name": "Sở Môn Ảnh Thị Video",
       "author": "Nahona",
       "version": 7,
@@ -832,6 +1156,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/csmanhua/icon.png"
     },
     {
+      "name": "Xã Hội Khoa Học Lịch Sử Học",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.cssn.cn/lsx/",
+      "description": "Đọc nghiên cứu lịch sử học Trung Quốc trên Trung Quốc Xã Hội Khoa Học Võng (中国社会科学网)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/cssn-lichsu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/cssn-lichsu/icon.png"
+    },
+    {
       "name": "Dâm Cô Nương Truyện Tranh",
       "author": "Nahona",
       "version": 1,
@@ -890,6 +1226,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/deqitxt/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/deqitxt/icon.png"
+    },
+    {
+      "name": "Trung Hoa Điển Tàng Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.diancang.xyz/lishizhuanji/",
+      "description": "Đọc sách lịch sử truyền ký Trung Quốc theo chương trên Trung Hoa Điển Tàng (中华典藏)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/diancang-lichsu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/diancang-lichsu/icon.png"
     },
     {
       "name": "Diễn Đàn Elastic",
@@ -1002,6 +1350,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/douyinxs/icon.png"
     },
     {
+      "name": "Cố Cung Bác Vật Viện Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.dpm.org.cn",
+      "description": "Đọc học thuật, lịch sử Cố Cung, triều Minh Thanh trên Cố Cung Bác Vật Viện (故宫博物院)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dpm-lichsu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dpm-lichsu/icon.png"
+    },
+    {
       "name": "Drake Truyện Tranh",
       "author": "Nahona",
       "version": 5,
@@ -1053,6 +1413,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dramacool-sr/icon.png"
     },
     {
+      "name": "Ducksters Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.ducksters.com/history/",
+      "description": "Đọc lịch sử thế giới và Mỹ dễ hiểu: cổ đại, Trung Quốc, Hy Lạp, trung cổ trên Ducksters",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ducksters-lichsu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ducksters-lichsu/icon.png"
+    },
+    {
       "name": "DW Tiếng Anh",
       "author": "Nahona",
       "version": 4,
@@ -1063,6 +1435,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dw-en/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dw-en/icon.png"
+    },
+    {
+      "name": "Wikipedia History Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://en.wikipedia.org",
+      "description": "Đọc lịch sử thế giới, cổ đại, đế quốc, chiến tranh trên Wikipedia tiếng Anh",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/en-wikipedia-history/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/en-wikipedia-history/icon.png"
     },
     {
       "name": "ESJ Zone Tiểu Thuyết Trung",
@@ -1331,6 +1715,30 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/gravitytales/icon.png"
     },
     {
+      "name": "Quốc Học Mộng Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.guoxuemeng.com",
+      "description": "Đọc sử thư Trung Quốc nguyên văn: Sử Ký, Tư Trị Thông Giám, Tam Quốc Chí, Hán Thư trên Quốc Học Mộng (国学梦)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/guoxuemeng/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/guoxuemeng/icon.png"
+    },
+    {
+      "name": "Cổ Văn Đảo Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.gushiwen.cn",
+      "description": "Đọc cổ văn, sử thư Trung Quốc trên Cổ Văn Đảo (古文岛, nguyên Cổ Thi Văn Võng)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/gushiwen/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/gushiwen/icon.png"
+    },
+    {
       "name": "Gutenberg Truyện Chữ",
       "author": "Nahona",
       "version": 5,
@@ -1502,6 +1910,90 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hh3d-top/icon.png"
     },
     {
+      "name": "Historic UK Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.historic-uk.com/HistoryUK/",
+      "description": "Đọc lịch sử Anh, Scotland, Wales, nhân vật và văn hóa trên Historic UK",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historic-uk/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historic-uk/icon.png"
+    },
+    {
+      "name": "HISTORY Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.history.com",
+      "description": "Đọc bài lịch sử thế giới, cổ đại, chiến tranh, nhân vật trên HISTORY",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/history-com/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/history-com/icon.png"
+    },
+    {
+      "name": "HistoryExtra Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.historyextra.com",
+      "description": "Đọc bài lịch sử theo thời kỳ: Tudor, trung cổ, Victoria trên HistoryExtra (bài miễn phí)",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historyextra/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historyextra/icon.png"
+    },
+    {
+      "name": "History Hit Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.historyhit.com",
+      "description": "Đọc bài lịch sử thế giới, khám phá, nhân vật trên History Hit",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historyhit/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historyhit/icon.png"
+    },
+    {
+      "name": "HistoryNet Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://historynet.com",
+      "description": "Đọc bài lịch sử quân sự, chiến tranh, nhân vật trên HistoryNet",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historynet/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historynet/icon.png"
+    },
+    {
+      "name": "History Place Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.historyplace.com",
+      "description": "Đọc diễn văn lịch sử, chiến tranh, nhân vật trên The History Place",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historyplace/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historyplace/icon.png"
+    },
+    {
+      "name": "HistorySnob Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.historysnob.com",
+      "description": "Đọc nhân vật lịch sử, chiến tranh, thời kỳ, địa danh trên HistorySnob",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historysnob/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/historysnob/icon.png"
+    },
+    {
       "name": "HiveToons Truyện Tranh",
       "author": "Nahona",
       "version": 5,
@@ -1550,9 +2042,21 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hnwww/icon.png"
     },
     {
+      "name": "Học Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://hoclichsu.com",
+      "description": "Đọc nhân vật và sự kiện lịch sử Việt Nam trên Học Lịch Sử",
+      "type": "novel",
+      "locale": "vi_VN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hoclichsu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hoclichsu/icon.png"
+    },
+    {
       "name": "Hồng Quả Đoản Kịch Video",
       "author": "Nahona",
-      "version": 7,
+      "version": 8,
       "source": "https://hongguoduanju.com",
       "description": "红果短剧 - phim/video Trung Quốc miễn phí",
       "type": "video",
@@ -1585,6 +2089,18 @@
       "format": "series",
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hydrahd/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hydrahd/icon.png"
+    },
+    {
+      "name": "Phượng Hoàng Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://history.ifeng.com",
+      "description": "Đọc bài lịch sử Trung Quốc và thế giới trên Phượng Hoàng Võng Lịch Sử (凤凰网历史)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ifeng-lichsu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ifeng-lichsu/icon.png"
     },
     {
       "name": "ILoveManga Truyện Tranh",
@@ -1717,6 +2233,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kenhtruyenma/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kenhtruyenma/icon.png"
+    },
+    {
+      "name": "Khoa Học Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://khoahoc.tv/lich-su",
+      "description": "Đọc bài lịch sử, nhân vật, khảo cổ trên KhoaHoc.tv",
+      "type": "novel",
+      "locale": "vi_VN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/khoahoc-lichsu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/khoahoc-lichsu/icon.png"
     },
     {
       "name": "Kiếm Hiệp",
@@ -1881,6 +2409,30 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/librivox/icon.png"
     },
     {
+      "name": "Lịch Sử Thế Giới",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://lichsuthegioi.com",
+      "description": "Đọc bách khoa lịch sử Việt Nam và thế giới: nhân vật, văn minh cổ đại, chiến tranh trên LichSuTheGioi",
+      "type": "novel",
+      "locale": "vi_VN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/lichsuthegioi/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/lichsuthegioi/icon.png"
+    },
+    {
+      "name": "Lịch Sử Việt Nam ORG",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://lichsuvietnam.org",
+      "description": "Đọc bài lịch sử Việt Nam, lịch sử Trung Quốc, lịch sử thế giới trên lichsuvietnam.org",
+      "type": "novel",
+      "locale": "vi_VN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/lichsuvietnam-org/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/lichsuvietnam-org/icon.png"
+    },
+    {
       "name": "Lobsters Diễn Đàn",
       "author": "Nahona",
       "version": 4,
@@ -1939,6 +2491,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/makertube/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/makertube/icon.png"
+    },
+    {
+      "name": "Chinese History Saga Lịch Sử TQ",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://mandatesaga.com",
+      "description": "Đọc lịch sử Trung Quốc dạng truyện theo mùa: triều đại, nhân vật, chiến tranh trên The Chinese History Saga",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/mandatesaga/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/mandatesaga/icon.png"
     },
     {
       "name": "Manga18fx Truyện Tranh",
@@ -2241,6 +2805,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/mcstories/icon.png"
     },
     {
+      "name": "Medievalists Lịch Sử Trung Cổ",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.medievalists.net",
+      "description": "Đọc bài lịch sử trung cổ, hiệp sĩ, văn minh châu Âu trên Medievalists.net",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/medievalists/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/medievalists/icon.png"
+    },
+    {
       "name": "Diễn Đàn Discourse Meta",
       "author": "Nahona",
       "version": 4,
@@ -2288,6 +2864,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/mgeko/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/mgeko/icon.png"
+    },
+    {
+      "name": "Military History Matters",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.military-history.org",
+      "description": "Đọc lịch sử quân sự, trận đánh, bản đồ chiến tranh trên Military History Matters",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/military-history-matters/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/military-history-matters/icon.png"
     },
     {
       "name": "MoboReader Truyện",
@@ -2434,6 +3022,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nghetruyenma/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nghetruyenma/icon.png"
+    },
+    {
+      "name": "Nghiên Cứu Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://nghiencuulichsu.com",
+      "description": "Đọc bài nghiên cứu, biên khảo lịch sử Việt Nam, phương Đông, phương Tây trên Nghiên Cứu Lịch Sử",
+      "type": "novel",
+      "locale": "vi_VN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nghiencuulichsu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nghiencuulichsu/icon.png"
     },
     {
       "name": "Nhân Dân",
@@ -2873,6 +3473,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/resao/icon.png"
     },
     {
+      "name": "Roman Empire Lịch Sử La Mã",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://roman-empire.net",
+      "description": "Đọc lịch sử Đế quốc La Mã: hoàng đế, chiến tranh, xã hội, kiến trúc trên Roman Empire",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/roman-empire/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/roman-empire/icon.png"
+    },
+    {
       "name": "Rổ Phim HD",
       "author": "Nahona",
       "version": 4,
@@ -2970,6 +3582,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sexstories/icon.png"
     },
     {
+      "name": "Sơn Hà Tuế Thì Lịch Sử TQ",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://shanhesuishi.pages.dev",
+      "description": "Đọc nhân vật, sự kiện lịch sử Trung Quốc theo triều đại trên Sơn Hà Tuế Thì (山河岁时)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/shanhesuishi/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/shanhesuishi/icon.png"
+    },
+    {
       "name": "Shonen Jump+ Truyện Tranh",
       "author": "Nahona",
       "version": 5,
@@ -3017,6 +3641,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/somafm/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/somafm/icon.png"
+    },
+    {
+      "name": "Spartacus Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://spartacus-educational.com",
+      "description": "Đọc lịch sử Anh, Mỹ, Đức, Nga, chiến tranh thế giới, nhân vật trên Spartacus Educational",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/spartacus-educational/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/spartacus-educational/icon.png"
     },
     {
       "name": "Spectra Phim",
@@ -3199,6 +3835,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/the-guardian/icon.png"
     },
     {
+      "name": "TheCollector Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.thecollector.com/history/",
+      "description": "Đọc lịch sử cổ đại, trung cổ, nhân vật, văn minh trên TheCollector",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/thecollector-lichsu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/thecollector-lichsu/icon.png"
+    },
+    {
       "name": "Thế Giới Mới",
       "author": "Nahona",
       "version": 4,
@@ -3210,6 +3858,18 @@
       "language": "javascript",
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/thegioimoi/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/thegioimoi/icon.png"
+    },
+    {
+      "name": "Theoi Thần Thoại Hy Lạp",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.theoi.com",
+      "description": "Đọc thần thoại, thần linh, anh hùng Hy Lạp cổ đại trong văn học cổ điển trên Theoi",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/theoi/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/theoi/icon.png"
     },
     {
       "name": "Thiên Thai Truyện Manhwa18",
@@ -3588,6 +4248,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/unity-discussions/icon.png"
     },
     {
+      "name": "UNRV Lịch Sử La Mã",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.unrv.com",
+      "description": "Đọc lịch sử La Mã cổ đại: nhân vật, quân sự, văn hóa, chính trị trên UNRV",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/unrv/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/unrv/icon.png"
+    },
+    {
       "name": "91Porn Video",
       "author": "Nahona",
       "version": 1,
@@ -3598,6 +4270,30 @@
       "nsfw": true,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/v91porn/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/v91porn/icon.png"
+    },
+    {
+      "name": "Wikipedia Lịch Sử Việt",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://vi.wikipedia.org",
+      "description": "Đọc lịch sử Việt Nam, triều đại, nhân vật, chiến tranh trên Wikipedia tiếng Việt (mục lục theo phần)",
+      "type": "novel",
+      "locale": "vi_VN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vi-wikipedia-lichsu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vi-wikipedia-lichsu/icon.png"
+    },
+    {
+      "name": "Wikisource Sử Liệu Việt",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://vi.wikisource.org",
+      "description": "Đọc sử liệu gốc Việt Nam: Đại Việt Sử Ký Toàn Thư, Việt Nam Sử Lược trên Wikisource",
+      "type": "novel",
+      "locale": "vi_VN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vi-wikisource-sulieu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vi-wikisource-sulieu/icon.png"
     },
     {
       "name": "Viet69VN Phim Vietsub",
@@ -3706,6 +4402,18 @@
       "nsfw": true,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/wanwuu/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/wanwuu/icon.png"
+    },
+    {
+      "name": "Warfare History Lịch Sử Quân Sự",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://warfarehistorynetwork.com",
+      "description": "Đọc lịch sử quân sự, trận đánh, tướng lĩnh các thời kỳ trên Warfare History Network",
+      "type": "novel",
+      "locale": "en",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/warfarehistorynetwork/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/warfarehistorynetwork/icon.png"
     },
     {
       "name": "WEBTOON Truyện Tranh",
@@ -3829,6 +4537,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yangmeidj/icon.png"
     },
     {
+      "name": "Yêu Lịch Sử",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://yeulichsu.edu.vn",
+      "description": "Đọc tóm tắt triều đại, nhân vật, di tích lịch sử Việt Nam và thế giới trên Yêu Lịch Sử",
+      "type": "novel",
+      "locale": "vi_VN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yeulichsu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yeulichsu/icon.png"
+    },
+    {
       "name": "Quang Tốc Ảnh Thị Video",
       "author": "Nahona",
       "version": 3,
@@ -3899,6 +4619,30 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/zettruyen/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/zettruyen/icon.png"
+    },
+    {
+      "name": "Wikipedia Lịch Sử TQ",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://zh.wikipedia.org",
+      "description": "Đọc lịch sử Trung Quốc, triều đại, nhân vật, chiến tranh trên Wikipedia tiếng Trung (维基百科)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/zh-wikipedia-lichsu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/zh-wikipedia-lichsu/icon.png"
+    },
+    {
+      "name": "Wikisource Sử Thư TQ",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://zh.wikisource.org",
+      "description": "Đọc sử thư gốc Trung Quốc: Sử Ký, Tư Trị Thông Giám, Hán Thư trên Wikisource (维基文库)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/zh-wikisource-shishu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/zh-wikisource-shishu/icon.png"
     },
     {
       "name": "ZinManga Truyện Tranh",

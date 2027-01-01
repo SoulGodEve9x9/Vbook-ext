@@ -20,9 +20,11 @@ function execute(query, page) {
     } else {
         url = BASE_URL + SITE.searchPath.replace("{q}", encodeURIComponent(query)).replace("{page}", page);
     }
+    let path0 = isList ? (query.indexOf("http") === 0 ? query.replace(/^https?:\/\/[^\/]+/i, "") : query) : "";
     let response = fetchPage(url);
     if (!response.ok) return Response.error("HTTP " + response.status);
-    let items = parseCards(response.html());
+    let items = path0.indexOf("/rank/") === 0 ? parseRank(response.html()) : parseCards(response.html());
+    if (!items.length) items = parseCards(response.html());
     let hasNext = false;
     if (isList && (query.indexOf("{page}") >= 0 || SITE.pageSuffix) && items.length >= 5) hasNext = true;
     return Response.success(items, hasNext ? String(parseInt(page, 10) + 1) : "");
