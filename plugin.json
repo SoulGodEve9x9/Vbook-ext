@@ -3708,19 +3708,6 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/wanwuu/icon.png"
     },
     {
-      "name": "Webnovel Việt",
-      "author": "Nahona",
-      "version": 5,
-      "source": "https://webnovel.vn",
-      "description": "Đọc truyện chữ trên Webnovel VN (webnovel.vn)",
-      "type": "novel",
-      "locale": "vi_VN",
-      "nsfw": false,
-      "language": "javascript",
-      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/webnovel-vn/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/webnovel-vn/icon.png"
-    },
-    {
       "name": "WEBTOON Truyện Tranh",
       "author": "Nahona",
       "version": 5,

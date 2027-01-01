@@ -1,6 +1,6 @@
 # Vbook-ext
 
-Kho **323 extension cho vBook** do **Nahona** quản lý. [Xem danh mục JSON](plugin.json) · [Hướng dẫn phát triển](#cấu-trúc-của-extension)
+Kho **322 extension cho vBook** do **Nahona** quản lý. [Xem danh mục JSON](plugin.json) · [Hướng dẫn phát triển](#cấu-trúc-của-extension)
 
 ## Thêm kho vào vBook
 
@@ -22,7 +22,7 @@ Nếu đã thêm kho bằng đường dẫn này, bạn chỉ cần làm mới d
 Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để xem mã nguồn hoặc chọn **ZIP** để tải gói cài đặt. Ký hiệu **18+** dựa trên nhãn `nsfw` trong danh mục.
 
 <details>
-<summary><strong>Truyện chữ (79)</strong></summary>
+<summary><strong>Truyện chữ (78)</strong></summary>
 
 | Extension | Tiếng | Phiên bản | Tải |
 |---|---|---:|---|
@@ -99,7 +99,6 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Tôi Đọc Truyện](toidoc/) | Việt | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/toidoc/plugin.zip) |
 | [Tủ Sách H+ Truyện Chữ](tusachiep/) **18+** | Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tusachiep/plugin.zip) |
 | [Vân Hiên Các Truyện Chữ](yunxuange/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yunxuange/plugin.zip) |
-| [Webnovel Việt](webnovel-vn/) | Việt | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/webnovel-vn/plugin.zip) |
 | [WoopRead Truyện](woopread/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/woopread/plugin.zip) |
 | [Ái Thư Ba Truyện Chữ](aishu8/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/aishu8/plugin.zip) |
 | [Đắc Kỳ Truyện Chữ](deqitxt/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/deqitxt/plugin.zip) |
