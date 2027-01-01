@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Quang Tốc Phim Ảnh",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.yingshiso.link",
+    "description": "光速影视 - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?yingshiso\\.link(/detail/\\?\\d+\\.html)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.yingshiso.link",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

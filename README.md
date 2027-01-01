@@ -1,6 +1,6 @@
 # Vbook-ext
 
-Kho **236 extension cho vBook** do **Nahona** quản lý. [Xem danh mục JSON](plugin.json) · [Hướng dẫn phát triển](#cấu-trúc-của-extension)
+Kho **242 extension cho vBook** do **Nahona** quản lý. [Xem danh mục JSON](plugin.json) · [Hướng dẫn phát triển](#cấu-trúc-của-extension)
 
 ## Thêm kho vào vBook
 
@@ -174,7 +174,7 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 </details>
 
 <details>
-<summary><strong>Video (63)</strong></summary>
+<summary><strong>Video (68)</strong></summary>
 
 | Extension | Tiếng | Phiên bản | Tải |
 |---|---|---:|---|
@@ -204,6 +204,7 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Hồng Quả Phim Ngắn](hongguo/) | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hongguo/plugin.zip) |
 | [Kho Lưu Trữ Internet - Phim](archive-org-video/) | Anh | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/archive-org-video/plugin.zip) |
 | [Khán Phiến Cuồng Nhân](kpkuang/) | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kpkuang/plugin.zip) |
+| [Khả Khả Phim Ảnh](keke/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/keke/plugin.zip) |
 | [KissAsian](kissasian-site/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kissasian-site/plugin.zip) |
 | [KissAsian Top](kissasian-top/) | Anh | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kissasian-top/plugin.zip) |
 | [KissKH Phim](kisskh/) | Anh | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kisskh/plugin.zip) |
@@ -212,10 +213,12 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [MoboReels Phim Ngắn](moboreels/) | Anh | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/moboreels/plugin.zip) |
 | [MX Động Mạn](mxdm/) | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/mxdm/plugin.zip) |
 | [MyAsianTV Phim Châu Á](myasiantv/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/myasiantv/plugin.zip) |
+| [Mèo Netflix Phim](ncat/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ncat/plugin.zip) |
 | [Một Phim](motphim/) | Việt | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/motphim/plugin.zip) |
 | [NASA Ảnh Và Phim](nasa-images/) | Anh | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nasa-images/plugin.zip) |
 | [Ngoạn Vật Cộng Đồng](wanwuu/) **18+** | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/wanwuu/plugin.zip) |
 | [Như Ý Phim](rysp/) | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/rysp/plugin.zip) |
+| [Nại Phi Công Xưởng](netflixgc/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/netflixgc/plugin.zip) |
 | [Nỗ Nỗ Rạp Phim](nnyy/) | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nnyy/plugin.zip) |
 | [OmoFun Động Mạn](omofun/) | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/omofun/plugin.zip) |
 | [PeerTube TV](peertube-tv/) **18+** | Anh | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/peertube-tv/plugin.zip) |
@@ -226,6 +229,8 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [PhimFun](phimfun-net/) | Việt | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phimfun-net/plugin.zip) |
 | [PhimFun TV](phimfun-tv/) | Việt | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phimfun-tv/plugin.zip) |
 | [Phiên Gia Động Mạn](fqdm/) | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/fqdm/plugin.zip) |
+| [PPnix Phim](ppnix/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ppnix/plugin.zip) |
+| [Quang Tốc Phim Ảnh](yingshiso/) | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yingshiso/plugin.zip) |
 | [ReelShort Phim Ngắn](reelshort/) | Anh | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/reelshort/plugin.zip) |
 | [Rổ Phim HD](rophimhd/) | Việt | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/rophimhd/plugin.zip) |
 | [Spectra Phim](spectra-video/) **18+** | Anh | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/spectra-video/plugin.zip) |
@@ -241,6 +246,17 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Độc Bá Khố Phim](dbku/) | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dbku/plugin.zip) |
 | [Ảnh Tịch Phim](yingxi/) | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yingxi/plugin.zip) |
 | [UAA Video](uaa-video/) **18+** | Trung | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/uaa-video/plugin.zip) |
+
+</details>
+
+<details>
+<summary><strong>Dịch thuật (1)</strong></summary>
+
+ChatGPT Translate [Fast] có thể dùng Baidu làm phương án dự phòng khi dịch mục lục và thông tin truyện. Tránh gửi nội dung riêng tư cho các dịch vụ này.
+
+| Extension | Hướng dịch | Phiên bản | Tải |
+|---|---|---:|---|
+| [ChatGPT Translate [Fast]](chatgpt-translate-fast/) | Trung → Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chatgpt-translate-fast/plugin.zip) |
 
 </details>
 

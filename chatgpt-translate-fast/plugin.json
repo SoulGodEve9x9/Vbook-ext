@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "name": "ChatGPT Translate [Fast]",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://chatgpt.com",
+    "description": "Dịch Trung–Việt bằng tài khoản ChatGPT Plus, model chọn ở config, mặc định GPT 6.2 Tức Thì.",
+    "locale": "global",
+    "type": "translate",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "config": "mf_config.js",
+    "action": "mf_actions.js",
+    "language": "language.js",
+    "model": "model.js",
+    "style": "style.js",
+    "translate": "mf_entry.js"
+  },
+  "config": {
+    "support_auto_detect": true,
+    "max_line": 200,
+    "max_length": 12000,
+    "support_url": "https://chatgpt.com/",
+    "mf_polish": {
+      "mode": "toggle",
+      "title": "Trau chuốt bản dịch",
+      "subtitle": "Bật để dùng chế độ dịch bên dưới.",
+      "default": "true"
+    },
+    "mf_mode": {
+      "mode": "select",
+      "title": "Chế độ dịch — một lượt / sửa khi cần / soát hết",
+      "default": "Thông minh",
+      "values": [
+        "Siêu tốc",
+        "Thông minh",
+        "Chất lượng tối đa"
+      ]
+    },
+    "mf_prose_prompt": {
+      "default": ""
+    },
+    "mf_log_time": {
+      "mode": "toggle",
+      "title": "Đo thời gian gửi",
+      "subtitle": "Lưu lịch sử 50 lượt gần nhất để xem trung vị/p90.",
+      "default": "true"
+    }
+  },
+  "actions": {
+    "gpt_debug": {
+      "name": "Kiểm tra đăng nhập ChatGPT (debug)",
+      "description": "In trạng thái phiên, gói tài khoản, slug model và mức suy nghĩ sẽ gửi. Không in token.",
+      "script": "gpt_debug.js"
+    },
+    "mf22_preview": {
+      "name": "Xem prompt đang dùng",
+      "description": "Xem mẫu đã chọn, template lượt đầu và luật lượt soát.",
+      "script": "mf_preview.js"
+    },
+    "mf22_copy": {
+      "name": "Nhân bản prompt đang dùng",
+      "description": "Lưu bản sao vào kho cá nhân và dùng ngay.",
+      "script": "mf_copy.js"
+    },
+    "mf22_reset": {
+      "name": "Đặt lại prompt mặc định",
+      "description": "Dùng mẫu mặc định, giữ kho cá nhân.",
+      "script": "mf_reset.js"
+    },
+    "mf_revision": {
+      "name": "Kết quả dịch gần nhất",
+      "description": "Xem thời gian, lịch sử, lỗi và các dòng đã sửa.",
+      "script": "mf_revision.js"
+    }
+  }
+}

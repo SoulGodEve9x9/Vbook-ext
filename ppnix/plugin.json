@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "PPnix Phim",
+    "author": "Nahona",
+    "version": 1,
+    "source": "https://www.ppnix.com",
+    "description": "PPnix - phim/video Trung Quốc miễn phí",
+    "locale": "zh",
+    "regexp": "(https?://)?(www\\.)?ppnix\\.com(/cn/(movie|tv)/\\d+\\.html)",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.ppnix.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

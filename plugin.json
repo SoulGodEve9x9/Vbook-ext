@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Vbook-ext",
     "author": "Nahona",
-    "description": "Truyện chữ, truyện tranh, video, tin tức, âm thanh và diễn đàn"
+    "description": "Truyện chữ, truyện tranh, video, âm thanh, tin tức, diễn đàn và dịch thuật"
   },
   "data": [
     {
@@ -457,6 +457,18 @@
       "tag": "nsfw",
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/cartoon18/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/cartoon18/icon.png"
+    },
+    {
+      "name": "ChatGPT Translate [Fast]",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://chatgpt.com",
+      "description": "Dịch Trung–Việt bằng tài khoản ChatGPT Plus, model chọn ở config, mặc định GPT 6.2 Tức Thì.",
+      "type": "translate",
+      "locale": "global",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chatgpt-translate-fast/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chatgpt-translate-fast/icon.png"
     },
     {
       "name": "Sở Môn Phim Ảnh",
@@ -1179,6 +1191,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kanunu8/icon.png"
     },
     {
+      "name": "Khả Khả Phim Ảnh",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.keke1.app",
+      "description": "可可影视 - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/keke/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/keke/icon.png"
+    },
+    {
       "name": "Kênh 14",
       "author": "Nahona",
       "version": 4,
@@ -1788,6 +1812,30 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nasa-images/icon.png"
     },
     {
+      "name": "Mèo Netflix Phim",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.ncat21.com",
+      "description": "网飞猫 - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ncat/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ncat/icon.png"
+    },
+    {
+      "name": "Nại Phi Công Xưởng",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.netflixgc.com",
+      "description": "奈飞工厂 - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/netflixgc/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/netflixgc/icon.png"
+    },
+    {
       "name": "Nghe Truyện VN",
       "author": "Nahona",
       "version": 4,
@@ -2031,6 +2079,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/piaotia/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/piaotia/icon.png"
+    },
+    {
+      "name": "PPnix Phim",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.ppnix.com",
+      "description": "PPnix - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ppnix/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ppnix/icon.png"
     },
     {
       "name": "Toàn Bản Đồng Nhân Tiểu Thuyết",
@@ -2832,6 +2892,18 @@
       "format": "series",
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xemphim-site/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xemphim-site/icon.png"
+    },
+    {
+      "name": "Quang Tốc Phim Ảnh",
+      "author": "Nahona",
+      "version": 1,
+      "source": "https://www.yingshiso.link",
+      "description": "光速影视 - phim/video Trung Quốc miễn phí",
+      "type": "video",
+      "locale": "zh",
+      "nsfw": false,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yingshiso/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yingshiso/icon.png"
     },
     {
       "name": "Ảnh Tịch Phim",
