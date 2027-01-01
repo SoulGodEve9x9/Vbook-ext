@@ -1,6 +1,6 @@
 # Vbook-ext
 
-Kho **384 extension cho vBook** do **Nahona** quản lý. [Xem danh mục JSON](plugin.json) · [Hướng dẫn phát triển](#cấu-trúc-của-extension)
+Kho **383 extension cho vBook** do **Nahona** quản lý. [Xem danh mục JSON](plugin.json) · [Hướng dẫn phát triển](#cấu-trúc-của-extension)
 
 ## Thêm kho vào vBook
 
@@ -279,7 +279,7 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 </details>
 
 <details>
-<summary><strong>Video (103)</strong></summary>
+<summary><strong>Video (102)</strong></summary>
 
 | Extension | Tiếng | Phiên bản | Tải |
 |---|---|---:|---|
@@ -357,7 +357,6 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Phim Gì Online](phimgi-online/) | Việt | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phimgi-online/plugin.zip) |
 | [Phim18VN Vietsub](phim18vn/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phim18vn/plugin.zip) |
 | [PhimFun](phimfun-net/) | Việt | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phimfun-net/plugin.zip) |
-| [PhimFun TV](phimfun-tv/) | Việt | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phimfun-tv/plugin.zip) |
 | [PhimSexClub Vietsub](phimsexclub/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phimsexclub/plugin.zip) |
 | [Phiên Gia Động Mạn Video](fqdm/) | Trung | 8 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/fqdm/plugin.zip) |
 | [Porn87 Đài Loan](porn87/) **18+** | Trung | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porn87/plugin.zip) |

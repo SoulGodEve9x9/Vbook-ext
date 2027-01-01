@@ -3230,19 +3230,6 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phimfun-net/icon.png"
     },
     {
-      "name": "PhimFun TV",
-      "author": "Nahona",
-      "version": 5,
-      "source": "https://phimfun.tv",
-      "description": "Xem phim Vietsub, thuyết minh trên PhimFun",
-      "type": "video",
-      "locale": "vi",
-      "nsfw": false,
-      "format": "series",
-      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phimfun-tv/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phimfun-tv/icon.png"
-    },
-    {
       "name": "Phim Gì Online",
       "author": "Nahona",
       "version": 7,
