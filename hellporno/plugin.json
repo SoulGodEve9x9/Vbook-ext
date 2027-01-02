@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "HellPorno Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://hellporno.com",
+    "description": "HellPorno adult videos: HTML search and player sources with signed MP4 qualities. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://(www\\.)?hellporno\\.com/videos/[^/?#]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "TNAFlix Video 18+",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.tnaflix.com",
+    "description": "TNAFlix adult videos: HTML search, metadata, signed MP4 sources at multiple qualities. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://(www\\.)?tnaflix\\.com/[^/?#]+/[^/?#]+/video[0-9]+",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

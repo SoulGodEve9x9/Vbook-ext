@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "PornDroids Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.porndroids.com",
+    "description": "PornDroids adult videos: HTML search, metadata, signed direct MP4 from player data attributes, and playback probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://(www\\.)?porndroids\\.com/video/[^/?#]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

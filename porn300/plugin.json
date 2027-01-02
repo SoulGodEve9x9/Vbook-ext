@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "Porn300 Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.porn300.com",
+    "description": "Porn300 adult videos: HTML search and metadata, signed direct MP4 extracted from the player data attribute. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://(www\\.)?porn300\\.com/video/[a-z0-9-]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

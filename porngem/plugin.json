@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "PornGem Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.porngem.com",
+    "description": "PornGem adult videos: scoped HTML search with KVS AJAX pagination parameters, plain flashvars MP4 extraction, and signed CDN probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://www\\.porngem\\.com/videos/[a-z0-9-]+-[0-9]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

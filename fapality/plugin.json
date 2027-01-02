@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "Fapality Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://fapality.com",
+    "description": "Fapality adult videos: HTML search with path pagination, source tags resolved to signed MP4 qualities, and playback probing.",
+    "locale": "vi",
+    "regexp": "https?://fapality\\.com/[0-9]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

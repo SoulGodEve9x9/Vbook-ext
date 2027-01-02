@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "AnyPorn Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://anyporn.com",
+    "description": "AnyPorn adult videos: HTML search with KVS AJAX pagination, numeric sources object parsed into signed MP4 qualities, and probing.",
+    "locale": "vi",
+    "regexp": "https?://anyporn\\.com/[0-9]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

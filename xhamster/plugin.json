@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "xHamster Video 18+",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://xhamster.com",
+    "description": "xHamster adult videos: HTML search, metadata, direct H.264 MP4 plus adaptive AV1 HLS. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://(www\\.)?xhamster\\.(com|desi|xxx)/videos/[^/?#]+",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

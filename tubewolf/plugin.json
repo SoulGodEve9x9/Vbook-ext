@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "TubeWolf Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.tubewolf.com",
+    "description": "TubeWolf adult videos: HTML search with path pagination, direct signed MP4 source tags in three qualities, and playback probing.",
+    "locale": "vi",
+    "regexp": "https?://www\\.tubewolf\\.com/movies/[^/?#]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

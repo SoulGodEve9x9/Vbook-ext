@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "3Movs Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.3movs.com",
+    "description": "3Movs adult videos: server-rendered search with KVS AJAX pagination parameters, flashvars MP4 qualities, and playback probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://www\\.3movs\\.com/videos/[0-9]+/[^/?#]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "WinPorn Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.winporn.com",
+    "description": "WinPorn adult videos: server-rendered search and player_config_json API with signed MP4 qualities. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://(www\\.)?winporn\\.com/video/[0-9]+/[^/?#]+",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

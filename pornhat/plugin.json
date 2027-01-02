@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "PornHat Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.pornhat.com",
+    "description": "PornHat adult videos: HTML search and metadata, signed get_file endpoints resolved to adaptive multi-quality HLS. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://(www\\.)?pornhat\\.com/video/[^/?#]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

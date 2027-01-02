@@ -1,6 +1,6 @@
 # Vbook-ext
 
-Kho **383 extension cho vBook** do **Nahona** quản lý. [Xem danh mục JSON](plugin.json) · [Hướng dẫn phát triển](#cấu-trúc-của-extension)
+Kho **425 extension cho vBook** do **Nahona** quản lý. [Xem danh mục JSON](plugin.json) · [Hướng dẫn phát triển](#cấu-trúc-của-extension)
 
 ## Thêm kho vào vBook
 
@@ -22,7 +22,7 @@ Nếu đã thêm kho bằng đường dẫn này, bạn chỉ cần làm mới d
 Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để xem mã nguồn hoặc chọn **ZIP** để tải gói cài đặt. Ký hiệu **18+** dựa trên nhãn `nsfw` trong danh mục.
 
 <details>
-<summary><strong>Truyện chữ (118)</strong></summary>
+<summary><strong>Truyện chữ (122)</strong></summary>
 
 | Extension | Tiếng | Phiên bản | Tải |
 |---|---|---:|---|
@@ -72,6 +72,7 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Hoàng Kim Ốc Truyện Chữ](hjwzw/) | Trung | 10 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hjwzw/plugin.zip) |
 | [Hòa Đồ Thư Truyện Chữ](hetushu/) | Trung | 10 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hetushu/plugin.zip) |
 | [Hạt Đậu Xanh Truyện Sắc](hatdauxanh/) **18+** | Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hatdauxanh/plugin.zip) |
+| [Hải Đường Văn Học Truyện Chữ](haitangwx/) **18+** | Trung | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/haitangwx/plugin.zip) |
 | [Học Lịch Sử](hoclichsu/) | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hoclichsu/plugin.zip) |
 | [ISO Truyện Dịch](isotls/) | Anh | 8 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/isotls/plugin.zip) |
 | [Kakuyomu Tiểu Thuyết Nhật](kakuyomu/) | Nhật | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kakuyomu/plugin.zip) |
@@ -89,6 +90,7 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Mê Truyện Hot](metruyenhot/) | Việt | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/metruyenhot/plugin.zip) |
 | [Mộng Hoa Lâu (Truyenbiz)](truyenbiz/) | Việt | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/truyenbiz/plugin.zip) |
 | [Nghiên Cứu Lịch Sử](nghiencuulichsu/) | Việt | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nghiencuulichsu/plugin.zip) |
+| [Nifty Archive Truyện Chữ](nifty/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nifty/plugin.zip) |
 | [Novel Cave Truyện](novelcave/) | Anh | 8 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/novelcave/plugin.zip) |
 | [Novel Mania Truyện](novelmania/) | Bồ Đào Nha | 8 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/novelmania/plugin.zip) |
 | [NovelBuddy Truyện](novelbuddy/) | Anh | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/novelbuddy/plugin.zip) |
@@ -139,6 +141,8 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Wikipedia Lịch Sử Việt](vi-wikipedia-lichsu/) | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vi-wikipedia-lichsu/plugin.zip) |
 | [Wikisource Sử Liệu Việt](vi-wikisource-sulieu/) | Việt | 1 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/vi-wikisource-sulieu/plugin.zip) |
 | [WoopRead Truyện](woopread/) | Anh | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/woopread/plugin.zip) |
+| [Xbookcn Truyện Ngắn 18+](xbookcn/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xbookcn/plugin.zip) |
+| [Xbookcn Truyện Dài 18+](xbookcnbook/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xbookcnbook/plugin.zip) |
 | [Yêu Lịch Sử](yeulichsu/) | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yeulichsu/plugin.zip) |
 | [Ái Thư Ba Truyện Chữ](aishu8/) | Trung | 11 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/aishu8/plugin.zip) |
 | [Đắc Kỳ Truyện Chữ](deqitxt/) | Trung | 9 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/deqitxt/plugin.zip) |
@@ -279,11 +283,12 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 </details>
 
 <details>
-<summary><strong>Video (102)</strong></summary>
+<summary><strong>Video (140)</strong></summary>
 
 | Extension | Tiếng | Phiên bản | Tải |
 |---|---|---:|---|
 | [123AV Trung Văn](123av/) **18+** | Trung | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/123av/plugin.zip) |
+| [3Movs Video](3movs/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/3movs/plugin.zip) |
 | [51SPAI Video](51spai/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/51spai/plugin.zip) |
 | [7XXX8 Video](7xxx8/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/7xxx8/plugin.zip) |
 | [7MMTV Trung Văn](7mmtv/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/7mmtv/plugin.zip) |
@@ -304,18 +309,25 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Aki Anime](akianime/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/akianime/plugin.zip) |
 | [Anime TV Việt](animetvn/) | Việt | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/animetvn/plugin.zip) |
 | [Anitaku Anime](anitaku-io/) | Anh | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/anitaku-io/plugin.zip) |
+| [AnyPorn Video](anyporn/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/anyporn/plugin.zip) |
+| [AnySex Video](anysex/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/anysex/plugin.zip) |
 | [Bilu TV](bilutv/) | Việt | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bilutv/plugin.zip) |
 | [Bilu TV Online](bilutv-online/) | Việt | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/bilutv-online/plugin.zip) |
 | [Blender Phim](blender-video/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/blender-video/plugin.zip) |
+| [Cửu Sắc Video 18+](jiuse/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/jiuse/plugin.zip) |
 | [Dramacool](dramacool-site/) | Anh | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dramacool-site/plugin.zip) |
 | [Dramacool OR.AT](dramacool-orat/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dramacool-orat/plugin.zip) |
 | [Dramacool SR](dramacool-sr/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dramacool-sr/plugin.zip) |
+| [DrTuber Video 18+](drtuber/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/drtuber/plugin.zip) |
+| [Eporner Video 18+](eporner/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/eporner/plugin.zip) |
 | [ESO Phim Thiên Văn](eso/) | Anh | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/eso/plugin.zip) |
+| [Fapality Video](fapality/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/fapality/plugin.zip) |
 | [FlexTV Phim Ngắn](flextv/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/flextv/plugin.zip) |
 | [Girigiri Động Mạn](girigiri/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/girigiri/plugin.zip) |
 | [Gogoanime BY](gogoanime-by/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/gogoanime-by/plugin.zip) |
 | [Gogoanime Top](gogoanime-top/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/gogoanime-top/plugin.zip) |
 | [GoodShort Phim Ngắn](goodshort/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/goodshort/plugin.zip) |
+| [HellPorno Video](hellporno/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hellporno/plugin.zip) |
 | [HentaiFox TV Phim 18+](hentaifox-tv/) **18+** | Anh | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentaifox-tv/plugin.zip) |
 | [HentaiPlay Phim 18+](hentaiplay/) **18+** | Anh | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentaiplay/plugin.zip) |
 | [HentaiStream Phim 18+](hentaistream/) **18+** | Anh | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hentaistream/plugin.zip) |
@@ -328,6 +340,7 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Hảo Phiến Nghiêm Tuyển Video](haopian/) | Trung | 10 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/haopian/plugin.zip) |
 | [Hắc Liệu Video](hl365/) **18+** | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hl365/plugin.zip) |
 | [Hồng Quả Đoản Kịch Video](hongguo/) | Trung | 9 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hongguo/plugin.zip) |
+| [JavBangers Video](javbangers/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/javbangers/plugin.zip) |
 | [KanAV Trung Văn](kanav/) **18+** | Trung | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kanav/plugin.zip) |
 | [Archive.org Video](archive-org-video/) | Anh | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/archive-org-video/plugin.zip) |
 | [Khán Phiến Cuồng Nhân Video](kpkuang/) | Trung | 9 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/kpkuang/plugin.zip) |
@@ -347,6 +360,7 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Ngoạn Vật Xã Khu Video](wanwuu/) **18+** | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/wanwuu/plugin.zip) |
 | [Như Ý Video](rysp/) | Trung | 8 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/rysp/plugin.zip) |
 | [NetflixGC Video](netflixgc/) | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/netflixgc/plugin.zip) |
+| [Nuvid Video 18+](nuvid/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nuvid/plugin.zip) |
 | [Nỗ Nỗ Ảnh Viện Video](nnyy/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nnyy/plugin.zip) |
 | [OmoFun Động Mạn](omofun/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/omofun/plugin.zip) |
 | [PaPaLah](papalah/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/papalah/plugin.zip) |
@@ -359,13 +373,31 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [PhimFun](phimfun-net/) | Việt | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phimfun-net/plugin.zip) |
 | [PhimSexClub Vietsub](phimsexclub/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/phimsexclub/plugin.zip) |
 | [Phiên Gia Động Mạn Video](fqdm/) | Trung | 8 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/fqdm/plugin.zip) |
+| [Porn300 Video](porn300/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porn300/plugin.zip) |
+| [Porn4Fans Video](porn4fans/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porn4fans/plugin.zip) |
 | [Porn87 Đài Loan](porn87/) **18+** | Trung | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porn87/plugin.zip) |
+| [PornBimbo Video](pornbimbo/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornbimbo/plugin.zip) |
+| [PornDroids Video](porndroids/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porndroids/plugin.zip) |
+| [PornGem Video](porngem/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porngem/plugin.zip) |
+| [PornHat Video](pornhat/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornhat/plugin.zip) |
+| [Pornia Video](pornia/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornia/plugin.zip) |
+| [PornID Video](pornid/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornid/plugin.zip) |
+| [PornJoy Video](pornjoy/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornjoy/plugin.zip) |
+| [PornMajor Video](pornmajor/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornmajor/plugin.zip) |
+| [PornMansion Video](pornmansion/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornmansion/plugin.zip) |
+| [PornMatureTube Video](pornmaturetube/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornmaturetube/plugin.zip) |
+| [PornRewind Video](pornrewind/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornrewind/plugin.zip) |
+| [PornTrex Video 18+](porntrex/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porntrex/plugin.zip) |
+| [PornVibe Video](pornvibe/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornvibe/plugin.zip) |
 | [PPnix Phim](ppnix/) | Trung | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ppnix/plugin.zip) |
 | [QinAV](qinav/) **18+** | Trung | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/qinav/plugin.zip) |
 | [Quang Tốc Ảnh Thị Video](yingshiso/) | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yingshiso/plugin.zip) |
+| [RedTube Video 18+](redtube/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/redtube/plugin.zip) |
 | [ReelShort Phim Ngắn](reelshort/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/reelshort/plugin.zip) |
 | [Rổ Phim HD](rophimhd/) | Việt | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/rophimhd/plugin.zip) |
 | [SexTop1 Phim Vietsub](motsextop1/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/motsextop1/plugin.zip) |
+| [Sexu Video](sexu/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sexu/plugin.zip) |
+| [SexVid Video](sexvid/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sexvid/plugin.zip) |
 | [Spectra Phim](spectra-video/) **18+** | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/spectra-video/plugin.zip) |
 | [StardustTV Phim Ngắn](stardusttv/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/stardusttv/plugin.zip) |
 | [Sở Môn Ảnh Thị Video](chumenys/) | Trung | 8 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/chumenys/plugin.zip) |
@@ -375,11 +407,21 @@ Mở từng nhóm để xem phiên bản và ngôn ngữ. Bấm vào tên để 
 | [Library of Congress Video](loc/) | Anh | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/loc/plugin.zip) |
 | [Thổ Đậu Đoản Kịch Video](yangmeidj/) **18+** | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yangmeidj/plugin.zip) |
 | [TILvids Phim](tilvids/) | Anh | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tilvids/plugin.zip) |
+| [TNAFlix Video 18+](tnaflix/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tnaflix/plugin.zip) |
+| [TubeWolf Video](tubewolf/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tubewolf/plugin.zip) |
 | [Viet69VN Phim Vietsub](viet69vn/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/viet69vn/plugin.zip) |
+| [WinPorn Video](winporn/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/winporn/plugin.zip) |
 | [X6AV](x6av/) **18+** | Trung | 3 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/x6av/plugin.zip) |
+| [xCum Video](xcum/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xcum/plugin.zip) |
 | [XDMdm Video](xdmdm/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xdmdm/plugin.zip) |
 | [Xem Phim](xemphim-site/) | Việt | 6 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xemphim-site/plugin.zip) |
+| [xHamster Video 18+](xhamster/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xhamster/plugin.zip) |
+| [XNXX Video 18+](xnxx/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xnxx/plugin.zip) |
+| [XVideos Video 18+](xvideos/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xvideos/plugin.zip) |
+| [XXXFiles Video](xxxfiles/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xxxfiles/plugin.zip) |
+| [YouJizz Video](youjizz/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/youjizz/plugin.zip) |
 | [ZIP0 Phim Ảnh](zip0/) | Trung | 5 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/zip0/plugin.zip) |
+| [Đường Tâm Vlog Video 18+](tangxin/) **18+** | Việt | 2 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tangxin/plugin.zip) |
 | [Đản Đản Tán Video](dandanzan/) | Trung | 7 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dandanzan/plugin.zip) |
 | [Độc Bá Khố Video](dbku/) | Trung | 9 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dbku/plugin.zip) |
 | [Ảnh Tượng Tinh Cầu Video](yxxq/) | Trung | 4 | [ZIP](https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yxxq/plugin.zip) |

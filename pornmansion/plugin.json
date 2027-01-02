@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "PornMansion Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://pornmansion.com",
+    "description": "PornMansion adult videos: paginated HTML search, actual const sources HLS manifest parsed from the player, adaptive multi-quality playback.",
+    "locale": "vi",
+    "regexp": "https?://pornmansion\\.com/video/[^/?#]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

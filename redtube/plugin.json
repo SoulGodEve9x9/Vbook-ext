@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "RedTube Video 18+",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.redtube.com",
+    "description": "Video người lớn RedTube — tìm kiếm, chi tiết, thể loại, phân giải HLS 1080p/720p/480p/240p native. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "(https?://)?(www\\.)?redtube\\.com/(?:video)?/?\\d{5,}/?(?:[?#].*)?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.redtube.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

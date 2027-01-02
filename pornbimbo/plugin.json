@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "PornBimbo Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://pornbimbo.com",
+    "description": "PornBimbo adult videos: HTML search with legacy KVS from_videos pagination, flashvars MP4 extraction, and live playback probing.",
+    "locale": "vi",
+    "regexp": "https?://(www\\.)?pornbimbo\\.com/video/[0-9]+/[^/?#]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

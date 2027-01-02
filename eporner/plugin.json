@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Eporner Video 18+",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.eporner.com",
+    "description": "Video người lớn Eporner — tìm kiếm, chi tiết, thể loại, phát MP4 theo nhiều độ phân giải qua endpoint tải chính thức. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "(https?://)?(www\\.)?eporner\\.com/video-[^/]+(?:/[^/?#]+)?/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.eporner.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

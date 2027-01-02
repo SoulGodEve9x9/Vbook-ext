@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "PornTrex Video 18+",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.porntrex.com",
+    "description": "PornTrex adult videos: search, metadata, and direct MP4 qualities from player flashvars. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://(www\\.)?porntrex\\.com/video/[0-9]+/[^/?#]+",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

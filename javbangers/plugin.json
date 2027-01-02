@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "JavBangers Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.javbangers.com",
+    "description": "JavBangers Japanese adult videos: server-rendered search with AJAX pagination parameters, flashvars MP4 qualities, and playback probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://www\\.javbangers\\.com/video/[0-9]+/[^/?#]+",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

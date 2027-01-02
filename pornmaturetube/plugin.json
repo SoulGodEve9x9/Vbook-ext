@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "PornMatureTube Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://pornmaturetube.com",
+    "description": "PornMatureTube adult videos: HTML search with path pagination, signed emb.pornmaturetube.com MP4 source extraction, and playback probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://pornmaturetube\\.com/vi/(?:g|showme)/[^/?#]+/[^/?#]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

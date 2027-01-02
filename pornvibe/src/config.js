@@ -1,0 +1,125 @@
+var SITE_ID = "pornvibe";
+var SITE_NAME = "PornVibe";
+var BASE_URL = "https://www.pornvibe.org";
+var CANONICAL_ORIGIN = BASE_URL;
+var UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+function clean(text) { return String(text || "").replace(/\u00a0/g, " ").replace(/\s+/g, " ").replace(/^\s+|\s+$/g, ""); }
+function getResponse(url) { var response = fetch(url, {headers: {"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9", "Referer": BASE_URL + "/"}, timeout: 30000}); if (!response.ok) throw new Error("HTTP " + response.status); return response; }
+function getDoc(url) { return getResponse(url).html(); }
+function absolute(href, base) { href = String(href || ""); if (/^https?:\/\//i.test(href)) return href; if (href.indexOf("//") === 0) return "https:" + href; if (href.charAt(0) === "/") return CANONICAL_ORIGIN + href; return base.replace(/\/[^/]*$/, "/") + href; }
+function durationOf(text) { var m = String(text || "").match(/([0-9]{1,2}:[0-9]{2}(?::[0-9]{2})?h?)/); return m ? m[1] : ""; }
+
+// --- Fanqie display helpers (Nahona v2) ---
+var LIST_SEL = "a[href]";
+var LIST_RE = new RegExp("^https://www\\.pornvibe\\.org/[a-z0-9-]+/?$");
+var LIST_THUMB = "/storage/thumbnails/|/wp/wp-content/uploads/";
+var LATEST_ROUTE = "/all-videos?page={page}";
+var RANK_ROUTE = "/all-videos?sort=popular&page={page}";
+var HOME_TABS = [["Mới nhất", "/all-videos?page={page}"], ["Xem nhiều nhất", "/all-videos?sort=popular&page={page}"]];
+var GENRE_PAGE = "/categories";
+var GENRE_RE = new RegExp("^/[a-z0-9-]+$");
+var GENRE_MODE = "querypage";
+var SECTION1_TITLE = "Biên tập đề cử";
+var SECTION4_TITLE = "Cập nhật gần đây";
+if (typeof durationOf !== "function") { var durationOf = function (text) { var m = String(text || "").match(/([0-9]{1,2}:[0-9]{2}(?::[0-9]{2})?h?)/); return m ? m[1] : ""; }; }
+function parseListing(doc, url) {
+    var items = parseListingSel(doc, url, LIST_SEL);
+    if (items.length < 5 && LIST_SEL !== "a[href]") {
+        var alt = parseListingSel(doc, url, "a[href]");
+        if (alt.length > items.length) items = alt;
+    }
+    return items;
+}
+function parseListingSel(doc, url, sel) {
+    var nodes = doc.select(sel), items = [], seen = {};
+    for (var i = 0; i < nodes.size(); i++) {
+        var node = nodes.get(i);
+        var a = node.attr("href") ? node : node.select("a[href]").first();
+        if (!a || !a.attr("href")) continue;
+        var link = absolute(a.attr("href"), url);
+        if (!LIST_RE.test(link) || seen[link]) continue;
+        var img = node.select("img").first();
+        if (!img || !img.attr("src") && !img.attr("data-src") && !img.attr("data-original") && !img.attr("data-lazy-src")) {
+            if (sel === "a[href]") continue;
+        }
+        var thumb = img ? String(img.attr("data-original") || img.attr("data-src") || img.attr("data-lazy-src") || img.attr("src") || "") : "";
+        if (LIST_THUMB && !LIST_THUMB.split("|").some(function (p) { return thumb.indexOf(p) >= 0; })) continue;
+        var name = clean(a.attr("title")) || (img ? clean(img.attr("alt")) : "");
+        if (!name) name = clean(node.select(".video-title, h3, h2").first().text());
+        name = name.replace(/\s*\(\+18\)\s*$/i, "");
+        if (!name) continue;
+        var cover = thumb ? absolute(thumb, url) : "";
+        var duration = durationOf(node.text());
+        var views = clean(node.select(".views").first().text());
+        var desc = [];
+        if (duration) desc.push("Thời lượng: " + duration);
+        if (views) desc.push(views + " lượt xem");
+        seen[link] = true;
+        items.push({name: name, link: link, cover: cover, description: desc.length ? desc.join(" · ") : "Video", tag: duration});
+    }
+    return items;
+}
+function listingNext(doc, pageNo, items) {
+    if (items.length < 10) return false;
+    var links = doc.select(".pagination a[href], .paginator a[href], a[rel=next][href], .pages a[href]");
+    var next = pageNo + 1;
+    for (var i = 0; i < links.size(); i++) {
+        var href = String(links.get(i).attr("href") || ""), label = clean(links.get(i).text());
+        if (/^[0-9]+$/.test(label) && parseInt(label, 10) > pageNo) return true;
+        if (href.indexOf("page=" + next) >= 0 || href.indexOf("/page/" + next) >= 0 ||
+            href.indexOf("from_videos=" + next) >= 0 || href.indexOf("-" + next + ".html") >= 0 ||
+            new RegExp("/" + next + "/?(\\?|$)").test(href)) return true;
+    }
+    return false;
+}
+function genreInput(path) {
+    if (GENRE_MODE === "slashpage") return path + "{page}/";
+    if (GENRE_MODE === "pagepath") return path + "/page/{page}";
+    if (GENRE_MODE === "youjizz") return path.replace(/-1\.html$/, "-{page}.html");
+    return path + (path.indexOf("?") >= 0 ? "&" : "?") + "page={page}";
+}
+var GENRE_EXCLUDE = {"categories":1,"category":1,"tags":1,"tag":1,"all-videos":1,"models":1,"pornstars":1,"channels":1,"login":1,"signup":1,"register":1,"search":1,"videos":1,"photos":1,"latest":1,"popular":1,"trending":1,"new":1,"top":1,"best":1,"home":1,"creators":1,"albums":1};
+function parseGenres(doc) {
+    var out = [], seen = {}, links = doc.select("a[href]");
+    for (var i = 0; i < links.size() && out.length < 80; i++) {
+        var a = links.get(i), href = String(a.attr("href") || "");
+        var path = href.replace(/^https?:\/\/[^\/]+/i, "").split("#")[0];
+        if (!GENRE_RE.test(path) || seen[path]) continue;
+        var slug = path.replace(/\/$/, "").split("/").pop().replace(/-1\.html$/, "");
+        if (GENRE_EXCLUDE[slug]) continue;
+        var label = clean(a.text()).replace(/^#/, "").replace(/\s*[0-9][0-9,.]*\s*videos?.*$/i, "").replace(/\s*[0-9]+%$/, "").replace(/^[0-9][0-9,.]*\s+/, "").replace(/\s*[0-9][0-9,.]*\s*(HD\s*)?videos?.*$/i, "").replace(/\s*\([0-9,.]+\)$/, "");
+        if (!label || label.length > 40 || /^[0-9]+$/.test(label)) label = slug.replace(/[-_]+/g, " ");
+        seen[path] = true;
+        out.push({title: label, input: genreInput(path), script: "search.js"});
+    }
+    return out;
+}
+function detailExtras(doc) {
+    var genres = [], author = "", links = doc.select("a[href]");
+    for (var i = 0; i < links.size(); i++) {
+        var a = links.get(i), href = String(a.attr("href") || "");
+        var path = href.replace(/^https?:\/\/[^\/]+/i, "").split("#")[0].split("?")[0];
+        var label = clean(a.text()).replace(/^#/, "");
+        if (!label || label.length > 40) continue;
+        if (GENRE_RE.test(path) && genres.indexOf(label) < 0 && genres.length < 12) genres.push(label);
+        else if (!author && /^\/(model|models|pornstar|pornstars|actor|actors|channel|channels|creator|creators)\/[^\/]+\/?$/.test(path) &&
+                 !GENRE_EXCLUDE[path.replace(/\/$/, "").split("/").pop()]) author = label;
+    }
+    return {genres: genres, author: author};
+}
+function cookieOf(response) {
+    var sc = "";
+    try { if (response.header) sc = response.header("set-cookie") || ""; } catch (e) {}
+    if (!sc) { try { if (response.headers && response.headers.get) sc = response.headers.get("set-cookie") || ""; } catch (e) {} }
+    if (!sc) return "";
+    var parts = [], seen = {};
+    String(sc).split(/,(?=\s*[A-Za-z0-9_\-]+=)|\n|;/).forEach(function (p) {
+        var m = p.match(/^\s*([A-Za-z0-9_\-]+)=([^;]*)$/);
+        if (!m) return;
+        var k = m[1].toLowerCase();
+        if (["expires","path","domain","max-age","samesite","secure","httponly"].indexOf(k) >= 0 || seen[m[1]]) return;
+        seen[m[1]] = true;
+        parts.push(m[1] + "=" + m[2].trim());
+    });
+    return parts.join("; ");
+}

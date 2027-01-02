@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "SexVid Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.sexvid.xxx",
+    "description": "SexVid adult videos: HTML search, metadata, flashvars MP4 qualities, and playback probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://www\\.sexvid\\.xxx/[a-z0-9-]+\\.html",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

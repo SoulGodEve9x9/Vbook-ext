@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "AnySex Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://anysex.com",
+    "description": "AnySex adult videos: HTML search, metadata, and signed MP4 source tags with quality probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://anysex\\.com/video/[0-9]+/[^/?#]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

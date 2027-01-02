@@ -90,6 +90,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/3hentai/icon.png"
     },
     {
+      "name": "3Movs Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.3movs.com",
+      "description": "3Movs adult videos: server-rendered search with KVS AJAX pagination parameters, flashvars MP4 qualities, and playback probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/3movs/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/3movs/icon.png"
+    },
+    {
       "name": "51SPAI Video",
       "author": "Nahona",
       "version": 3,
@@ -415,6 +427,30 @@
       "format": "series",
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/anitaku-io/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/anitaku-io/icon.png"
+    },
+    {
+      "name": "AnyPorn Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://anyporn.com",
+      "description": "AnyPorn adult videos: HTML search with KVS AJAX pagination, numeric sources object parsed into signed MP4 qualities, and probing.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/anyporn/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/anyporn/icon.png"
+    },
+    {
+      "name": "AnySex Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://anysex.com",
+      "description": "AnySex adult videos: HTML search, metadata, and signed MP4 source tags with quality probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/anysex/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/anysex/icon.png"
     },
     {
       "name": "AO3 Truyện Explicit 18+",
@@ -1413,6 +1449,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/dramacool-sr/icon.png"
     },
     {
+      "name": "DrTuber Video 18+",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.drtuber.com",
+      "description": "DrTuber adult videos: HTML search, player_config_json API with signed MP4 qualities. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/drtuber/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/drtuber/icon.png"
+    },
+    {
       "name": "Ducksters Lịch Sử",
       "author": "Nahona",
       "version": 3,
@@ -1447,6 +1495,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/en-wikipedia-history/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/en-wikipedia-history/icon.png"
+    },
+    {
+      "name": "Eporner Video 18+",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.eporner.com",
+      "description": "Video người lớn Eporner — tìm kiếm, chi tiết, thể loại, phát MP4 theo nhiều độ phân giải qua endpoint tải chính thức. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/eporner/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/eporner/icon.png"
     },
     {
       "name": "ESJ Zone Tiểu Thuyết Trung",
@@ -1520,6 +1580,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/fanfox/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/fanfox/icon.png"
+    },
+    {
+      "name": "Fapality Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://fapality.com",
+      "description": "Fapality adult videos: HTML search with path pagination, source tags resolved to signed MP4 qualities, and playback probing.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/fapality/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/fapality/icon.png"
     },
     {
       "name": "Phi Thố Ảnh Thị Video",
@@ -1776,6 +1848,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hackernews/icon.png"
     },
     {
+      "name": "Hải Đường Văn Học Truyện Chữ",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.haitangwx.com",
+      "description": "Tiểu thuyết 18+ từ 海棠文学 — tìm kiếm GBK, chi tiết, khôi phục đủ mục lục kể cả các chương bị ẩn link, tải nhiều chương. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "novel",
+      "locale": "zh-CN",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/haitangwx/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/haitangwx/icon.png"
+    },
+    {
       "name": "Hảo Phiến Nghiêm Tuyển Video",
       "author": "Nahona",
       "version": 10,
@@ -1798,6 +1882,18 @@
       "nsfw": true,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hatdauxanh/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hatdauxanh/icon.png"
+    },
+    {
+      "name": "HellPorno Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://hellporno.com",
+      "description": "HellPorno adult videos: HTML search and player sources with signed MP4 qualities. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hellporno/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/hellporno/icon.png"
     },
     {
       "name": "HentaiEra Truyện Tranh 18+",
@@ -2125,6 +2221,30 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/isotls/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/isotls/icon.png"
+    },
+    {
+      "name": "JavBangers Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.javbangers.com",
+      "description": "JavBangers Japanese adult videos: server-rendered search with AJAX pagination parameters, flashvars MP4 qualities, and playback probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/javbangers/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/javbangers/icon.png"
+    },
+    {
+      "name": "Cửu Sắc Video 18+",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://txdmotor.com",
+      "description": "Reverse từ APK Android 九色视频 v2.1.0: API tìm kiếm/chi tiết, giải mã response RC4+MD5, HLS native qua CDN. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/jiuse/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/jiuse/icon.png"
     },
     {
       "name": "Tấn Giang Truyện Chữ",
@@ -3048,6 +3168,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nhandan/icon.png"
     },
     {
+      "name": "Nifty Archive Truyện Chữ",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.nifty.org/nifty/",
+      "description": "Nifty erotic fiction archive: external full-text search, story directory TOC, and clean multi-chapter reading. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "novel",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nifty/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nifty/icon.png"
+    },
+    {
       "name": "Nỗ Nỗ Ảnh Viện Video",
       "author": "Nahona",
       "version": 7,
@@ -3130,6 +3262,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/npr/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/npr/icon.png"
+    },
+    {
+      "name": "Nuvid Video 18+",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.nuvid.com",
+      "description": "Nuvid adult videos: server-rendered search and player_config_json API with signed MP4 qualities. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nuvid/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/nuvid/icon.png"
     },
     {
       "name": "OmoFun Động Mạn",
@@ -3304,6 +3448,30 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pinshu-ertiga/icon.png"
     },
     {
+      "name": "Porn300 Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.porn300.com",
+      "description": "Porn300 adult videos: HTML search and metadata, signed direct MP4 extracted from the player data attribute. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porn300/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porn300/icon.png"
+    },
+    {
+      "name": "Porn4Fans Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.porn4fans.com",
+      "description": "Porn4Fans adult videos: HTML search and metadata, flashvars MP4 qualities, and signed CDN playback probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porn4fans/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porn4fans/icon.png"
+    },
+    {
       "name": "Porn87 Đài Loan",
       "author": "Nahona",
       "version": 2,
@@ -3314,6 +3482,162 @@
       "nsfw": true,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porn87/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porn87/icon.png"
+    },
+    {
+      "name": "PornBimbo Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://pornbimbo.com",
+      "description": "PornBimbo adult videos: HTML search with legacy KVS from_videos pagination, flashvars MP4 extraction, and live playback probing.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornbimbo/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornbimbo/icon.png"
+    },
+    {
+      "name": "PornDroids Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.porndroids.com",
+      "description": "PornDroids adult videos: HTML search, metadata, signed direct MP4 from player data attributes, and playback probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porndroids/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porndroids/icon.png"
+    },
+    {
+      "name": "PornGem Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.porngem.com",
+      "description": "PornGem adult videos: scoped HTML search with KVS AJAX pagination parameters, plain flashvars MP4 extraction, and signed CDN probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porngem/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porngem/icon.png"
+    },
+    {
+      "name": "PornHat Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.pornhat.com",
+      "description": "PornHat adult videos: HTML search and metadata, signed get_file endpoints resolved to adaptive multi-quality HLS. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornhat/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornhat/icon.png"
+    },
+    {
+      "name": "Pornia Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://pornia.com",
+      "description": "Pornia adult videos: server-rendered search and metadata, with relative storage HLS master resolved to adaptive multi-quality streaming.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornia/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornia/icon.png"
+    },
+    {
+      "name": "PornID Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.pornid.xxx",
+      "description": "PornID adult videos: server-rendered search, metadata, flashvars MP4 qualities, and playback probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornid/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornid/icon.png"
+    },
+    {
+      "name": "PornJoy Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.pornjoy.com",
+      "description": "PornJoy adult videos: HTML search with KVS AJAX pagination parameters, base64 player configuration decoding, and signed MP4 playback probing.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornjoy/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornjoy/icon.png"
+    },
+    {
+      "name": "PornMajor Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://pornmajor.com",
+      "description": "PornMajor adult videos: paginated HTML search and metadata, with hosted JW Player HLS manifest resolved for native adaptive playback.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornmajor/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornmajor/icon.png"
+    },
+    {
+      "name": "PornMansion Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://pornmansion.com",
+      "description": "PornMansion adult videos: paginated HTML search, actual const sources HLS manifest parsed from the player, adaptive multi-quality playback.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornmansion/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornmansion/icon.png"
+    },
+    {
+      "name": "PornMatureTube Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://pornmaturetube.com",
+      "description": "PornMatureTube adult videos: HTML search with path pagination, signed emb.pornmaturetube.com MP4 source extraction, and playback probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornmaturetube/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornmaturetube/icon.png"
+    },
+    {
+      "name": "PornRewind Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.pornrewind.com",
+      "description": "PornRewind adult videos: HTML search with page pagination, relative direct MP4 source resolution, and playback probing.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornrewind/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornrewind/icon.png"
+    },
+    {
+      "name": "PornTrex Video 18+",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.porntrex.com",
+      "description": "PornTrex adult videos: search, metadata, and direct MP4 qualities from player flashvars. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porntrex/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/porntrex/icon.png"
+    },
+    {
+      "name": "PornVibe Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.pornvibe.org",
+      "description": "PornVibe adult videos: HTML search with page pagination, relative storage MP4 source resolution, and playback probing.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornvibe/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/pornvibe/icon.png"
     },
     {
       "name": "PPnix Phim",
@@ -3434,6 +3758,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/readnovelfull/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/readnovelfull/icon.png"
+    },
+    {
+      "name": "RedTube Video 18+",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.redtube.com",
+      "description": "Video người lớn RedTube — tìm kiếm, chi tiết, thể loại, phân giải HLS 1080p/720p/480p/240p native. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/redtube/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/redtube/icon.png"
     },
     {
       "name": "ReelShort Phim Ngắn",
@@ -3567,6 +3903,30 @@
       "nsfw": true,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sexstories/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sexstories/icon.png"
+    },
+    {
+      "name": "Sexu Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://sexu.com",
+      "description": "Sexu adult videos: HTML tag search with page pagination, signed CDN MP4 extraction from player data, and playback probing.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sexu/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sexu/icon.png"
+    },
+    {
+      "name": "SexVid Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.sexvid.xxx",
+      "description": "SexVid adult videos: HTML search, metadata, flashvars MP4 qualities, and playback probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sexvid/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/sexvid/icon.png"
     },
     {
       "name": "Sơn Hà Tuế Thì Lịch Sử TQ",
@@ -3724,6 +4084,18 @@
       "nsfw": true,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/taiav/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/taiav/icon.png"
+    },
+    {
+      "name": "Đường Tâm Vlog Video 18+",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://tangxinvlog.app",
+      "description": "糖心Vlog original adult videos: public search index, server-rendered detail, native HLS. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tangxin/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tangxin/icon.png"
     },
     {
       "name": "Tapas Truyện Tranh",
@@ -3930,6 +4302,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tinhte/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tinhte/icon.png"
+    },
+    {
+      "name": "TNAFlix Video 18+",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.tnaflix.com",
+      "description": "TNAFlix adult videos: HTML search, metadata, signed MP4 sources at multiple qualities. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tnaflix/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tnaflix/icon.png"
     },
     {
       "name": "Tôi Đọc Truyện",
@@ -4147,6 +4531,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ttwxw/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/ttwxw/icon.png"
+    },
+    {
+      "name": "TubeWolf Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.tubewolf.com",
+      "description": "TubeWolf adult videos: HTML search with path pagination, direct signed MP4 source tags in three qualities, and playback probing.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tubewolf/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/tubewolf/icon.png"
     },
     {
       "name": "Tuổi Trẻ",
@@ -4415,6 +4811,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/webtoons/icon.png"
     },
     {
+      "name": "WinPorn Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.winporn.com",
+      "description": "WinPorn adult videos: server-rendered search and player_config_json API with signed MP4 qualities. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/winporn/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/winporn/icon.png"
+    },
+    {
       "name": "WoopRead Truyện",
       "author": "Nahona",
       "version": 6,
@@ -4439,6 +4847,30 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/x6av/icon.png"
     },
     {
+      "name": "Xbookcn Truyện Ngắn 18+",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://blog.xbookcn.net",
+      "description": "Kho truyện ngắn người lớn tiếng Trung trên Blogger: tìm kiếm toàn văn, phân trang con trỏ, đọc trọn bài. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "novel",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xbookcn/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xbookcn/icon.png"
+    },
+    {
+      "name": "Xbookcn Truyện Dài 18+",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://book.xbookcn.net",
+      "description": "Kho truyện dài người lớn tiếng Trung: tìm kiếm chương theo từ khóa, phân trang con trỏ, đọc trọn chương. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "novel",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xbookcnbook/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xbookcnbook/icon.png"
+    },
+    {
       "name": "Bút Thú Các XBQG Truyện Chữ",
       "author": "Nahona",
       "version": 10,
@@ -4449,6 +4881,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xbqg/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xbqg/icon.png"
+    },
+    {
+      "name": "xCum Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://xcum.com",
+      "description": "xCum adult videos: HTML search, trailer previews, and signed MP4 sources with quality probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xcum/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xcum/icon.png"
     },
     {
       "name": "XDMdm Video",
@@ -4476,6 +4920,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xemphim-site/icon.png"
     },
     {
+      "name": "xHamster Video 18+",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://xhamster.com",
+      "description": "xHamster adult videos: HTML search, metadata, direct H.264 MP4 plus adaptive AV1 HLS. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xhamster/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xhamster/icon.png"
+    },
+    {
       "name": "Hà Ly Truyện Chữ",
       "author": "Nahona",
       "version": 3,
@@ -4486,6 +4942,18 @@
       "nsfw": true,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xianheli/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xianheli/icon.png"
+    },
+    {
+      "name": "XNXX Video 18+",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.xnxx.com",
+      "description": "Video người lớn XNXX — tìm kiếm, chi tiết, thể loại, phát trực tiếp HLS/MP4 native. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xnxx/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xnxx/icon.png"
     },
     {
       "name": "Tân Toàn Bản Truyện Chữ",
@@ -4500,6 +4968,18 @@
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xqb5/icon.png"
     },
     {
+      "name": "XVideos Video 18+",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.xvideos.com",
+      "description": "Video người lớn XVideos — tìm kiếm, chi tiết, thể loại, phát trực tiếp HLS/MP4 native. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xvideos/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xvideos/icon.png"
+    },
+    {
       "name": "Tiêu Tương Thư Viện Truyện Chữ",
       "author": "Nahona",
       "version": 4,
@@ -4510,6 +4990,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xxsy/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xxsy/icon.png"
+    },
+    {
+      "name": "XXXFiles Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.xxxfiles.com",
+      "description": "XXXFiles adult videos: HTML search, category metadata, and signed MP4 sources with playback probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xxxfiles/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/xxxfiles/icon.png"
     },
     {
       "name": "Thổ Đậu Đoản Kịch Video",
@@ -4558,6 +5050,18 @@
       "nsfw": false,
       "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yingxi/plugin.zip",
       "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/yingxi/icon.png"
+    },
+    {
+      "name": "YouJizz Video",
+      "author": "Nahona",
+      "version": 2,
+      "source": "https://www.youjizz.com",
+      "description": "YouJizz adult videos: HTML search and metadata, with dataEncodings JSON parsed into signed multi-quality MP4 sources and playback probing.",
+      "type": "video",
+      "locale": "vi",
+      "nsfw": true,
+      "path": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/youjizz/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/SoulGodEve9x9/Vbook-ext/Nahona/youjizz/icon.png"
     },
     {
       "name": "Vân Hiên Các Truyện Chữ",

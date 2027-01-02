@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "Pornia Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://pornia.com",
+    "description": "Pornia adult videos: server-rendered search and metadata, with relative storage HLS master resolved to adaptive multi-quality streaming.",
+    "locale": "vi",
+    "regexp": "https?://pornia\\.com/video/[a-z0-9-]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

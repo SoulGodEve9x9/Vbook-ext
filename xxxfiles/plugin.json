@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "XXXFiles Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.xxxfiles.com",
+    "description": "XXXFiles adult videos: HTML search, category metadata, and signed MP4 sources with playback probing. Có trang Khám phá (đề cử/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://www\\.xxxfiles\\.com/videos/[0-9]+/[^/?#]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

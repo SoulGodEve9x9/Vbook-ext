@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "PornJoy Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.pornjoy.com",
+    "description": "PornJoy adult videos: HTML search with KVS AJAX pagination parameters, base64 player configuration decoding, and signed MP4 playback probing.",
+    "locale": "vi",
+    "regexp": "https?://www\\.pornjoy\\.com/[a-z0-9-]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

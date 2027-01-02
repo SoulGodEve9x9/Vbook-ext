@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "Sexu Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://sexu.com",
+    "description": "Sexu adult videos: HTML tag search with page pagination, signed CDN MP4 extraction from player data, and playback probing.",
+    "locale": "vi",
+    "regexp": "https?://sexu\\.com/[0-9]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

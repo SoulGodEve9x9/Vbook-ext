@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "PornRewind Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.pornrewind.com",
+    "description": "PornRewind adult videos: HTML search with page pagination, relative direct MP4 source resolution, and playback probing.",
+    "locale": "vi",
+    "regexp": "https?://www\\.pornrewind\\.com/videos/[0-9]+/[^/?#]+/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

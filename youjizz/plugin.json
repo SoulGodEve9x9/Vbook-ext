@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "YouJizz Video",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.youjizz.com",
+    "description": "YouJizz adult videos: HTML search and metadata, with dataEncodings JSON parsed into signed multi-quality MP4 sources and playback probing.",
+    "locale": "vi",
+    "regexp": "https?://www\\.youjizz\\.com/videos/[^/?#]+-[0-9]+\\.html",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

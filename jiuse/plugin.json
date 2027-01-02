@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Cửu Sắc Video 18+",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://txdmotor.com",
+    "description": "Reverse từ APK Android 九色视频 v2.1.0: API tìm kiếm/chi tiết, giải mã response RC4+MD5, HLS native qua CDN. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "(https?://)?(www\\.)?(txdmotor\\.com|jiuse\\.xxx)/(?:az/)?video(?:/view)?[/?=]+[a-f0-9]{16,32}",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "API domain",
+      "default": "https://txdmotor.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

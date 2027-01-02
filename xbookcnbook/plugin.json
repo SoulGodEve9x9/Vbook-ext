@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "name": "Xbookcn Truyện Dài 18+",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://book.xbookcn.net",
+    "description": "Kho truyện dài người lớn tiếng Trung: tìm kiếm chương theo từ khóa, phân trang con trỏ, đọc trọn chương. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://book\\.xbookcn\\.net/\\d{4}/\\d{2}/[^/?#]+\\.html",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

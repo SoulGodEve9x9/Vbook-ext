@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "Đường Tâm Vlog Video 18+",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://tangxinvlog.app",
+    "description": "糖心Vlog original adult videos: public search index, server-rendered detail, native HLS. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://(www\\.)?tangxinvlog\\.app/(zh-tw/)?v/[a-f0-9]{3,32}/?",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "Nuvid Video 18+",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.nuvid.com",
+    "description": "Nuvid adult videos: server-rendered search and player_config_json API with signed MP4 qualities. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "vi",
+    "regexp": "https?://(www\\.)?nuvid\\.(com|club)/video/[0-9]+/[^/?#]+",
+    "type": "video",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  }
+}

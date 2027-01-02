@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "name": "Hải Đường Văn Học Truyện Chữ",
+    "author": "Nahona",
+    "version": 2,
+    "source": "https://www.haitangwx.com",
+    "description": "Tiểu thuyết 18+ từ 海棠文学 — tìm kiếm GBK, chi tiết, khôi phục đủ mục lục kể cả các chương bị ẩn link, tải nhiều chương. Có trang Khám phá (đề cử/xếp hạng/thể loại/mới nhất) kiểu Fanqie.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?haitangwx\\.com/\\d+/\\d+/?",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "thread_num": 2,
+    "delay": 300
+  }
+}
